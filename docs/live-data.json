@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-11-28T13:40:51.867810+00:00",
+  "generatedAt": "2026-11-28T21:24:57.188015+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-11-28T13:40:51.808Z",
+      "asOf": "2026-11-28T21:24:49.602Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 21.2,
+          "champion": 20.8,
           "wins": 58
         },
         {
           "name": "Boston Celtics",
           "champion": 10,
-          "wins": 51.2
+          "wins": 51.1
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.7,
+          "champion": 8,
           "wins": 53.5
         },
         {
           "name": "Houston Rockets",
-          "champion": 7.1,
+          "champion": 6.8,
           "wins": 52.9
         },
         {
           "name": "Memphis Grizzlies",
-          "champion": 6.4,
-          "wins": 51.3
+          "champion": 6.7,
+          "wins": 51.2
         }
       ]
     },
     "geo": {
-      "asOf": "2026-11-28T13:40:49.038Z",
+      "asOf": "2026-11-28T21:24:47.275Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 82
+          "score": 67
         },
         {
           "name": "RUS / NATO",
-          "score": 71
+          "score": 76
         },
         {
           "name": "ISR / IRN",
-          "score": 87
+          "score": 85
         },
         {
           "name": "IND / PAK",
-          "score": 64
+          "score": 72
         },
         {
           "name": "CHN / TWN",
-          "score": 77
+          "score": 74
         },
         {
           "name": "CHN / JPN",
-          "score": 82
+          "score": 79
         },
         {
           "name": "KOR / PRK",
-          "score": 67
+          "score": 68
         },
         {
           "name": "USA / VEN",
@@ -69,15 +69,15 @@
         },
         {
           "name": "GRC / TUR",
-          "score": 34
+          "score": 33
         },
         {
           "name": "RUS / UKR",
-          "score": 86
+          "score": 92
         },
         {
           "name": "USA / IRN",
-          "score": 90
+          "score": 88
         },
         {
           "name": "CHN / PHL",
@@ -86,22 +86,22 @@
       ]
     },
     "power": {
-      "asOf": "2026-11-28T13:40:49.528Z",
+      "asOf": "2026-11-28T21:24:47.772Z",
       "headline": {
-        "score": 7,
-        "system": "Ηπειρωτική Ευρώπη",
-        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
-        "tone": "calm"
+        "score": 33,
+        "system": "Διαστημικός καιρός",
+        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
+        "tone": "watch"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 7,
+          "score": 10,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "6 mHz",
-              "s": 7
+              "v": "-10 mHz",
+              "s": 10
             }
           ]
         },
@@ -111,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "38.8%",
+              "v": "28.8%",
               "s": 0
             }
           ]
@@ -119,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-11-28T13:40:49.016Z",
+      "asOf": "2026-11-28T21:24:57.176Z",
       "down": 1,
       "degraded": 3,
       "ongoing": 0
     },
     "science": {
-      "asOf": "2026-11-28T13:40:49.864Z",
+      "asOf": "2026-11-28T21:24:47.130Z",
       "count": 45,
       "items": [
         {
@@ -161,8 +161,28 @@
       ]
     },
     "pax": {
-      "asOf": "2026-11-28T13:40:50.299Z",
+      "asOf": "2026-11-28T21:24:48.405Z",
       "items": [
+        {
+          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+          "publishedAt": "2026-11-28T20:20:41.000Z"
+        },
+        {
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+          "publishedAt": "2026-11-28T18:06:10.000Z"
+        },
+        {
+          "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
+          "publishedAt": "2026-11-28T16:52:00.000Z"
+        },
+        {
+          "title": "“Old Man, Get Out, or We’ll Kill You”: Russia Kills Last Resident of Kherson Village",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm50R3JScUV4ck5LdzNrdW1MTHJFdVE1OFBBejFVV1dNQktBcTJkN1pGdDFiLTdDV0JtcWYtSUhDTFlTclVKcF9lam9DWWZ5QkdKbUhxVmJBTlFwT3MwdzM5SllJTmRxdzd4YzRxemtYR0tZTGRJaVR3ODNMb1I2TkRjTWJRcDQ4eGcxODcteU15RDh3QXBPdk5fZXpTRkZGRVh6aWZid3NYSV9fTEc4X0JkOWM1cnFlTm90WHM2Ukdyemc?oc=5",
+          "publishedAt": "2026-11-28T13:33:37.000Z"
+        },
         {
           "title": "Putin unveils new nuclear submarine",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
@@ -174,9 +194,9 @@
           "publishedAt": "2026-11-28T12:52:00.000Z"
         },
         {
-          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-          "publishedAt": "2026-11-28T10:02:15.000Z"
+          "title": "Ukraine calls for US envoy Kushner to be removed from peace talks, Politico says",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wanN5TDE3Q2g2bkNBd0hYNGNWeXlBME9hVGppVnlsVk1VQVJpZTgyNzhTYW1ycHJSV0hJbUt2Nzg5YnNyOFF4UEhmY19JU3ExZFRrdEQwbkU2MUxiVVBZbm55RGzSAXBBVV95cUxNWW5TRWtvTHdCVEtvZEJhWXR2MWl3U0dobUh6UnZCNEVIb0ZLclhDdDBvd1ZNME0xRTJmNWRaNnIwY0pZWHA5Z3ZRWTJwMnBqV2dkZy1TWlBZNzRhVVNpcjlZMnZKeGNqaWd2RWpFWGRq?oc=5",
+          "publishedAt": "2026-11-28T10:55:00.000Z"
         },
         {
           "title": "Video. Putin unveils Russia's newest nuclear-powered submarine",
@@ -192,31 +212,11 @@
           "title": "Ukraine proposes Black Sea ceasefire, awaits Russia's response",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ZjNzTzVmT0JUT2JFclpaMl9RRXJSTTMwbVJuMGZQX0JCb2JETnBzLXpwSFhxWUVpMEc2cnUyQ2hOeHBEN0dMSi04OUtCVVhqLUN5MnpzZEg?oc=5",
           "publishedAt": "2026-11-28T07:14:21.000Z"
-        },
-        {
-          "title": "Russia charges air force deputy chief with taking large bribe",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUtiMUZCNjFKYVM4ZURRT3VWX1ZLNThoVFl0YkExdVdRamZMMUFyU2hQeDdieEZlOUZpYnMtTnlnVkRTNVJKYlVCbFhTTkdjY210QXdDbUxCb0tWNVlGOE85WG5malZ2ZVBQV19pZV9qNE8yX2EycnJOLS1MdVNPVjhpYm8zXzNRZXFIZ3VBT04zS0dsQU9aM1hUR3dCQQ?oc=5",
-          "publishedAt": "2026-11-28T06:00:07.000Z"
-        },
-        {
-          "title": "Ukraine Submits Black Sea Ceasefire Proposal for Food Exports, Awaits Russia Response: 15 outlets compared",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM2YwOGtZN2doZGVHZjNNbWJQRFNQdGp0X2ppOVlrTGc2dVJZSlJOZ2xpQ1RUU1BzRVc4Q2R6b0ZqWHlQWVVlc2dOUXNtRktTMWJBdnN6VlkwNmMwX21DZ2VyTzkwQ0wxUGtwc2FyYWNuTVFRbGs2RzBBWGVQanhvRThzVEtGRmZJNGQ3eVFYT3VYNXNUcGlrMkNxYUVPY3NUTXdEYks1NHU3VlhRZmhfUDdfSGI4SHpwRmJ0QXVVSzEwNS1KWXM3RkQyMXZwYk0?oc=5",
-          "publishedAt": "2026-11-28T05:21:06.000Z"
-        },
-        {
-          "title": "Kremlin says the EU's planned Ukraine funding risks derailing renewed peace negotiations",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcldyWEZ3SlhJRE5Zdy1CWDlaalFIaS1UQnVlemhoVDN2NXZRU3JsWGlidDZZWFcyZWJXN1JiQzd3dkdqRUluVFFzVEFoMDBUeE5LLU9Ic1VlRWtaWlNzR2M0SXlSejZ1MERJZEd1azVLU1hzUkZ6SkNQcVlReER0MHNRZzE5THotZXJ2c2tsNDJrZw?oc=5",
-          "publishedAt": "2026-11-28T05:11:01.000Z"
-        },
-        {
-          "title": "Russia says Zelensky is sabotaging peace talks, but Kyiv points to Moscow's rejected ceasefire proposals",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaC1JSm5WWWdvX0VQYmdDWjB1MkFpenVNTG1pdFlvUkl1eVQ2WEFBTHlrbF94eWkzbXRJNnQ5ZnVuaGIxVWlEeEhmb052eUZFRnVXTEJVQzhvb1JDYXN1RU1pWmZFSi1yQmhiVDc1X3hnM2kwLXFUQi1fajRlZFBIdF9n?oc=5",
-          "publishedAt": "2026-11-28T05:08:23.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-11-28T13:40:50.851900+00:00",
+      "asOf": "2026-11-28T21:24:48.479310+00:00",
       "date": "2026-11-28",
       "entries": [
         {

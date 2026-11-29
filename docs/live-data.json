@@ -1,131 +1,131 @@
 {
-  "generatedAt": "2026-11-29T02:40:17.720532+00:00",
+  "generatedAt": "2026-11-29T11:03:25.490535+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-11-29T02:40:17.666Z",
+      "asOf": "2026-11-29T11:03:25.384Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 21.5,
-          "wins": 58.1
+          "champion": 20.8,
+          "wins": 57.9
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.7,
-          "wins": 51.1
-        },
-        {
-          "name": "Los Angeles Lakers",
-          "champion": 8,
-          "wins": 53.5
+          "champion": 10.5,
+          "wins": 51.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 7,
-          "wins": 52.8
+          "champion": 9.1,
+          "wins": 53.9
         },
         {
-          "name": "Oklahoma City Thunder",
+          "name": "Los Angeles Lakers",
+          "champion": 7.9,
+          "wins": 53.5
+        },
+        {
+          "name": "Memphis Grizzlies",
           "champion": 6.4,
-          "wins": 49.2
+          "wins": 51.1
         }
       ]
     },
     "geo": {
-      "asOf": "2026-11-29T02:40:15.002Z",
+      "asOf": "2026-11-29T11:03:23.150Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 67
+          "score": 59
         },
         {
           "name": "RUS / NATO",
-          "score": 73
+          "score": 62
         },
         {
           "name": "ISR / IRN",
-          "score": 86
+          "score": 83
         },
         {
           "name": "IND / PAK",
-          "score": 72
+          "score": 70
         },
         {
           "name": "CHN / TWN",
-          "score": 67
+          "score": 53
         },
         {
           "name": "CHN / JPN",
-          "score": 74
+          "score": 66
         },
         {
           "name": "KOR / PRK",
-          "score": 68
+          "score": 53
         },
         {
           "name": "USA / VEN",
-          "score": 33
+          "score": 27
         },
         {
           "name": "GRC / TUR",
-          "score": 38
+          "score": 31
         },
         {
           "name": "RUS / UKR",
-          "score": 92
-        },
-        {
-          "name": "USA / IRN",
           "score": 87
         },
         {
+          "name": "USA / IRN",
+          "score": 91
+        },
+        {
           "name": "CHN / PHL",
-          "score": 35
+          "score": 42
         }
       ]
     },
     "power": {
-      "asOf": "2026-11-29T02:40:15.468Z",
+      "asOf": "2026-11-29T11:03:23.803Z",
       "headline": {
-        "score": 33,
-        "system": "Διαστημικός καιρός",
-        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
-        "tone": "watch"
+        "score": 10,
+        "system": "Μεγάλη Βρετανία",
+        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
+        "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 10,
+          "score": 6,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "21 mHz",
-              "s": 10
+              "v": "-7 mHz",
+              "s": 6
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 29,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "32.7%",
-              "s": 0
+              "v": "54.6%",
+              "s": 29
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-11-29T02:40:14.986Z",
+      "asOf": "2026-11-29T11:03:23.372Z",
       "down": 1,
       "degraded": 3,
       "ongoing": 0
     },
     "science": {
-      "asOf": "2026-11-29T02:40:14.801Z",
+      "asOf": "2026-11-29T11:03:22.929Z",
       "count": 45,
       "items": [
         {
@@ -161,17 +161,47 @@
       ]
     },
     "pax": {
-      "asOf": "2026-11-29T02:40:16.190Z",
+      "asOf": "2026-11-29T11:03:24.299Z",
       "items": [
+        {
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+          "publishedAt": "2026-11-29T10:50:38.000Z"
+        },
+        {
+          "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjl1X1UzM3FncFdFMk44Y3VjOEFUdExCYU1zN3R1enJmU2JrTktxT1BqNlN4VGJCeE0zNTFLSHJ4dTI5TTVpRlI4NzFVLV9kS2psNkU1QUY0MVVFMnNuSE5ncmxQa3FDTktWMVJYY2lJbnd4VmszVkgyY2VQMXJoQWY0Rk12ak92YzhYVTlvUVNXYTBkQXpsaUtPcw?oc=5",
+          "publishedAt": "2026-11-29T10:25:29.000Z"
+        },
+        {
+          "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+          "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+          "publishedAt": "2026-11-29T10:00:06.000Z"
+        },
+        {
+          "title": "Zelenskyy says Ukraine ready for ceasefire along current front line",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3dkZzRLbnl1WVFlalNDRjhldWdzYjJjZnBUQUdzSkptZU9KU0EtQnVWbjkyWXM1aEVOUUIzM3QxeFV2M3hFZzk5bGduZV9Ka0ZDYW9QMVpvR25jUVViX3JFRFNUM25TdlAwRkdzcnNEOVNId0Q0b0lnNktGcDJ4eGdXM3hGZVJTQXNTYm4xQS1xdEtzb1Bxb0gxVzRlTTRYbXEtZnF4NGRRcnBs?oc=5",
+          "publishedAt": "2026-11-29T08:41:26.000Z"
+        },
+        {
+          "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeV9ydmQxUHNCcm9lRDlhTDg3ZzlDeUpoOHJDZWh2SlBvQ2NvcFg3Wlh2SUU2UnAtd1BYb2cyYTNMdXhmYl9YVUJzTUVVOHJZY0poMktXdWp0SGxpWXdNMENjZlpYOXdSODBIYlpNQ1lMZVBFdDZ1UndsdGl6VEdYX1pnRWtkQTdmZnNDRGJKa183SkZMeWkzNFotVUJUQ3hhZWJzS3prcHB2Q0JtMzBpdURLaW9OLXPSAbwBQVVfeXFMTUdXNkM3NE9YemdLQ2RobWFoVFd2TF9rMWM2cFItaTItaVhQTklHVzJCQm03MVpSWHBjOXpsbTBSMjM4aC15OWNBeVl1NDFNbGhlazFmQnFnNF9pYnlURjg4TDdVWk9nd0pSaFpqWXcxM1JuNmh6VDhLRnVtNTlYcTBMUFBGMFBCZ09LYTMxckFpRU1QV3drNTBfbER2N01TcF9SNnF3QVFVMy03ZVU1TFh4MFNRWWFwRmVYamg?oc=5",
+          "publishedAt": "2026-11-29T08:32:45.000Z"
+        },
+        {
+          "title": "Russia says shot down 1,000 Ukrainian drones overnight",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0RhejNCYk9MQkxuamwydDN0a0tndUFPQVltMkdGRkJTVHR3VDkzUjVHRDJhZ3lTRDNncWxZZU5nd1prenBLN2dYdnFmMFR6dnZwUkhjcTV0aDhrRWFMQ2NrVTNRN09Cd3N3Wmt5eWpDUUMwWTVScjE2bWNOLThycnI2cXRIUjg1Unc2dF9YSnkwRWs?oc=5",
+          "publishedAt": "2026-11-29T06:36:27.000Z"
+        },
+        {
+          "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDVKUXgtdmc2WlVLWmJSc3QtQmw3TUI4S1dkR3g0cE1GWHpHYVhuX2FBdk93bGRHXzJYcnozUHU2eGRqRjVyQ2VfbldaTXZjLVM3cE9lZ1hiWlU4b0tKNGU0bHhrbG5lMVJGLVdqc0l6ZWJpS1VWWm9wSXdk0gGyAUFVX3lxTE5UeEcxU3JydVVFZXdvR1NZMGJVa1NPUGx5YTJmSzIzU1pQVlJmQzBXOUZ0SnJEM2ZzMnRKZGw4VV96RzNpS1hfcmFrYWZOUEFYRGRmNE5DSV9MQnVvbVRjUUlUUjVoZnF1aFp0dG1jU2NQcGdJaUJmaUs5Q3FiQmhHX2I2cFUycmM1aFQxT19NbmNfMnloakVMQlM2ckNVZnA4RWJabWlDbFRwQUwta0F4WlE?oc=5",
+          "publishedAt": "2026-11-29T03:12:37.000Z"
+        },
         {
           "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
           "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-xml-mrss",
           "publishedAt": "2026-11-28T22:44:00.000Z"
-        },
-        {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-          "publishedAt": "2026-11-28T18:06:10.000Z"
         },
         {
           "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
@@ -182,41 +212,11 @@
           "title": "Sweden's Saab lands $492 million radar order from Ukraine",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWVwbWNBVW5IbjdYWkNfZzNjWEV5WTVKUHQ3bnI5SDl0QmRTTVNrNUdTLUY0dy1vTEZiSXFFMEt6ODBkeTV3MGZMb1dXZDhnT1MzQ1o3MGpKekgzRzRDdW9FVE8wQUtHV0U2V1lON1dfd21Ob3NRRnM4UUt5dkRSRURZX2o3UzRCdjNlZG13eTJqekFDdkVNcmdjWkJKRGQxOTY2LUdhdHdabU1EcDhmTDY5OA?oc=5",
           "publishedAt": "2026-11-28T16:43:43.000Z"
-        },
-        {
-          "title": "From Ceasefire U-Turn to ‘Dictator’ Zelensky: 8 Times Trump Repeated Kremlin Narratives",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXWFJ2Tkc1SmwtTE1tRDl6WVBZajM1SUsxLVQyQUtucHNrTG5QOWJhQ1hYMW80U0ExWFAwcXotRjI2cVp3M2VqTnkyOA?oc=5",
-          "publishedAt": "2026-11-28T16:23:31.000Z"
-        },
-        {
-          "title": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT2FrZVpWNGV3MlRlRUhOQy1RczFxY1FXRk1pSF9CN09xeUJJRXJTc1VYek5qZkd3a2xWQ3JaY0xCZ3hLMUwzTjJseHhHYTlyY2oyRkVkRFlyQTBpOThub05LclFtU2tFQ3hQMTZuWWJTSjlvNG5abU5n?oc=5",
-          "publishedAt": "2026-11-28T13:49:52.000Z"
-        },
-        {
-          "title": "“Old Man, Get Out, or We’ll Kill You”: Russia Kills Last Resident of Kherson Village",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm50R3JScUV4ck5LdzNrdW1MTHJFdVE1OFBBejFVV1dNQktBcTJkN1pGdDFiLTdDV0JtcWYtSUhDTFlTclVKcF9lam9DWWZ5QkdKbUhxVmJBTlFwT3MwdzM5SllJTmRxdzd4YzRxemtYR0tZTGRJaVR3ODNMb1I2TkRjTWJRcDQ4eGcxODcteU15RDh3QXBPdk5fZXpTRkZGRVh6aWZid3NYSV9fTEc4X0JkOWM1cnFlTm90WHM2Ukdyemc?oc=5",
-          "publishedAt": "2026-11-28T13:33:37.000Z"
-        },
-        {
-          "title": "Ukraine's expertise comes in handy for international drone alliances",
-          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-11-28T12:52:00.000Z"
-        },
-        {
-          "title": "Ukraine calls for US envoy Kushner to be removed from peace talks, Politico says",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wanN5TDE3Q2g2bkNBd0hYNGNWeXlBME9hVGppVnlsVk1VQVJpZTgyNzhTYW1ycHJSV0hJbUt2Nzg5YnNyOFF4UEhmY19JU3ExZFRrdEQwbkU2MUxiVVBZbm55RGzSAXBBVV95cUxNWW5TRWtvTHdCVEtvZEJhWXR2MWl3U0dobUh6UnZCNEVIb0ZLclhDdDBvd1ZNME0xRTJmNWRaNnIwY0pZWHA5Z3ZRWTJwMnBqV2dkZy1TWlBZNzRhVVNpcjlZMnZKeGNqaWd2RWpFWGRq?oc=5",
-          "publishedAt": "2026-11-28T10:55:00.000Z"
-        },
-        {
-          "title": "Video. Putin unveils Russia's newest nuclear-powered submarine",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0E0djl2dWxfRGdnckc5Ny1XQlNwWjBPMmpqT2xRVGljUkc1Mk11MlZlVmh2QXphVGZ3T1dBcTVkZTdvNFRFNjB2RUt2QTMwWFRjY0lFNVpIelc5ekxGWnZ1Tl9ycTV2eTgzQW5CMjRpM243WjE3dkNOUGRBUDN2R1BRSWVZTHJITF96RkZyTE1rZHlfdHpkNkZITVU?oc=5",
-          "publishedAt": "2026-11-28T08:40:27.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-11-29T02:40:16.383539+00:00",
+      "asOf": "2026-11-29T11:03:24.462267+00:00",
       "date": "2026-11-29",
       "entries": [
         {

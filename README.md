@@ -76,7 +76,10 @@
   <p>A 3D galaxy of scientific fields and papers built from OpenAlex data: explore how disciplines connect, grow and cluster.</p>
   <p><a href="https://cortex-science-galaxy.vercel.app"><b>Open live app</b></a> · <a href="https://github.com/mariodinakus/cortex-science-galaxy"><b>View repository</b></a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="middle" align="center">
+  <h3>More projects are on the way</h3>
+  <p>CORTEX is the latest in a growing collection of projects I’ve built.</p>
+</td>
 </tr>
 </table>
 

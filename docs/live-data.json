@@ -1,222 +1,222 @@
 {
-  "generatedAt": "2026-11-30T01:39:26.413727+00:00",
+  "generatedAt": "2026-11-30T10:39:59.323837+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-11-30T01:39:20.298Z",
+      "asOf": "2026-11-30T10:39:58.244Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 22.6,
-          "wins": 58.6
+          "champion": 22.9,
+          "wins": 58.7
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.4,
-          "wins": 54.1
-        },
-        {
-          "name": "Boston Celtics",
-          "champion": 8.7,
-          "wins": 50.4
+          "champion": 10.1,
+          "wins": 54.2
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 8.1,
-          "wins": 54.1
+          "champion": 8.8,
+          "wins": 54.2
+        },
+        {
+          "name": "Boston Celtics",
+          "champion": 8.4,
+          "wins": 50.2
         },
         {
           "name": "Miami Heat",
-          "champion": 6.8,
-          "wins": 50.3
+          "champion": 7.1,
+          "wins": 50.4
         }
       ]
     },
     "geo": {
-      "asOf": "2026-11-30T01:39:26.364Z",
+      "asOf": "2026-11-30T10:39:55.337Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": null
+          "score": 44
         },
         {
           "name": "RUS / NATO",
-          "score": null
+          "score": 58
         },
         {
           "name": "ISR / IRN",
-          "score": null
+          "score": 65
         },
         {
           "name": "IND / PAK",
-          "score": null
+          "score": 45
         },
         {
           "name": "CHN / TWN",
-          "score": null
+          "score": 57
         },
         {
           "name": "CHN / JPN",
-          "score": null
+          "score": 48
         },
         {
           "name": "KOR / PRK",
-          "score": null
+          "score": 13
         },
         {
           "name": "USA / VEN",
-          "score": null
+          "score": 27
         },
         {
           "name": "GRC / TUR",
-          "score": null
+          "score": 40
         },
         {
           "name": "RUS / UKR",
-          "score": null
+          "score": 75
         },
         {
           "name": "USA / IRN",
-          "score": null
+          "score": 91
         },
         {
           "name": "CHN / PHL",
-          "score": null
+          "score": 40
         }
       ]
     },
     "power": {
-      "asOf": "2026-11-30T01:39:18.387Z",
+      "asOf": "2026-11-30T10:39:55.670Z",
       "headline": {
         "score": 6,
-        "system": "Ηπειρωτική Ευρώπη",
+        "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 6,
+          "score": 5,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "8 mHz",
-              "s": 6
+              "v": "3 mHz",
+              "s": 5
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 24,
+          "score": 32,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "52%",
-              "s": 24
+              "v": "55.9%",
+              "s": 32
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-11-30T01:39:22.020Z",
+      "asOf": "2026-11-30T10:39:59.226Z",
       "down": 1,
-      "degraded": 3,
+      "degraded": 4,
       "ongoing": 23
     },
     "science": {
-      "asOf": "2026-11-30T01:39:17.735Z",
+      "asOf": "2026-11-30T10:39:54.957Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2611.34927v1",
-          "title": "KEBBABS: Kilometric Enhanced Balloon-Baseline for Axion Birefringence Search",
-          "url": "https://arxiv.org/abs/2611.34927v1",
-          "published": "2026-11-25T18:59:07.000Z"
+          "id": "arxiv:2611.37959v1",
+          "title": "New Axion-Induced Effects in Mechanical Quantum Sensors",
+          "url": "https://arxiv.org/abs/2611.37959v1",
+          "published": "2026-11-27T18:59:59.000Z"
         },
         {
-          "id": "arxiv:2611.34924v1",
-          "title": "An algebraic quantization of gravity from the null cone",
-          "url": "https://arxiv.org/abs/2611.34924v1",
-          "published": "2026-11-25T18:58:55.000Z"
+          "id": "arxiv:2611.37950v1",
+          "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
+          "url": "https://arxiv.org/abs/2611.37950v1",
+          "published": "2026-11-27T18:59:10.000Z"
         },
         {
-          "id": "arxiv:2611.34922v1",
-          "title": "Vacuum correlation measures as CFT partition functions",
-          "url": "https://arxiv.org/abs/2611.34922v1",
-          "published": "2026-11-25T18:58:51.000Z"
+          "id": "arxiv:2611.37949v1",
+          "title": "Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope",
+          "url": "https://arxiv.org/abs/2611.37949v1",
+          "published": "2026-11-27T18:59:03.000Z"
         },
         {
-          "id": "arxiv:2611.34921v1",
-          "title": "Bound Entanglement with Negative Partial Transpose Exists",
-          "url": "https://arxiv.org/abs/2611.34921v1",
-          "published": "2026-11-25T18:58:48.000Z"
+          "id": "arxiv:2611.37937v1",
+          "title": "Entanglement oscillations from flavour coherence",
+          "url": "https://arxiv.org/abs/2611.37937v1",
+          "published": "2026-11-27T18:57:31.000Z"
         },
         {
-          "id": "arxiv:2611.34916v1",
-          "title": "Complementary mechanisms of critical quantum metrology",
-          "url": "https://arxiv.org/abs/2611.34916v1",
-          "published": "2026-11-25T18:57:52.000Z"
+          "id": "arxiv:2611.37935v1",
+          "title": "Simulation-based forward modelling of the ACT thermal Sunyaev-Zel'dovich profile around DESI luminous red galaxies",
+          "url": "https://arxiv.org/abs/2611.37935v1",
+          "published": "2026-11-27T18:57:02.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-11-30T01:39:19.096Z",
+      "asOf": "2026-11-30T10:39:56.395Z",
       "items": [
+        {
+          "title": "Zelenskyy Says He Won’t Accept Trump-Backed Russia Peace Deal That Makes Ukraine ‘Pay’ for Ending War: 'I",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVURtNkZraFJ3Z0VuQUdMWExaZVBQT3dLaGJEcUlxNmpuS1NRRkJsTkZXU2ZFVVk5bE12ZFJfY3JNU0hYZExWMVpTTnlza0lFeTc5ZHRQSlZPSGlvenc0U004TzlrS2UzN0V6Mlo1S25Ndm41LXI5T3diU3pHUUd1T2RqWXUzZXpmejRtUktnVklyYThaNW1UclZHdnFTOUVyQXB3ZGJGSERUbUxkYUlEX1diSUE3aGNYMFQyQXBVaUY0dnlfUW5lZS1BalhMaTZWQkFRUF9oazU0M2FCRGlyT00xcHQ5alNENUpDNmR1MWR3UWF1MUlfUnRWNmU?oc=5",
+          "publishedAt": "2026-11-30T09:39:39.000Z"
+        },
+        {
+          "title": "Russia wants clarity on Europe's stance before widening Ukraine talks",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0hxYS1EZWFSaTNmS3NTRHJCalAxdVh0X0FFWk14QjFoX0FqbmpjM3R3VllCU0lrcDlpRXdhVkNMMzEzQnU2ZWkyRGNUbzlOQkVNRFBzdmFEYzZIVGRUQThpTzFhbmp4UHJmc25iZG9yZlhuTXRIZWhnYTJKVHd6ZExUc3lKRGltekdPOExWUmlLU0xRc3F6MGFzTWVKSmVyTkNLRG1PcDhWeE0?oc=5",
+          "publishedAt": "2026-11-30T08:35:30.000Z"
+        },
+        {
+          "title": "Lavrov says Russia open to European talks but demands clarity on Ukraine position",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQ3htNDl6SzI5N3ZyTDRZa2VLZWlnaUZudTZneGdoNXZETVN0cVV1Y1hIeHZzZUduVGNndzJQSHE4OW1pejIxN2F2TGF2ODlVS3hvcGJzTDA?oc=5",
+          "publishedAt": "2026-11-30T07:56:34.000Z"
+        },
+        {
+          "title": "Russia ready to host European representatives for Ukraine talks but wants to hear their terms: Lavrov",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM3drOUEyb3dUNTFRa1l6Umh1b0NTSldReGhwYWpRNk5KUTNnNDJvUkVnSzNYbnlpdzRTSWxjdFRlUThvNVBWYk5TaUpjNjMxNmlScm91Q1o3Z2NhNGhGN0Y4Mm9idkkzVHR4ZXh3WGtuaWNONjhCc2hReS02QjlFYURWTWlqTUc4SXFZTVpGS1o3MzBldkJ2N3N4SThycWpFcGZMUHV6eEZGcVFLWG9EMkx3V0MyWWo2OVZSRFhBNzg1THNSdlFPT2dHOW4tU2VLa21TOTBwWl8?oc=5",
+          "publishedAt": "2026-11-30T06:48:37.000Z"
+        },
+        {
+          "title": "Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVVHNHd5R1ZnWG9rS2dMZzdNSm44ZEl2a3RmdDFKVmdLdU9iTEhwYVphM09BWDdXT2JiaHZsUTZ6ZFZ1R1czMWhFaktGN1FXXzd1YWQtWkF0dlVsTFROdnh2dnlhN21CaVVtM2ZZT3J6V21FTV9HRkV5MTdIOGNfUE9TcS1NOGJOZ2dQZGRuLWpNN2VRNm5taXZXbzVfTGw2a0txS3dJSndFRm44MWZoaVdSaDdoUHl6eFRyZURiY2ZEMDRl?oc=5",
+          "publishedAt": "2026-11-30T06:31:43.000Z"
+        },
+        {
+          "title": "Kremlin hopes for trilateral talks on Ukraine by end of year",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TTUdKSGFmcHJVR2dLdUEwdzNiTEJTanRtMjNyN18wUTRZeEdIMF9wcy1fWUk3M1B3eE1xM1E0RDBoODRlYWoxUFNTdDQ0Qjl6bmxjUS1pWnQ3QmU4N0NRaEp3aTnSAXBBVV95cUxPeU4yUVAybWI1ZXkyMEwtem5teXFndTFZTHlHSnVvQ3VucnA4S1V0aEIyVFhZdHRvMS1zdkttZnJZS1h0TFhEREJQQTh1b3VmYmVGMXdjbEF4NU0xYnFCLXlrZDltaVk2STBiSG80UVlq?oc=5",
+          "publishedAt": "2026-11-30T05:49:00.000Z"
+        },
+        {
+          "title": "Estonia to shut border with Russia over alleged sabotage plot",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGZVd1pOZHdIUVM4T01TR3NZVW5oOGMtTGU1NlozVlN3RjJiODBOTEZub0pZZWdUUFdOcVB6WnI0ZUdTYXZXUXBNRzhqcW43VkVnUHFvQzF5dHR4bTZYb0p5T1VhQ2dnbV9PR3BMM19tcWFGa2k4OWJSbE9HS3dLLTJVSm5mMFRNYXYwbVBfc1Q?oc=5",
+          "publishedAt": "2026-11-30T03:36:43.000Z"
+        },
+        {
+          "title": "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjc2eXN3eUJuNFl1VGZHc245VVVoTHFsblNkZDJ2T0hveWVWak9KN3ViV08tNk1Jb3pYM1Yydi1uTVZuQU5IMzJuYzMxYnRWcmRySTRwYzJ1Q3dZbjBBQWMyNVFQeE1qSkpvNzBlVXRwc2tvZFdtcWxZR1RkNUJSU2lrcTcxd0xPWWNiRG8xR2dlaEtkV2IzVU9ENDRsWEpGRFM4SnVZaFhBNGZ5c1V1VVR2QVp3dUxKaFJCLUJfUXdnbXd6VXFBSG13V3BQdVdVdl9Ba0pNeG5mcTIyTEJtSXI0M2FtV0E?oc=5",
+          "publishedAt": "2026-11-30T01:07:15.000Z"
+        },
         {
           "title": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcndfbzdIeVVSSE14QnItRnpDZHJURUdWZzBpVVp5SUc1UlVYb1BWQU44VTVPak1sM0VheGhiLTlhcXEzemdNajFCWlB5TkN1Q3BXRmlCRFBxdnJFMkE1Q1RaRUJLMzdjQUxkQzdteHRDT3B1TGtnQ2FNLTBuNm5hTlJ3ejBsTmhXekRoQjB6d9IBkgFBVV95cUxNZl9SZ2FMQS01dkhrNzBnMk83N0pXTnFhWEt0Y2xxdTNBNUdqUTdqanhnSFNTaldDRUxuNmJJX1pKbmlKWl92aEdrd2VkUEJNVnlMSVJuNlNJVFZ6cG9rYWdiQ19qUTgxTThZcEplemdta2JYUjNVMWtsSXhQUms2cXVfUF9mRUQzWkdobVdYWXRPQQ?oc=5",
           "publishedAt": "2026-11-30T00:27:17.000Z"
         },
         {
-          "title": "Russia awaits Europe's stance before considering broader Ukraine negotiations",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1hfZGNRdFl6Y3BRMjhocVJFUFBUekhCZGYySFd3SEs2aEM4RFBqblFVdzNZRmZGaWxMMkNlUndOV1FIZDNGRzFEOEN0bWFDeDM2akx4SVVKM2lKY3dHZzF5dnlQWkpoMExUeW1kTHNYM0NSR0QxUC1LY1Z6UXNkVVBIYzVabzNndW9YNml3aUR2aU5HVzN0XzZ1VE1GcXJzMHBuakhRbFpfUERZbHZqRnB0S3Mya19MRlBlQzA5azE4NHlZQ1Br?oc=5",
-          "publishedAt": "2026-11-29T23:42:30.000Z"
-        },
-        {
-          "title": "Moldova's pro-Russian Gagauzia region elects proponent of president's EU campaign",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0xwR1ZabHRNa3hfQ3VuNE5RQnQ5SHFsY1RwUU4tY3VodVQzVU5BV2V0T2dvOTlGb0Y4ZXBGeXo1cnBUR1plTDJ0b3JXTkw4aVBUZlRtSnR3OG0taThvNmlfRmJOelBDVERtYnRmekEtdVh0M0pPZEFMN3hWMWFSVl9NaUQ5QU9ieDUtZzhIcFFueUg3S0lybFUwMF8?oc=5",
-          "publishedAt": "2026-11-29T22:58:05.000Z"
-        },
-        {
-          "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
-          "publishedAt": "2026-11-29T22:26:20.000Z"
-        },
-        {
           "title": "Kremlin says Europe hindering Ukraine peace prospects",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbERfUHNlWnBmZ0FzbWlyN29CbDF6Nm42RGZncG1IN2JCbjJkcDNTcHFfamhEYnZVVXlBdkhsRDlVSF9rVUZpbFJ5VktlUllHSXlLM1dHN0xXU0t3dkxZS1hSY3RHQlZOWXhqNW5zTlB6djRHSWdRS3pUWWNiOGwxVFZrM3BjX1d0aUdKOHJIY0Z5Mnc0ejdXMVVlRzBrWEptYWFlaWJVeVR2ZWpUS0HSAa4BQVVfeXFMTWxEX1BzZVpwZmdBc21pcjdvQmwxejZuNkRmZ3BtSDdiQm4yZHAzU3BxX2poRGJ2VVV5QXZIbEQ5VUhfa1VGaWxSeVZLZVJZR0l5SzNXRzdMV1NLd3ZMWUtYUmN0R0JWTll4ajVuc05QenY0R0lnUUt6VFljYjhsMVRWazNwY19XdGlHSjhySGNGeTJ3NHo3VzFVZUcwa1hKbWFhZWliVXlUdmVqVEtB?oc=5",
           "publishedAt": "2026-11-29T21:31:00.000Z"
-        },
-        {
-          "title": "Kremlin says Europe hindering Ukraine peace prospects",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqNTVBNFVEbHlTaC1hbk02MlNwcnlCREhJTzh1dTN1WFlnV3NnSG10SmFBNjdMRTUyeXd3VFVJOW5tc1JUMC0wSXZKb1ZBN29mcU03RDVUcTdLVFNFQ21PLXVodFZSZmV4djRNRVRaUnpvMTZkQ0ow?oc=5",
-          "publishedAt": "2026-11-29T21:25:07.000Z"
-        },
-        {
-          "title": "Kremlin says Europe hindering Ukraine peace prospects",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdDltR1Z3NEc2cWk1VGVkQWZJSGJndWgyekhVMTk0UEpmS0xUb2lOZklXMkQwdnJyb1NMcnZkWnNwNlVhanl4NFNLY3pURG9rZTZYaEEyWGtHQkRFSzRnNXBNcUY0YXRpX1p0M1d2TlJITVQ1X1lqWjljLVMwWnc?oc=5",
-          "publishedAt": "2026-11-29T21:25:07.000Z"
-        },
-        {
-          "title": "Kremlin says Europe hindering Ukraine peace prospects",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjRGR0tZREt5WndKaGFGNnF1U0EtVTIxdlRqQkZtN0xkeGZfSkRIeEhOdlpITmpydkFRN2UtWDJjdVZJTkVDRGxtaXF4bmE5MGJvOTd0ejE3VzUyWHBPZ1k0ejY4ZW5BVHU1bzl6bjNuQzQ5YXp4Qk5idm14YVNIcG5wVVE3MTlWYVhCb3I4ZlVUZ3N6dW5mZlpodw?oc=5",
-          "publishedAt": "2026-11-29T21:07:48.000Z"
-        },
-        {
-          "title": "Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnMxb0VxZVA4WC1wR1lFbFQ5MFYxaHVZWFZUTTMtOThueGUtd29BdjRqZG9iXzB4TXBDRWVyRHh2NG1yUnFMQzFmbEROSzFMUlR0U3pBcXBjU3dTeXhBaHk1UU0wYzQzYWFnbVc1OUkzbkhINmJzczdWX3pKbUFOdDZmVUtOS0hpbUtocE9aVXkzbWVZTzlvVGZVMnRxQkNTeXlPRzgydXdYX2M?oc=5",
-          "publishedAt": "2026-11-29T16:19:22.000Z"
-        },
-        {
-          "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
-          "publishedAt": "2026-11-29T16:02:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-11-30T01:39:19.834684+00:00",
+      "asOf": "2026-11-30T10:39:56.797405+00:00",
       "date": "2026-11-30",
       "entries": [
         {

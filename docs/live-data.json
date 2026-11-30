@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-11-29T19:20:36.415145+00:00",
+  "generatedAt": "2026-11-30T01:39:26.413727+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-11-29T19:20:36.311Z",
+      "asOf": "2026-11-30T01:39:20.298Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 21.2,
-          "wins": 57.9
-        },
-        {
-          "name": "Boston Celtics",
-          "champion": 10.1,
-          "wins": 51.1
+          "champion": 22.6,
+          "wins": 58.6
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.7,
-          "wins": 54.3
+          "champion": 10.4,
+          "wins": 54.1
+        },
+        {
+          "name": "Boston Celtics",
+          "champion": 8.7,
+          "wins": 50.4
         },
         {
           "name": "Los Angeles Lakers",
           "champion": 8.1,
-          "wins": 53.6
+          "wins": 54.1
         },
         {
-          "name": "Memphis Grizzlies",
+          "name": "Miami Heat",
           "champion": 6.8,
-          "wins": 51.1
+          "wins": 50.3
         }
       ]
     },
     "geo": {
-      "asOf": "2026-11-29T19:20:33.608Z",
+      "asOf": "2026-11-30T01:39:26.364Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 61
+          "score": null
         },
         {
           "name": "RUS / NATO",
-          "score": 71
+          "score": null
         },
         {
           "name": "ISR / IRN",
-          "score": 80
+          "score": null
         },
         {
           "name": "IND / PAK",
-          "score": 58
+          "score": null
         },
         {
           "name": "CHN / TWN",
-          "score": 45
+          "score": null
         },
         {
           "name": "CHN / JPN",
-          "score": 52
+          "score": null
         },
         {
           "name": "KOR / PRK",
-          "score": 48
+          "score": null
         },
         {
           "name": "USA / VEN",
-          "score": 14
+          "score": null
         },
         {
           "name": "GRC / TUR",
-          "score": 30
+          "score": null
         },
         {
           "name": "RUS / UKR",
-          "score": 87
+          "score": null
         },
         {
           "name": "USA / IRN",
-          "score": 95
+          "score": null
         },
         {
           "name": "CHN / PHL",
-          "score": 44
+          "score": null
         }
       ]
     },
     "power": {
-      "asOf": "2026-11-29T19:20:34.457Z",
+      "asOf": "2026-11-30T01:39:18.387Z",
       "headline": {
-        "score": 15,
+        "score": 6,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 15,
+          "score": 6,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-27 mHz",
-              "s": 15
+              "v": "8 mHz",
+              "s": 6
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 24,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "35.7%",
-              "s": 0
+              "v": "52%",
+              "s": 24
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-11-29T19:20:33.563Z",
+      "asOf": "2026-11-30T01:39:22.020Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 0
+      "ongoing": 23
     },
     "science": {
-      "asOf": "2026-11-29T19:20:33.340Z",
+      "asOf": "2026-11-30T01:39:17.735Z",
       "count": 45,
       "items": [
         {
@@ -161,8 +161,48 @@
       ]
     },
     "pax": {
-      "asOf": "2026-11-29T19:20:34.644Z",
+      "asOf": "2026-11-30T01:39:19.096Z",
       "items": [
+        {
+          "title": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcndfbzdIeVVSSE14QnItRnpDZHJURUdWZzBpVVp5SUc1UlVYb1BWQU44VTVPak1sM0VheGhiLTlhcXEzemdNajFCWlB5TkN1Q3BXRmlCRFBxdnJFMkE1Q1RaRUJLMzdjQUxkQzdteHRDT3B1TGtnQ2FNLTBuNm5hTlJ3ejBsTmhXekRoQjB6d9IBkgFBVV95cUxNZl9SZ2FMQS01dkhrNzBnMk83N0pXTnFhWEt0Y2xxdTNBNUdqUTdqanhnSFNTaldDRUxuNmJJX1pKbmlKWl92aEdrd2VkUEJNVnlMSVJuNlNJVFZ6cG9rYWdiQ19qUTgxTThZcEplemdta2JYUjNVMWtsSXhQUms2cXVfUF9mRUQzWkdobVdYWXRPQQ?oc=5",
+          "publishedAt": "2026-11-30T00:27:17.000Z"
+        },
+        {
+          "title": "Russia awaits Europe's stance before considering broader Ukraine negotiations",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1hfZGNRdFl6Y3BRMjhocVJFUFBUekhCZGYySFd3SEs2aEM4RFBqblFVdzNZRmZGaWxMMkNlUndOV1FIZDNGRzFEOEN0bWFDeDM2akx4SVVKM2lKY3dHZzF5dnlQWkpoMExUeW1kTHNYM0NSR0QxUC1LY1Z6UXNkVVBIYzVabzNndW9YNml3aUR2aU5HVzN0XzZ1VE1GcXJzMHBuakhRbFpfUERZbHZqRnB0S3Mya19MRlBlQzA5azE4NHlZQ1Br?oc=5",
+          "publishedAt": "2026-11-29T23:42:30.000Z"
+        },
+        {
+          "title": "Moldova's pro-Russian Gagauzia region elects proponent of president's EU campaign",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0xwR1ZabHRNa3hfQ3VuNE5RQnQ5SHFsY1RwUU4tY3VodVQzVU5BV2V0T2dvOTlGb0Y4ZXBGeXo1cnBUR1plTDJ0b3JXTkw4aVBUZlRtSnR3OG0taThvNmlfRmJOelBDVERtYnRmekEtdVh0M0pPZEFMN3hWMWFSVl9NaUQ5QU9ieDUtZzhIcFFueUg3S0lybFUwMF8?oc=5",
+          "publishedAt": "2026-11-29T22:58:05.000Z"
+        },
+        {
+          "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
+          "publishedAt": "2026-11-29T22:26:20.000Z"
+        },
+        {
+          "title": "Kremlin says Europe hindering Ukraine peace prospects",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbERfUHNlWnBmZ0FzbWlyN29CbDF6Nm42RGZncG1IN2JCbjJkcDNTcHFfamhEYnZVVXlBdkhsRDlVSF9rVUZpbFJ5VktlUllHSXlLM1dHN0xXU0t3dkxZS1hSY3RHQlZOWXhqNW5zTlB6djRHSWdRS3pUWWNiOGwxVFZrM3BjX1d0aUdKOHJIY0Z5Mnc0ejdXMVVlRzBrWEptYWFlaWJVeVR2ZWpUS0HSAa4BQVVfeXFMTWxEX1BzZVpwZmdBc21pcjdvQmwxejZuNkRmZ3BtSDdiQm4yZHAzU3BxX2poRGJ2VVV5QXZIbEQ5VUhfa1VGaWxSeVZLZVJZR0l5SzNXRzdMV1NLd3ZMWUtYUmN0R0JWTll4ajVuc05QenY0R0lnUUt6VFljYjhsMVRWazNwY19XdGlHSjhySGNGeTJ3NHo3VzFVZUcwa1hKbWFhZWliVXlUdmVqVEtB?oc=5",
+          "publishedAt": "2026-11-29T21:31:00.000Z"
+        },
+        {
+          "title": "Kremlin says Europe hindering Ukraine peace prospects",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqNTVBNFVEbHlTaC1hbk02MlNwcnlCREhJTzh1dTN1WFlnV3NnSG10SmFBNjdMRTUyeXd3VFVJOW5tc1JUMC0wSXZKb1ZBN29mcU03RDVUcTdLVFNFQ21PLXVodFZSZmV4djRNRVRaUnpvMTZkQ0ow?oc=5",
+          "publishedAt": "2026-11-29T21:25:07.000Z"
+        },
+        {
+          "title": "Kremlin says Europe hindering Ukraine peace prospects",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdDltR1Z3NEc2cWk1VGVkQWZJSGJndWgyekhVMTk0UEpmS0xUb2lOZklXMkQwdnJyb1NMcnZkWnNwNlVhanl4NFNLY3pURG9rZTZYaEEyWGtHQkRFSzRnNXBNcUY0YXRpX1p0M1d2TlJITVQ1X1lqWjljLVMwWnc?oc=5",
+          "publishedAt": "2026-11-29T21:25:07.000Z"
+        },
+        {
+          "title": "Kremlin says Europe hindering Ukraine peace prospects",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjRGR0tZREt5WndKaGFGNnF1U0EtVTIxdlRqQkZtN0xkeGZfSkRIeEhOdlpITmpydkFRN2UtWDJjdVZJTkVDRGxtaXF4bmE5MGJvOTd0ejE3VzUyWHBPZ1k0ejY4ZW5BVHU1bzl6bjNuQzQ5YXp4Qk5idm14YVNIcG5wVVE3MTlWYVhCb3I4ZlVUZ3N6dW5mZlpodw?oc=5",
+          "publishedAt": "2026-11-29T21:07:48.000Z"
+        },
         {
           "title": "Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnMxb0VxZVA4WC1wR1lFbFQ5MFYxaHVZWFZUTTMtOThueGUtd29BdjRqZG9iXzB4TXBDRWVyRHh2NG1yUnFMQzFmbEROSzFMUlR0U3pBcXBjU3dTeXhBaHk1UU0wYzQzYWFnbVc1OUkzbkhINmJzczdWX3pKbUFOdDZmVUtOS0hpbUtocE9aVXkzbWVZTzlvVGZVMnRxQkNTeXlPRzgydXdYX2M?oc=5",
@@ -172,71 +212,23 @@
           "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
           "publishedAt": "2026-11-29T16:02:00.000Z"
-        },
-        {
-          "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSS0tblIxMWtNMGpYcGZJSEVqS3FCSUpMdVFJZGxKNnY5WDUwWnNxekJna3EyejdYSmdpaTlMTURVaDVUb21LV2t4SzJ6aEZCeURmOWNTV1NKVHVkUUZ6WF84bTNoRm5mQXBJSnppdnduekJRblBzeGxvSTRzVGpJZnpCQkptc2NkMkVJdXNoS2ZvUVN0ZDZXVERQb1AxUTlKeS1QcjI3dEpQcmlhVWpwWTJ4WEhnRkxkNFdCZlpkeGR6QkZHM3BLejNYZzVzZw?oc=5",
-          "publishedAt": "2026-11-29T15:10:56.000Z"
-        },
-        {
-          "title": "Ukraine Ready for Ceasefire Along Current Front Line and Peace Talks, Zelenskyy Says",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaURZQndGTnVCbkg2anEtbWFoSGlOQXoybm10WExyNkRPV25VQzdWMGszZlBEZXR0a3huTGtSSDBpOWNYUnBZZTNPUkliZU53YklGSmNmcWZhbS0yMzVVWlA2ZjY4M3dQS1phY3I2TFBaQlV5V29ULU1YVkVINVNQZzE0LXk2TTdBd0phamdqY1NnSWF5NzM3OUZJTWlvTkFad1pkaGlOT0k5anI1ZDE3Vzk3SzBTYXJTclh2eHpQT1pBTHhiWDNrVjVR?oc=5",
-          "publishedAt": "2026-11-29T14:02:58.000Z"
-        },
-        {
-          "title": "Zelensky rejects US-mediated peace deal with Russia that ‘makes Ukraine pay’",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWF1X2xqemVHRkxKVERtVUJqdWFkOTJ4UEVtVnVVaTRScklVVUNOWHYxVVZRamFMVndpNERJbHRRaGZJRUhqSkI0V2syU0hwUVZoUUNnN3FuZndvREpIUDh0cUl2N1ExSUN5R0MyZFAwN3ZkUGFmcEk4cXhhek9CaEI2djdnb2vSAYwBQVVfeXFMT2pQOGNCUFRrNWlQNF9HQnZEd3JQQThwbFRqUGY0UG5kOUItSk5nT1hEMjI4Y3pwV3JGbmc1QllmY0M2bmk5MUg5MUVPUzlzRnJNUDJoOTVNUmxpWmJ3dWU4dXpOQ1R3V1FDQXBNTEtOUGdrV0RBYjRtWGRuSUUyTkN0ZHV4VUdPLU9EdGs?oc=5",
-          "publishedAt": "2026-11-29T14:01:00.000Z"
-        },
-        {
-          "title": "Zelensky Says He Is Making a ‘Very Big Compromise’ to Putin",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaDBWcWZ0WkE5T0wyQWhEWFdoTWRrTk5kd055WjVRNTFtVmV3OVFZazRRdUVFbWRqbjhaaWgzSnVIVHZPbmhvWUd0MGZOelVDeFNKbDF4b0VuSk85dnAxaEdJNFI3dTlRTGxQRlF2MFdxOUpzanlGa3Jva1JxbWlxb2dWOTVPck9EM3RyS19HT3pDdzRqbUE?oc=5",
-          "publishedAt": "2026-11-29T13:40:00.000Z"
-        },
-        {
-          "title": "As Russia stalls in Ukraine, Putin escalates against Europe",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTh6enFlMlJodHMzX2hLY0VkWVdpMHJzQ0NXcUstMjlpMEJUZkJZb2QyMWVqWTN1NE9fbHBiTG9ESXlSeWU2blZVc2gtTFlaS2JSRFVUcnJVTUkzSWQxMnJNVk4taWd4d3FJa25nbHJiRjkyMmhSQVRLZ1NVcWZWcnVxNWtqcTQ2S1B2SGFqSUZCU2t2dDlKQnYzRVpyeGJRU1Z6VjBLTHFxQUFGZlBV?oc=5",
-          "publishedAt": "2026-11-29T13:28:00.000Z"
-        },
-        {
-          "title": "Ukraine ready for ceasefire along current front line: Zelenskyy",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5ZnpQejlXcE8zMkpSV3dqbXp2RVQ1Q0hJV2d6SDctN0pYOHNjNS1TblQwU0Z0R05HYmRiSGo1YWlablE5MkU1OGVlYTRmU3plWVZHOEM4cno?oc=5",
-          "publishedAt": "2026-11-29T11:40:12.000Z"
-        },
-        {
-          "title": "Ukraine's Zelenskyy open to cease-fire along current front line",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmxNcnBuTGRXdTVZSC15UTZ3elF3ZWJzQXNKUk9YOFZubk0wb2tUMm9Pdk91aXFFX1pFOVBKSFdiNS1KRkJNQlcwZEdoZUZnQmxWVGJzTkVUTnFuVjhrd0lmN1NLSF8tR1k3Rkxfdm5FUXpQRW1RT01BOFFTdkZQeS05eHpiSEswT25CNFlTMDhIUnY0Mk4yelgwd3UzcGdobWNva2QxU3l6UdIBqgFBVV95cUxPYmxNcnBuTGRXdTVZSC15UTZ3elF3ZWJzQXNKUk9YOFZubk0wb2tUMm9Pdk91aXFFX1pFOVBKSFdiNS1KRkJNQlcwZEdoZUZnQmxWVGJzTkVUTnFuVjhrd0lmN1NLSF8tR1k3Rkxfdm5FUXpQRW1RT01BOFFTdkZQeS05eHpiSEswT25CNFlTMDhIUnY0Mk4yelgwd3UzcGdobWNva2QxU3l6UQ?oc=5",
-          "publishedAt": "2026-11-29T11:39:00.000Z"
-        },
-        {
-          "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjl1X1UzM3FncFdFMk44Y3VjOEFUdExCYU1zN3R1enJmU2JrTktxT1BqNlN4VGJCeE0zNTFLSHJ4dTI5TTVpRlI4NzFVLV9kS2psNkU1QUY0MVVFMnNuSE5ncmxQa3FDTktWMVJYY2lJbnd4VmszVkgyY2VQMXJoQWY0Rk12ak92YzhYVTlvUVNXYTBkQXpsaUtPcw?oc=5",
-          "publishedAt": "2026-11-29T10:25:29.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-11-29T19:20:35.014813+00:00",
-      "date": "2026-11-29",
+      "asOf": "2026-11-30T01:39:19.834684+00:00",
+      "date": "2026-11-30",
       "entries": [
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
+          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

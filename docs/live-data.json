@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-11-30T10:39:59.323837+00:00",
+  "generatedAt": "2026-11-30T23:44:53.466596+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-11-30T10:39:58.244Z",
+      "asOf": "2026-11-30T23:44:52.089Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 22.9,
-          "wins": 58.7
+          "champion": 24.6,
+          "wins": 58.8
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.1,
-          "wins": 54.2
-        },
-        {
-          "name": "Los Angeles Lakers",
-          "champion": 8.8,
-          "wins": 54.2
+          "champion": 9.9,
+          "wins": 54.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 8.4,
-          "wins": 50.2
+          "champion": 8.6,
+          "wins": 50
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "champion": 8,
+          "wins": 54
         },
         {
           "name": "Miami Heat",
-          "champion": 7.1,
-          "wins": 50.4
+          "champion": 6.6,
+          "wins": 50.6
         }
       ]
     },
     "geo": {
-      "asOf": "2026-11-30T10:39:55.337Z",
+      "asOf": "2026-11-30T23:44:49.467Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 44
+          "score": 53
         },
         {
           "name": "RUS / NATO",
-          "score": 58
+          "score": 51
         },
         {
           "name": "ISR / IRN",
-          "score": 65
+          "score": 86
         },
         {
           "name": "IND / PAK",
-          "score": 45
+          "score": 61
         },
         {
           "name": "CHN / TWN",
-          "score": 57
+          "score": 60
         },
         {
           "name": "CHN / JPN",
@@ -61,71 +61,71 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 13
+          "score": 4
         },
         {
           "name": "USA / VEN",
-          "score": 27
+          "score": 36
         },
         {
           "name": "GRC / TUR",
-          "score": 40
+          "score": 36
         },
         {
           "name": "RUS / UKR",
-          "score": 75
+          "score": 69
         },
         {
           "name": "USA / IRN",
-          "score": 91
+          "score": 92
         },
         {
           "name": "CHN / PHL",
-          "score": 40
+          "score": 42
         }
       ]
     },
     "power": {
-      "asOf": "2026-11-30T10:39:55.670Z",
+      "asOf": "2026-11-30T23:44:49.821Z",
       "headline": {
-        "score": 6,
-        "system": "Μεγάλη Βρετανία",
+        "score": 11,
+        "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 5,
+          "score": 11,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "3 mHz",
-              "s": 5
+              "v": "17 mHz",
+              "s": 11
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 32,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "55.9%",
-              "s": 32
+              "v": "37.5%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-11-30T10:39:59.226Z",
+      "asOf": "2026-11-30T23:44:53.358Z",
       "down": 1,
-      "degraded": 4,
-      "ongoing": 23
+      "degraded": 2,
+      "ongoing": 24
     },
     "science": {
-      "asOf": "2026-11-30T10:39:54.957Z",
+      "asOf": "2026-11-30T23:44:49.073Z",
       "count": 45,
       "items": [
         {
@@ -161,74 +161,78 @@
       ]
     },
     "pax": {
-      "asOf": "2026-11-30T10:39:56.395Z",
+      "asOf": "2026-11-30T23:44:50.587Z",
       "items": [
         {
-          "title": "Zelenskyy Says He Won’t Accept Trump-Backed Russia Peace Deal That Makes Ukraine ‘Pay’ for Ending War: 'I",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVURtNkZraFJ3Z0VuQUdMWExaZVBQT3dLaGJEcUlxNmpuS1NRRkJsTkZXU2ZFVVk5bE12ZFJfY3JNU0hYZExWMVpTTnlza0lFeTc5ZHRQSlZPSGlvenc0U004TzlrS2UzN0V6Mlo1S25Ndm41LXI5T3diU3pHUUd1T2RqWXUzZXpmejRtUktnVklyYThaNW1UclZHdnFTOUVyQXB3ZGJGSERUbUxkYUlEX1diSUE3aGNYMFQyQXBVaUY0dnlfUW5lZS1BalhMaTZWQkFRUF9oazU0M2FCRGlyT00xcHQ5alNENUpDNmR1MWR3UWF1MUlfUnRWNmU?oc=5",
-          "publishedAt": "2026-11-30T09:39:39.000Z"
+          "title": "Ukraine's Zelenskiy discusses security guarantees with top NATO commander",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5",
+          "publishedAt": "2026-11-30T22:26:08.000Z"
         },
         {
-          "title": "Russia wants clarity on Europe's stance before widening Ukraine talks",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0hxYS1EZWFSaTNmS3NTRHJCalAxdVh0X0FFWk14QjFoX0FqbmpjM3R3VllCU0lrcDlpRXdhVkNMMzEzQnU2ZWkyRGNUbzlOQkVNRFBzdmFEYzZIVGRUQThpTzFhbmp4UHJmc25iZG9yZlhuTXRIZWhnYTJKVHd6ZExUc3lKRGltekdPOExWUmlLU0xRc3F6MGFzTWVKSmVyTkNLRG1PcDhWeE0?oc=5",
-          "publishedAt": "2026-11-30T08:35:30.000Z"
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-30T22:03:24.000Z"
         },
         {
-          "title": "Lavrov says Russia open to European talks but demands clarity on Ukraine position",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQ3htNDl6SzI5N3ZyTDRZa2VLZWlnaUZudTZneGdoNXZETVN0cVV1Y1hIeHZzZUduVGNndzJQSHE4OW1pejIxN2F2TGF2ODlVS3hvcGJzTDA?oc=5",
-          "publishedAt": "2026-11-30T07:56:34.000Z"
+          "title": "Families divided as Estonia shuts border with Russia",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
+          "publishedAt": "2026-11-30T22:02:45.000Z"
         },
         {
-          "title": "Russia ready to host European representatives for Ukraine talks but wants to hear their terms: Lavrov",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM3drOUEyb3dUNTFRa1l6Umh1b0NTSldReGhwYWpRNk5KUTNnNDJvUkVnSzNYbnlpdzRTSWxjdFRlUThvNVBWYk5TaUpjNjMxNmlScm91Q1o3Z2NhNGhGN0Y4Mm9idkkzVHR4ZXh3WGtuaWNONjhCc2hReS02QjlFYURWTWlqTUc4SXFZTVpGS1o3MzBldkJ2N3N4SThycWpFcGZMUHV6eEZGcVFLWG9EMkx3V0MyWWo2OVZSRFhBNzg1THNSdlFPT2dHOW4tU2VLa21TOTBwWl8?oc=5",
-          "publishedAt": "2026-11-30T06:48:37.000Z"
+          "title": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUpyWmdwdkZ1WnpCcHJjbFl4TUVQeGlFWDlmSFJ2WE1kUllnNTJ1OE1jT2l1R3VnckxjWm5PY3k2VDZMRTlCSGFWZHpzSnJqcXZ2aTRIZzhpMmdDLV83RE1KaC1aVnVQLVl6XzhuZEpSbHRXcUhtYjV4RGZfTm1SdlNMR1VFQm5qWU1ObC1WVWR2RHJkS1hWRzNzS0FyQ1JrSXlrNFYzbjFmZ2FyUHZjbTNQYkZaQ1FqbVRqaWZoczQ?oc=5",
+          "publishedAt": "2026-11-30T21:54:00.000Z"
         },
         {
-          "title": "Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVVHNHd5R1ZnWG9rS2dMZzdNSm44ZEl2a3RmdDFKVmdLdU9iTEhwYVphM09BWDdXT2JiaHZsUTZ6ZFZ1R1czMWhFaktGN1FXXzd1YWQtWkF0dlVsTFROdnh2dnlhN21CaVVtM2ZZT3J6V21FTV9HRkV5MTdIOGNfUE9TcS1NOGJOZ2dQZGRuLWpNN2VRNm5taXZXbzVfTGw2a0txS3dJSndFRm44MWZoaVdSaDdoUHl6eFRyZURiY2ZEMDRl?oc=5",
-          "publishedAt": "2026-11-30T06:31:43.000Z"
+          "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+          "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-11-30T20:54:00.000Z"
         },
         {
-          "title": "Kremlin hopes for trilateral talks on Ukraine by end of year",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TTUdKSGFmcHJVR2dLdUEwdzNiTEJTanRtMjNyN18wUTRZeEdIMF9wcy1fWUk3M1B3eE1xM1E0RDBoODRlYWoxUFNTdDQ0Qjl6bmxjUS1pWnQ3QmU4N0NRaEp3aTnSAXBBVV95cUxPeU4yUVAybWI1ZXkyMEwtem5teXFndTFZTHlHSnVvQ3VucnA4S1V0aEIyVFhZdHRvMS1zdkttZnJZS1h0TFhEREJQQTh1b3VmYmVGMXdjbEF4NU0xYnFCLXlrZDltaVk2STBiSG80UVlq?oc=5",
-          "publishedAt": "2026-11-30T05:49:00.000Z"
+          "title": "Kyiv hospital races to keep lights on as Russia strikes worsen",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWdmOWw4MkVLWVVHdnNmR1BZOGRXYTZ1blhpRlpLUDhUZXFSOFNuMmdYNXNNYlZWRW9KRTJUWDZfVG4zbWJ6S0JKbURSTEY4QWVtN1dFUTZRa3h4MjJLNGhndWp3WDBXSW1GRW05WHIxOFpEQ1R3eHhDYk9oSUh2TFZpUVNJSGhiT0pmVjNFQ08wMXBmT0NhWWFPRQ?oc=5",
+          "publishedAt": "2026-11-30T20:52:57.000Z"
         },
         {
-          "title": "Estonia to shut border with Russia over alleged sabotage plot",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGZVd1pOZHdIUVM4T01TR3NZVW5oOGMtTGU1NlozVlN3RjJiODBOTEZub0pZZWdUUFdOcVB6WnI0ZUdTYXZXUXBNRzhqcW43VkVnUHFvQzF5dHR4bTZYb0p5T1VhQ2dnbV9PR3BMM19tcWFGa2k4OWJSbE9HS3dLLTJVSm5mMFRNYXYwbVBfc1Q?oc=5",
-          "publishedAt": "2026-11-30T03:36:43.000Z"
+          "title": "Europe, Russia to Hold Talks Ahead of Next Abu Dhabi Meeting",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11bkZqM2hRd2RCSk5WQTRfVzExVV9Nc0gxMUdBVzBzR3Bjbzh1QUYwMldrcE5SRXVjVklBRVhIUW5udktKYVZfQjFZYw?oc=5",
+          "publishedAt": "2026-11-30T19:57:04.000Z"
         },
         {
-          "title": "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjc2eXN3eUJuNFl1VGZHc245VVVoTHFsblNkZDJ2T0hveWVWak9KN3ViV08tNk1Jb3pYM1Yydi1uTVZuQU5IMzJuYzMxYnRWcmRySTRwYzJ1Q3dZbjBBQWMyNVFQeE1qSkpvNzBlVXRwc2tvZFdtcWxZR1RkNUJSU2lrcTcxd0xPWWNiRG8xR2dlaEtkV2IzVU9ENDRsWEpGRFM4SnVZaFhBNGZ5c1V1VVR2QVp3dUxKaFJCLUJfUXdnbXd6VXFBSG13V3BQdVdVdl9Ba0pNeG5mcTIyTEJtSXI0M2FtV0E?oc=5",
-          "publishedAt": "2026-11-30T01:07:15.000Z"
+          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+          "publishedAt": "2026-11-30T19:50:30.000Z"
         },
         {
-          "title": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcndfbzdIeVVSSE14QnItRnpDZHJURUdWZzBpVVp5SUc1UlVYb1BWQU44VTVPak1sM0VheGhiLTlhcXEzemdNajFCWlB5TkN1Q3BXRmlCRFBxdnJFMkE1Q1RaRUJLMzdjQUxkQzdteHRDT3B1TGtnQ2FNLTBuNm5hTlJ3ejBsTmhXekRoQjB6d9IBkgFBVV95cUxNZl9SZ2FMQS01dkhrNzBnMk83N0pXTnFhWEt0Y2xxdTNBNUdqUTdqanhnSFNTaldDRUxuNmJJX1pKbmlKWl92aEdrd2VkUEJNVnlMSVJuNlNJVFZ6cG9rYWdiQ19qUTgxTThZcEplemdta2JYUjNVMWtsSXhQUms2cXVfUF9mRUQzWkdobVdYWXRPQQ?oc=5",
-          "publishedAt": "2026-11-30T00:27:17.000Z"
+          "title": "Europe-Russia Call Expected Ahead of Next Round of Abu Dhabi Peace Talks",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXEwVkk3Rm1XZ0JQNlFUVzhYalBpdm9zbVlyVUxmdU41d0pjLW1yZENIZVZuNHloMnV3RmlWTzFrME1vdm9rRFBLVS11cTJwemY5cEFvVGhqeWY3YTE5eU5vcmM1bEhubms4NXlxbE9iZG1wMFAya25VMzJlZ0ZqTDlJcmlKcml3MlZfZkdXcFkwMzVUMGluUzI4UTZkM1NJdTM0WkEyQ29ZSmJvUW5z?oc=5",
+          "publishedAt": "2026-11-30T19:49:12.000Z"
         },
         {
-          "title": "Kremlin says Europe hindering Ukraine peace prospects",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbERfUHNlWnBmZ0FzbWlyN29CbDF6Nm42RGZncG1IN2JCbjJkcDNTcHFfamhEYnZVVXlBdkhsRDlVSF9rVUZpbFJ5VktlUllHSXlLM1dHN0xXU0t3dkxZS1hSY3RHQlZOWXhqNW5zTlB6djRHSWdRS3pUWWNiOGwxVFZrM3BjX1d0aUdKOHJIY0Z5Mnc0ejdXMVVlRzBrWEptYWFlaWJVeVR2ZWpUS0HSAa4BQVVfeXFMTWxEX1BzZVpwZmdBc21pcjdvQmwxejZuNkRmZ3BtSDdiQm4yZHAzU3BxX2poRGJ2VVV5QXZIbEQ5VUhfa1VGaWxSeVZLZVJZR0l5SzNXRzdMV1NLd3ZMWUtYUmN0R0JWTll4ajVuc05QenY0R0lnUUt6VFljYjhsMVRWazNwY19XdGlHSjhySGNGeTJ3NHo3VzFVZUcwa1hKbWFhZWliVXlUdmVqVEtB?oc=5",
-          "publishedAt": "2026-11-29T21:31:00.000Z"
+          "title": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE1sTmczM29KOThqVlkteHhLUDc5eDVYLWFfenp1QUg0QXdUVXUzTVVaTHY2RW5zRlpONDBVZzMycWNmZHNMVERUaU1hVzk4Zjc1T21QTVZvTHQxVDd4cDhxbkhnb3ZaOXROT2pPRFBVYmJBMF94U0hDM1JDLW1vR0ZCSzhhM0cyRWxpMUs4aExaanJVaDZydw?oc=5",
+          "publishedAt": "2026-11-30T18:59:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-11-30T10:39:56.797405+00:00",
-      "date": "2026-11-30",
+      "asOf": "2026-11-30T23:44:50.943405+00:00",
+      "date": "2026-12-01",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Άγιος Δημήτριος",
+          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

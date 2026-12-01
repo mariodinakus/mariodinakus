@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-11-30T23:44:53.466596+00:00",
+  "generatedAt": "2026-12-01T12:20:44.613065+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-11-30T23:44:52.089Z",
+      "asOf": "2026-12-01T12:20:38.152Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 24.6,
-          "wins": 58.8
+          "champion": 24.5,
+          "wins": 58.3
+        },
+        {
+          "name": "Boston Celtics",
+          "champion": 10.4,
+          "wins": 51
         },
         {
           "name": "Houston Rockets",
           "champion": 9.9,
-          "wins": 54.3
-        },
-        {
-          "name": "Boston Celtics",
-          "champion": 8.6,
-          "wins": 50
-        },
-        {
-          "name": "Los Angeles Lakers",
-          "champion": 8,
-          "wins": 54
+          "wins": 54.6
         },
         {
           "name": "Miami Heat",
           "champion": 6.6,
-          "wins": 50.6
+          "wins": 50.2
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "champion": 6.4,
+          "wins": 52.7
         }
       ]
     },
     "geo": {
-      "asOf": "2026-11-30T23:44:49.467Z",
+      "asOf": "2026-12-01T12:20:35.231Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 53
+          "score": 64
         },
         {
           "name": "RUS / NATO",
-          "score": 51
+          "score": 59
         },
         {
           "name": "ISR / IRN",
@@ -49,31 +49,31 @@
         },
         {
           "name": "IND / PAK",
-          "score": 61
-        },
-        {
-          "name": "CHN / TWN",
           "score": 60
         },
         {
+          "name": "CHN / TWN",
+          "score": 31
+        },
+        {
           "name": "CHN / JPN",
-          "score": 48
+          "score": 40
         },
         {
           "name": "KOR / PRK",
-          "score": 4
+          "score": 15
         },
         {
           "name": "USA / VEN",
-          "score": 36
+          "score": 40
         },
         {
           "name": "GRC / TUR",
-          "score": 36
+          "score": 45
         },
         {
           "name": "RUS / UKR",
-          "score": 69
+          "score": 86
         },
         {
           "name": "USA / IRN",
@@ -81,142 +81,142 @@
         },
         {
           "name": "CHN / PHL",
-          "score": 42
+          "score": 38
         }
       ]
     },
     "power": {
-      "asOf": "2026-11-30T23:44:49.821Z",
+      "asOf": "2026-12-01T12:20:35.904Z",
       "headline": {
-        "score": 11,
-        "system": "Ηπειρωτική Ευρώπη",
+        "score": 8,
+        "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 11,
+          "score": 4,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "17 mHz",
-              "s": 11
+              "v": "-4 mHz",
+              "s": 4
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 84,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "37.5%",
-              "s": 0
+              "v": "81.8%",
+              "s": 84
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-11-30T23:44:53.358Z",
+      "asOf": "2026-12-01T12:20:44.516Z",
       "down": 1,
-      "degraded": 2,
+      "degraded": 3,
       "ongoing": 24
     },
     "science": {
-      "asOf": "2026-11-30T23:44:49.073Z",
+      "asOf": "2026-12-01T12:20:35.069Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2611.37959v1",
-          "title": "New Axion-Induced Effects in Mechanical Quantum Sensors",
-          "url": "https://arxiv.org/abs/2611.37959v1",
-          "published": "2026-11-27T18:59:59.000Z"
+          "id": "arxiv:2611.41911v1",
+          "title": "Quantum limits of adiabatic drift filtering",
+          "url": "https://arxiv.org/abs/2611.41911v1",
+          "published": "2026-11-30T18:59:53.000Z"
         },
         {
-          "id": "arxiv:2611.37950v1",
-          "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
-          "url": "https://arxiv.org/abs/2611.37950v1",
-          "published": "2026-11-27T18:59:10.000Z"
+          "id": "arxiv:2611.41896v1",
+          "title": "From boundary data to bound states IV: Waveforms",
+          "url": "https://arxiv.org/abs/2611.41896v1",
+          "published": "2026-11-30T18:57:09.000Z"
         },
         {
-          "id": "arxiv:2611.37949v1",
-          "title": "Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope",
-          "url": "https://arxiv.org/abs/2611.37949v1",
-          "published": "2026-11-27T18:59:03.000Z"
+          "id": "arxiv:2611.41892v1",
+          "title": "Correlation functions from integrability: 2D fishnets",
+          "url": "https://arxiv.org/abs/2611.41892v1",
+          "published": "2026-11-30T18:55:08.000Z"
         },
         {
-          "id": "arxiv:2611.37937v1",
-          "title": "Entanglement oscillations from flavour coherence",
-          "url": "https://arxiv.org/abs/2611.37937v1",
-          "published": "2026-11-27T18:57:31.000Z"
+          "id": "arxiv:2611.41890v1",
+          "title": "Dicke superradiance without entanglement: an exact spin-coherent-state diffusion",
+          "url": "https://arxiv.org/abs/2611.41890v1",
+          "published": "2026-11-30T18:54:14.000Z"
         },
         {
-          "id": "arxiv:2611.37935v1",
-          "title": "Simulation-based forward modelling of the ACT thermal Sunyaev-Zel'dovich profile around DESI luminous red galaxies",
-          "url": "https://arxiv.org/abs/2611.37935v1",
-          "published": "2026-11-27T18:57:02.000Z"
+          "id": "arxiv:2611.41889v1",
+          "title": "Communication Bandwidth Limits of Rydberg-Atom Receivers",
+          "url": "https://arxiv.org/abs/2611.41889v1",
+          "published": "2026-11-30T18:54:09.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-11-30T23:44:50.587Z",
+      "asOf": "2026-12-01T12:20:36.502Z",
       "items": [
         {
-          "title": "Ukraine's Zelenskiy discusses security guarantees with top NATO commander",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5",
-          "publishedAt": "2026-11-30T22:26:08.000Z"
+          "title": "Kremlin welcomes Meloni’s readiness for talks with Russia",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVTJySmdWOU1PV3ZHVjdtcTNMWHprRTk1eGp0RE00ck9RMEtKMGxPdGpKWVNHZ2pBV1ZKdThiMnQ2alcxTExkUUJJVThlZXBoYWpBMldyYldySlFtS2JLbnpLa0dEMXZKVXRaUzltTGJ6UU5rZTlZWHhtT1hMZ0tJM05YTzhfaU5GTmdjYm5iVVAyM3ZBU2Jj?oc=5",
+          "publishedAt": "2026-12-01T12:14:18.000Z"
         },
         {
-          "title": "Estonia's border shutdown with Russia poses dilemma for families",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-30T22:03:24.000Z"
+          "title": "At least five killed in Russian air strikes on Kyiv, officials say",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1RVU3FKTFlKUHRsUmtuWmdWS0lWTUt6d2M3bHpFRVg5ODFVYWJNVEFfM2RiRzd3MXRMZm9sVmxtNVRTN3dYajF6VTF3NjFONXVURGRLemhLVnRPVjlNdFlxX0xLTG8yZEJBMllDQ0J1MDR1WlVrTUNSc3gyY05VSnp1Ni1zWDVHYzNSakZ2LVBpdjEyZzNkQ0dBY2N6cGRlQlVMY3ZTUFR0cGdEQk54RkFvTVpJYXpRa0V0VWZhaGlSTFE?oc=5",
+          "publishedAt": "2026-12-01T12:00:43.000Z"
         },
         {
-          "title": "Families divided as Estonia shuts border with Russia",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
-          "publishedAt": "2026-11-30T22:02:45.000Z"
+          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+          "publishedAt": "2026-12-01T11:56:17.000Z"
         },
         {
-          "title": "Kushner interview raises questions over US role in Russia-Ukraine talks",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUpyWmdwdkZ1WnpCcHJjbFl4TUVQeGlFWDlmSFJ2WE1kUllnNTJ1OE1jT2l1R3VnckxjWm5PY3k2VDZMRTlCSGFWZHpzSnJqcXZ2aTRIZzhpMmdDLV83RE1KaC1aVnVQLVl6XzhuZEpSbHRXcUhtYjV4RGZfTm1SdlNMR1VFQm5qWU1ObC1WVWR2RHJkS1hWRzNzS0FyQ1JrSXlrNFYzbjFmZ2FyUHZjbTNQYkZaQ1FqbVRqaWZoczQ?oc=5",
-          "publishedAt": "2026-11-30T21:54:00.000Z"
+          "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+          "publishedAt": "2026-12-01T11:55:58.000Z"
         },
         {
-          "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
-          "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-11-30T20:54:00.000Z"
+          "title": "Russia proposes local ceasefire to repair power line at Zaporizhzhia nuclear plant",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JRVFKOHc0b1k1YW5qRTJVSXZnNUpaMkY1SnJWU1RRTElhdlZENklQYWlnVktSaDRXalZmWHBKTzZoN3BnczZ1VWNkNC1uVlBSZHVZ?oc=5",
+          "publishedAt": "2026-12-01T11:48:32.000Z"
         },
         {
-          "title": "Kyiv hospital races to keep lights on as Russia strikes worsen",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWdmOWw4MkVLWVVHdnNmR1BZOGRXYTZ1blhpRlpLUDhUZXFSOFNuMmdYNXNNYlZWRW9KRTJUWDZfVG4zbWJ6S0JKbURSTEY4QWVtN1dFUTZRa3h4MjJLNGhndWp3WDBXSW1GRW05WHIxOFpEQ1R3eHhDYk9oSUh2TFZpUVNJSGhiT0pmVjNFQ08wMXBmT0NhWWFPRQ?oc=5",
-          "publishedAt": "2026-11-30T20:52:57.000Z"
+          "title": "Kiev holds meeting with NATO, EU; Russia demands stance clarification",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0xWN0ZqR19vTzV5YWwzbmNQOEt4czBCbVNFTGtZU3JlUlN1ZV8wSTlLSTVvazBfcEJBWWZPd2I0YkRHcEs2bW1RRzQzenRWUElscHhjeGtjYm5HZG8zdU1CX1dBN3dxNXdFZDVXN1g4MnpfeXVZeFZuLXlJNkhvSjRmdHBRa2xPcHRXV1p5WGlnTTViWFhUMDBKeDM3NWtHSG10aWpnMEZnWVhnWGh4VGx4UFBVd3dQU2dB?oc=5",
+          "publishedAt": "2026-12-01T11:48:05.000Z"
         },
         {
-          "title": "Europe, Russia to Hold Talks Ahead of Next Abu Dhabi Meeting",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11bkZqM2hRd2RCSk5WQTRfVzExVV9Nc0gxMUdBVzBzR3Bjbzh1QUYwMldrcE5SRXVjVklBRVhIUW5udktKYVZfQjFZYw?oc=5",
-          "publishedAt": "2026-11-30T19:57:04.000Z"
+          "title": "Russia fires 40 missiles at Ukraine: Zelensky",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpLWUybVFwcjM2XzRlMDAzN3RRTGdBTTlxb0Vnc0dpclhuTVVtZXlxdE8xZmpMeFBIdUpZ?oc=5",
+          "publishedAt": "2026-12-01T11:37:01.000Z"
         },
         {
-          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-          "publishedAt": "2026-11-30T19:50:30.000Z"
+          "title": "Zelenskyy says Russia attacked Ukraine with 40 missiles and nearly 100 drones",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EdC1NZzJYV01WTTgzdDVITEtfUF9oWmczT2VWM09Qcl9NRlpQUlNCenNXb0l2RXBKa2pyQzlPOXYzamhMTEdZR0V5aG41Q3FEMmtDdjhKZExfbnllck5aOWh6eFbSAXBBVV95cUxOcl8xNldzRGIxNE1YckJCUXZiMElTbE9RVUZ0VGhhY1NJdlY1dEFmbWxUMmtOVmtVS2pjcnprcGxIRGVSZkQ1RGQ5TkVMZmE4RnRlakw5Zl9ualBzdDZfdzVIMlZTRHd2Y0Uxd0dXS2Yy?oc=5",
+          "publishedAt": "2026-12-01T11:37:00.000Z"
         },
         {
-          "title": "Europe-Russia Call Expected Ahead of Next Round of Abu Dhabi Peace Talks",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXEwVkk3Rm1XZ0JQNlFUVzhYalBpdm9zbVlyVUxmdU41d0pjLW1yZENIZVZuNHloMnV3RmlWTzFrME1vdm9rRFBLVS11cTJwemY5cEFvVGhqeWY3YTE5eU5vcmM1bEhubms4NXlxbE9iZG1wMFAya25VMzJlZ0ZqTDlJcmlKcml3MlZfZkdXcFkwMzVUMGluUzI4UTZkM1NJdTM0WkEyQ29ZSmJvUW5z?oc=5",
-          "publishedAt": "2026-11-30T19:49:12.000Z"
+          "title": "Russian missile attacks kill 5 in Ukraine, leading to early morning panic in Kyiv",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVW9KU2Y3UkszRDFQTWNPODVlQTdZOGZjbWZITjU2bUY5S0MwLXp6WmFQNEVkV2FTWGcyZEJSby1TV2VpZTg2eFc2Z1ZEZ1VjYWlORU92QjVMY2YtQWtEdXFxQWNpaUxBT21XQ3ZkcnZ2MVdjNHZMWWsxMVRrRUdBaTgtZ00?oc=5",
+          "publishedAt": "2026-12-01T11:33:53.000Z"
         },
         {
-          "title": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE1sTmczM29KOThqVlkteHhLUDc5eDVYLWFfenp1QUg0QXdUVXUzTVVaTHY2RW5zRlpONDBVZzMycWNmZHNMVERUaU1hVzk4Zjc1T21QTVZvTHQxVDd4cDhxbkhnb3ZaOXROT2pPRFBVYmJBMF94U0hDM1JDLW1vR0ZCSzhhM0cyRWxpMUs4aExaanJVaDZydw?oc=5",
-          "publishedAt": "2026-11-30T18:59:00.000Z"
+          "title": "Russian missile and drone strikes kill four in Kyiv",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
+          "publishedAt": "2026-12-01T11:31:55.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-11-30T23:44:50.943405+00:00",
+      "asOf": "2026-12-01T12:20:36.741506+00:00",
       "date": "2026-12-01",
       "entries": [
         {

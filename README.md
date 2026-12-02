@@ -76,9 +76,11 @@
   <p>A 3D galaxy of scientific fields and papers built from OpenAlex data: explore how disciplines connect, grow and cluster.</p>
   <p><a href="https://cortex-science-galaxy.vercel.app"><b>Open live app</b></a> · <a href="https://github.com/mariodinakus/cortex-science-galaxy"><b>View repository</b></a></p>
 </td>
-<td width="50%" valign="middle" align="center">
-  <h3>More projects are on the way</h3>
-  <p>CORTEX is the latest in a growing collection of projects I’ve built.</p>
+<td width="50%" valign="top" align="center">
+  <a href="https://synapse-vibe-e850.vercel.app"><img src="https://raw.githubusercontent.com/mariodinakus/mariodinakus/main/assets/synapse.svg" width="100%" alt="SYNAPSE science papers feed project" /></a>
+  <p><strong>SYNAPSE — The Science Feed</strong></p>
+  <p>A social-style feed of the latest research papers, built on CORTEX: short summaries of what each paper found, by field, with the sciences you follow.</p>
+  <p><a href="https://synapse-vibe-e850.vercel.app"><b>Open live app</b></a> · <a href="https://github.com/mariodinakus/synapse"><b>View repository</b></a></p>
 </td>
 </tr>
 </table>

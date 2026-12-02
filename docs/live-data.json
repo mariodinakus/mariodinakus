@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-01T12:20:44.613065+00:00",
+  "generatedAt": "2026-12-02T11:22:28.429400+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-01T12:20:38.152Z",
+      "asOf": "2026-12-02T11:22:21.712Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 24.5,
-          "wins": 58.3
-        },
-        {
-          "name": "Boston Celtics",
-          "champion": 10.4,
-          "wins": 51
+          "champion": 24,
+          "wins": 58.1
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.9,
-          "wins": 54.6
+          "champion": 10.5,
+          "wins": 55
+        },
+        {
+          "name": "Boston Celtics",
+          "champion": 9.8,
+          "wins": 51.1
         },
         {
           "name": "Miami Heat",
-          "champion": 6.6,
-          "wins": 50.2
+          "champion": 7.7,
+          "wins": 51.4
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.4,
+          "champion": 6.8,
           "wins": 52.7
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-01T12:20:35.231Z",
+      "asOf": "2026-12-02T11:22:18.254Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 64
+          "score": 53
         },
         {
           "name": "RUS / NATO",
-          "score": 59
+          "score": 65
         },
         {
           "name": "ISR / IRN",
-          "score": 86
+          "score": 77
         },
         {
           "name": "IND / PAK",
-          "score": 60
+          "score": 66
         },
         {
           "name": "CHN / TWN",
-          "score": 31
+          "score": 37
         },
         {
           "name": "CHN / JPN",
-          "score": 40
+          "score": 50
         },
         {
           "name": "KOR / PRK",
-          "score": 15
+          "score": 17
         },
         {
           "name": "USA / VEN",
@@ -69,166 +69,149 @@
         },
         {
           "name": "GRC / TUR",
-          "score": 45
+          "score": 47
         },
         {
           "name": "RUS / UKR",
-          "score": 86
+          "score": 83
         },
         {
           "name": "USA / IRN",
-          "score": 92
+          "score": 60
         },
         {
           "name": "CHN / PHL",
-          "score": 38
+          "score": 19
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-01T12:20:35.904Z",
+      "asOf": "2026-12-02T11:22:28.406Z",
       "headline": {
-        "score": 8,
-        "system": "Μεγάλη Βρετανία",
-        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
-        "tone": "calm"
+        "score": 33,
+        "system": "Διαστημικός καιρός",
+        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
+        "tone": "watch"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 4,
-          "components": [
-            {
-              "k": "Απόκλιση συχνότητας",
-              "v": "-4 mHz",
-              "s": 4
-            }
-          ]
-        },
-        {
-          "name": "Ελλάδα",
-          "score": 84,
-          "components": [
-            {
-              "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "81.8%",
-              "s": 84
-            }
-          ]
+          "score": null,
+          "components": []
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-01T12:20:44.516Z",
+      "asOf": "2026-12-02T11:22:22.619Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 24
+      "ongoing": 22
     },
     "science": {
-      "asOf": "2026-12-01T12:20:35.069Z",
-      "count": 45,
+      "asOf": "2026-12-02T11:22:18.580Z",
+      "count": 34,
       "items": [
         {
-          "id": "arxiv:2611.41911v1",
-          "title": "Quantum limits of adiabatic drift filtering",
-          "url": "https://arxiv.org/abs/2611.41911v1",
-          "published": "2026-11-30T18:59:53.000Z"
+          "id": "openalex:https://openalex.org/W7236973651",
+          "title": "SPECTRAL LAGS AS A PROBE OF THE PROMPT EMISSION PHYSICS IN GAMMA-RAY BURSTS",
+          "url": "https://hdl.handle.net/10447/721923",
+          "published": "2026-12-01T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2611.41896v1",
-          "title": "From boundary data to bound states IV: Waveforms",
-          "url": "https://arxiv.org/abs/2611.41896v1",
-          "published": "2026-11-30T18:57:09.000Z"
+          "id": "openalex:https://openalex.org/W4290857872",
+          "title": "A Concise Course in String Theory",
+          "url": "https://doi.org/10.1142/15165",
+          "published": "2026-11-30T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2611.41892v1",
-          "title": "Correlation functions from integrability: 2D fishnets",
-          "url": "https://arxiv.org/abs/2611.41892v1",
-          "published": "2026-11-30T18:55:08.000Z"
+          "id": "openalex:https://openalex.org/W4404570199",
+          "title": "Gravitational lensing and deflection angles of generalised Ellis-Bronnikov wormhole embedded in a warped braneworld background",
+          "url": "https://doi.org/10.1088/1361-6382/aec830",
+          "published": "2026-11-30T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2611.41890v1",
-          "title": "Dicke superradiance without entanglement: an exact spin-coherent-state diffusion",
-          "url": "https://arxiv.org/abs/2611.41890v1",
-          "published": "2026-11-30T18:54:14.000Z"
+          "id": "openalex:https://openalex.org/W4416610417",
+          "title": "Quantum-information bounds on black-hole evaporation and de Sitter expansion",
+          "url": "https://doi.org/10.1088/1572-9494/aec7b1",
+          "published": "2026-11-30T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2611.41889v1",
-          "title": "Communication Bandwidth Limits of Rydberg-Atom Receivers",
-          "url": "https://arxiv.org/abs/2611.41889v1",
-          "published": "2026-11-30T18:54:09.000Z"
+          "id": "openalex:https://openalex.org/W7117979079",
+          "title": "Relativistic Lindblad description of the electron’s radiative dynamics",
+          "url": "https://doi.org/10.1103/zw6b-bmm1",
+          "published": "2026-11-30T12:00:00.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-01T12:20:36.502Z",
+      "asOf": "2026-12-02T11:22:19.593Z",
       "items": [
         {
-          "title": "Kremlin welcomes Meloni’s readiness for talks with Russia",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVTJySmdWOU1PV3ZHVjdtcTNMWHprRTk1eGp0RE00ck9RMEtKMGxPdGpKWVNHZ2pBV1ZKdThiMnQ2alcxTExkUUJJVThlZXBoYWpBMldyYldySlFtS2JLbnpLa0dEMXZKVXRaUzltTGJ6UU5rZTlZWHhtT1hMZ0tJM05YTzhfaU5GTmdjYm5iVVAyM3ZBU2Jj?oc=5",
-          "publishedAt": "2026-12-01T12:14:18.000Z"
+          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-02T11:20:30.000Z"
         },
         {
-          "title": "At least five killed in Russian air strikes on Kyiv, officials say",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1RVU3FKTFlKUHRsUmtuWmdWS0lWTUt6d2M3bHpFRVg5ODFVYWJNVEFfM2RiRzd3MXRMZm9sVmxtNVRTN3dYajF6VTF3NjFONXVURGRLemhLVnRPVjlNdFlxX0xLTG8yZEJBMllDQ0J1MDR1WlVrTUNSc3gyY05VSnp1Ni1zWDVHYzNSakZ2LVBpdjEyZzNkQ0dBY2N6cGRlQlVMY3ZTUFR0cGdEQk54RkFvTVpJYXpRa0V0VWZhaGlSTFE?oc=5",
-          "publishedAt": "2026-12-01T12:00:43.000Z"
+          "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says",
+          "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+          "publishedAt": "2026-12-02T10:58:13.000Z"
         },
         {
-          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-          "publishedAt": "2026-12-01T11:56:17.000Z"
+          "title": "NATO: Russia, Ukraine, US troop levels on agenda at summit",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTHNFY09pWjBOQzNhdFZjZjdBMFZZeFFaRUlUSnh2cU5acDJJWW5HVkY4V0dPYmJmdGFkR1c3OGZsMFJac18xSXhTamtsOWc1OWp6NTlVWUNWNGRUdGlrYzN2LU9TTnFMTjdPZVJSTmtYSGNlSzBHV3BhaFFELWhVNi0xSkJXeThlOEVuQmF3eGI3ZWNpTFk4aGpqeE5IZmFrQ25zQk5WTnJzY2p2bW5DcmluR3dtdUdkaVdMSmJ0SF9NdmdSQ3I1YXVKQThhYTRDN2FiNg?oc=5",
+          "publishedAt": "2026-12-02T10:52:30.000Z"
         },
         {
-          "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities",
-          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-          "publishedAt": "2026-12-01T11:55:58.000Z"
+          "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+          "publishedAt": "2026-12-02T10:40:46.000Z"
         },
         {
-          "title": "Russia proposes local ceasefire to repair power line at Zaporizhzhia nuclear plant",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JRVFKOHc0b1k1YW5qRTJVSXZnNUpaMkY1SnJWU1RRTElhdlZENklQYWlnVktSaDRXalZmWHBKTzZoN3BnczZ1VWNkNC1uVlBSZHVZ?oc=5",
-          "publishedAt": "2026-12-01T11:48:32.000Z"
+          "title": "NATO allies split on proposal to shoot down missiles over Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0dSS2RRczBpbEQ2U2h4RTQ3ejFrbllrVlhJeUdRV3JZOWw3ZmRNUnRqMXVreUJ4ZTF5b2hYTUd0ZmVZYmNfSDY4ckE0U3VpY2VzTDF6dk1qOW1sZU52em14RGoxR2dBNkU0Y1N6OHB4MVFGeEZ0eDlabXZGMk1oVnV0eE1GZGY2TlBiWERkQk8tdDFkLXdSLWxYYjZUZGxPMHc?oc=5",
+          "publishedAt": "2026-12-02T10:02:00.000Z"
         },
         {
-          "title": "Kiev holds meeting with NATO, EU; Russia demands stance clarification",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0xWN0ZqR19vTzV5YWwzbmNQOEt4czBCbVNFTGtZU3JlUlN1ZV8wSTlLSTVvazBfcEJBWWZPd2I0YkRHcEs2bW1RRzQzenRWUElscHhjeGtjYm5HZG8zdU1CX1dBN3dxNXdFZDVXN1g4MnpfeXVZeFZuLXlJNkhvSjRmdHBRa2xPcHRXV1p5WGlnTTViWFhUMDBKeDM3NWtHSG10aWpnMEZnWVhnWGh4VGx4UFBVd3dQU2dB?oc=5",
-          "publishedAt": "2026-12-01T11:48:05.000Z"
+          "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
+          "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-02T09:30:00.000Z"
         },
         {
-          "title": "Russia fires 40 missiles at Ukraine: Zelensky",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpLWUybVFwcjM2XzRlMDAzN3RRTGdBTTlxb0Vnc0dpclhuTVVtZXlxdE8xZmpMeFBIdUpZ?oc=5",
-          "publishedAt": "2026-12-01T11:37:01.000Z"
+          "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+          "publishedAt": "2026-12-02T09:08:20.000Z"
         },
         {
-          "title": "Zelenskyy says Russia attacked Ukraine with 40 missiles and nearly 100 drones",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EdC1NZzJYV01WTTgzdDVITEtfUF9oWmczT2VWM09Qcl9NRlpQUlNCenNXb0l2RXBKa2pyQzlPOXYzamhMTEdZR0V5aG41Q3FEMmtDdjhKZExfbnllck5aOWh6eFbSAXBBVV95cUxOcl8xNldzRGIxNE1YckJCUXZiMElTbE9RVUZ0VGhhY1NJdlY1dEFmbWxUMmtOVmtVS2pjcnprcGxIRGVSZkQ1RGQ5TkVMZmE4RnRlakw5Zl9ualBzdDZfdzVIMlZTRHd2Y0Uxd0dXS2Yy?oc=5",
-          "publishedAt": "2026-12-01T11:37:00.000Z"
+          "title": "Europe’s Path to Peace With Russia",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KQXBZazFuWnlpbGZNOUR0azIzTXRXbGw3dWFvVUlNeElPaHJnUnJtVzFnT0p0N2hmYmlSTy1CREJ3Ui1idW0yZVVnVG1LQWJicnhrTWJRNUVsOUVrSG9xOEV1YVhtdDBzR2R5UVI4bVJYWmF4cDI3YnZacTg?oc=5",
+          "publishedAt": "2026-12-02T09:00:00.000Z"
         },
         {
-          "title": "Russian missile attacks kill 5 in Ukraine, leading to early morning panic in Kyiv",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVW9KU2Y3UkszRDFQTWNPODVlQTdZOGZjbWZITjU2bUY5S0MwLXp6WmFQNEVkV2FTWGcyZEJSby1TV2VpZTg2eFc2Z1ZEZ1VjYWlORU92QjVMY2YtQWtEdXFxQWNpaUxBT21XQ3ZkcnZ2MVdjNHZMWWsxMVRrRUdBaTgtZ00?oc=5",
-          "publishedAt": "2026-12-01T11:33:53.000Z"
+          "title": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
+          "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-02T08:23:00.000Z"
         },
         {
-          "title": "Russian missile and drone strikes kill four in Kyiv",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
-          "publishedAt": "2026-12-01T11:31:55.000Z"
+          "title": "Massive Ukraine drone attack kills at least three people in Russia, authorities say",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnRaREdNTXYzWVpuUkx0VWdBRU5sMEtiM25JcDlDczkyQk1VZ2dMQTRxYWFZc3lPajNkLV92NkdUZU1McFBxMUJwNVZGOW8wOWRJeWVfeEU2TmkxTVprSWhCdUVLQWlnZzE1b1JNbG05UmZ1VE9aTzNNeXk3T0JYNmlUOVNyZy1KV2FReEM4ZlVxelZvQzN5bXBvM3NSaEJBU0hKNEpGS3d0c0w3akNxTHJjWHdqRldid2FCZE9BbFI5Z3VY?oc=5",
+          "publishedAt": "2026-12-02T08:19:26.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-01T12:20:36.741506+00:00",
-      "date": "2026-12-01",
+      "asOf": "2026-12-02T11:22:19.884346+00:00",
+      "date": "2026-12-02",
       "entries": [
         {
-          "name": "ΑΧΕΠΑ",
+          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {

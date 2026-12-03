@@ -13,7 +13,7 @@ Building interactive tools for a curious world.
 ## What I’m into
 
 - **Music, film, and literature.** Greek songwriting, hip-hop, and the ideas that connect works across different art forms. [Art Lab](https://art-lab-gules.vercel.app/)
-- **Physics and philosophy.** Black holes, cosmology, open questions in mathematics, consciousness, and thought experiments about free will. [Cosmos Lab](https://cosmos-lab-v3.vercel.app/) · [Paradox](https://github.com/mariodinakus/paradox)
+- **Physics and philosophy.** Black holes, cosmology, open questions in mathematics, consciousness, and thought experiments about free will. [LIMINAL](https://liminal-roan.vercel.app/) · [Cosmos Lab](https://cosmos-lab-v3.vercel.app/) · [Paradox](https://github.com/mariodinakus/paradox)
 - **Thessaloniki’s history.** Old photographs, maps, and the stories behind the city’s neighbourhoods. [Palimpsesto](https://palimpsest-thessaloniki.vercel.app/)
 - **Economics and geopolitics.** The Greek economy, financial markets, and how countries build and lose influence. [Markets & Finance](#markets--finance) · [Hegemony](https://hegemony-world-power.vercel.app/)
 - **NBA and weather.** Player performance, playoff forecasts, and how weather models compare with what actually happens. [NBA Atlas](https://nba-atlas.vercel.app/) · [MONO Kairos](https://monokairos.vercel.app/)
@@ -48,6 +48,14 @@ Explore works across 14 art forms. Follow connections between works, browse the 
 <table><tr><td width="50%" valign="top"><a href="https://palimpsest-thessaloniki.vercel.app/"><img src="assets/gallery/palimpsesto.gif" alt="PALIMPSESTO animated concept artwork" width="100%" /></a><p><strong>PALIMPSESTO</strong><br />Thessaloniki through historical maps and archival photography.</p><a href="https://palimpsest-thessaloniki.vercel.app/">Open app</a></td><td width="50%" valign="top"><a href="https://github.com/mariodinakus/paradox"><img src="assets/gallery/paradox.gif" alt="PARADOX animated concept artwork" width="100%" /></a><p><strong>PARADOX</strong><br />Interactive thought experiments in philosophy and science.</p><a href="https://github.com/mariodinakus/paradox">GitHub</a></td></tr></table>
 
 ## Science & Research
+
+### LIMINAL · Beyond known reality
+
+<a href="https://liminal-roan.vercel.app/"><img src="assets/gallery/liminal.svg" width="100%" alt="LIMINAL animated concept artwork — a galaxy and six scientific fields" /></a>
+
+Explore the boundaries of the universe, matter, life and consciousness through six interactive computational models, cinematic visualizations and a live research radar. A synthesis of COSMOS LAB, CORTEX and SYNAPSE, with an Art Lab-inspired visual identity.
+
+**[Explore LIMINAL →](https://liminal-roan.vercel.app/)** · [GitHub](https://github.com/mariodinakus/liminal)
 
 <table>
   <tr>

@@ -2,6 +2,16 @@
 
 I build interactive apps for exploring art, science, and real-world data.
 
+## What I’m into
+
+- **Music, film, and literature.** Greek songwriting, hip-hop, and the ideas that connect works across different art forms. [Art Lab](https://art-lab-gules.vercel.app/)
+- **Physics and philosophy.** Black holes, cosmology, open questions in mathematics, consciousness, and thought experiments about free will. [Cosmos Lab](https://cosmos-lab-v3.vercel.app/) · [Paradox](https://github.com/mariodinakus/paradox)
+- **Thessaloniki’s history.** Old photographs, maps, and the stories behind the city’s neighbourhoods. [Palimpsesto](https://palimpsest-thessaloniki.vercel.app/)
+- **Economics and geopolitics.** The Greek economy, financial markets, and how countries build and lose influence. [Markets & Finance](#markets--finance) · [Hegemony](https://hegemony-world-power.vercel.app/)
+- **NBA and weather.** Player performance, playoff forecasts, and how weather models compare with what actually happens. [NBA Atlas](https://nba-atlas.vercel.app/) · [MONO Kairos](https://monokairos.vercel.app/)
+
+## Project gallery
+
 [Arts & Culture](#arts--culture) · [Science & Research](#science--research) · [Geopolitics](#geopolitics) · [Sports & Weather](#sports--weather) · [Education & Public Tools](#education--public-tools) · [Markets & Finance](#markets--finance)
 
 ## Arts & Culture

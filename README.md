@@ -8,7 +8,18 @@ I build interactive apps for exploring art, science, and real-world data.
 
 ### Art Lab · A journey through the arts
 
-<a href="https://art-lab-gules.vercel.app/"><img src="assets/gallery/art-lab.gif" alt="Art Lab: exploring the connections map and opening an artwork card" width="100%" /></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://art-lab-gules.vercel.app/"><img src="assets/gallery/art-lab.gif" alt="Art Lab: exploring the connections map and opening an artwork card" width="100%" /></a>
+      <p><strong>Follow connections between works</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://art-lab-gules.vercel.app/"><img src="assets/gallery/art-lab-timeline.gif" alt="Art Lab timeline scrolling through works by date" width="100%" /></a>
+      <p><strong>Browse the timeline</strong></p>
+    </td>
+  </tr>
+</table>
 
 Explore works across 14 art forms. Follow connections between works, browse the timeline, or start with a random work. Available in Greek and English.
 
@@ -37,6 +48,8 @@ Explore works across 14 art forms. Follow connections between works, browse the 
       <a href="https://synapse-pi-one-50.vercel.app/"><img src="assets/gallery/synapse.gif" alt="SYNAPSE: filtering the research feed to physics" width="100%" /></a>
       <p><strong>SYNAPSE</strong><br />Follow recent papers by field and read short summaries of their findings.</p>
       <p><a href="https://synapse-pi-one-50.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/synapse">GitHub</a></p>
+      <p><strong>Read the Daily Brief</strong></p>
+      <a href="https://synapse-pi-one-50.vercel.app/"><img src="assets/gallery/synapse-daily-brief.gif" alt="SYNAPSE Daily Brief showing research summaries and trends" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
       <p><strong>ORBIT EYE</strong><br />Follow satellites over an interactive 3D Earth and inspect their orbital data.</p>
@@ -72,11 +85,15 @@ Explore works across 14 art forms. Follow connections between works, browse the 
       <a href="https://nba-atlas.vercel.app/"><img src="assets/gallery/nba-atlas.gif" alt="NBA Atlas: scores and East and West conference standings" width="100%" /></a>
       <p><strong>NBA ATLAS</strong><br />Follow the NBA through scores, historical records, advanced statistics, and forecasts.</p>
       <p><a href="https://nba-atlas.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/sideline-sports">GitHub</a></p>
+      <p><strong>Explore playoff projections</strong></p>
+      <a href="https://nba-atlas.vercel.app/#/season"><img src="assets/gallery/nba-atlas-season.gif" alt="NBA Atlas season forecast showing playoff projections by team" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://monokairos.vercel.app/"><img src="assets/gallery/mono-weather.gif" alt="MONO Kairos: Thessaloniki weather and the hourly forecast" width="100%" /></a>
       <p><strong>MONO Weather</strong><br />Check forecasts, compare them with station observations, and see forecast confidence.</p>
       <p><a href="https://monokairos.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/monokairos">GitHub</a></p>
+      <p><strong>Check the rain forecast</strong></p>
+      <a href="https://monokairos.vercel.app/"><img src="assets/gallery/mono-weather-rain.gif" alt="MONO Kairos rain forecast for Thessaloniki showing the predicted timing and probability" width="100%" /></a>
     </td>
   </tr>
 </table>

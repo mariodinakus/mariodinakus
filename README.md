@@ -1,6 +1,14 @@
-# Marios Dinakus
+<div align="center">
 
-I build interactive apps for exploring art, science, and real-world data.
+# MARIOS DINAKUS
+
+**ART · SCIENCE · DATA · TECHNOLOGY**
+
+Building interactive tools for a curious world.
+
+[![Explore projects](https://img.shields.io/badge/EXPLORE-PROJECTS-2563eb?style=for-the-badge)](#project-gallery) [![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORIES-24292e?style=for-the-badge&logo=github)](https://github.com/mariodinakus?tab=repositories)
+
+</div>
 
 ## What I’m into
 
@@ -11,6 +19,8 @@ I build interactive apps for exploring art, science, and real-world data.
 - **NBA and weather.** Player performance, playoff forecasts, and how weather models compare with what actually happens. [NBA Atlas](https://nba-atlas.vercel.app/) · [MONO Kairos](https://monokairos.vercel.app/)
 
 ## Project gallery
+
+Real application demos for featured projects; animated concept artwork for the remaining projects.
 
 [Arts & Culture](#arts--culture) · [Science & Research](#science--research) · [Geopolitics](#geopolitics) · [Sports & Weather](#sports--weather) · [Education & Public Tools](#education--public-tools) · [Markets & Finance](#markets--finance)
 
@@ -35,20 +45,19 @@ Explore works across 14 art forms. Follow connections between works, browse the 
 
 **[Explore Art Lab →](https://art-lab-gules.vercel.app/)**
 
-- **PALIMPSESTO** — Explore Thessaloniki’s history through an interactive map, archival photography, and stories tied to places. [Open app](https://palimpsest-thessaloniki.vercel.app/)
-- **PARADOX** — Play through thought experiments such as the Ship of Theseus and the prisoner's dilemma. [GitHub](https://github.com/mariodinakus/paradox)
+<table><tr><td width="50%" valign="top"><a href="https://palimpsest-thessaloniki.vercel.app/"><img src="assets/gallery/palimpsesto.gif" alt="PALIMPSESTO animated concept artwork" width="100%" /></a><p><strong>PALIMPSESTO</strong><br />Thessaloniki through historical maps and archival photography.</p><a href="https://palimpsest-thessaloniki.vercel.app/">Open app</a></td><td width="50%" valign="top"><a href="https://github.com/mariodinakus/paradox"><img src="assets/gallery/paradox.gif" alt="PARADOX animated concept artwork" width="100%" /></a><p><strong>PARADOX</strong><br />Interactive thought experiments in philosophy and science.</p><a href="https://github.com/mariodinakus/paradox">GitHub</a></td></tr></table>
 
 ## Science & Research
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://cosmos-lab-v3.vercel.app/"><img src="assets/gallery/cosmos-lab.svg" alt="COSMOS LAB project artwork" width="100%" /></a>
+      <a href="https://cosmos-lab-v3.vercel.app/"><img src="assets/gallery/cosmos-lab.gif" alt="COSMOS LAB animated concept artwork" width="100%" /></a>
       <p><strong>COSMOS LAB</strong><br />Run interactive physics and mathematics simulations and test models against observations.</p>
       <p><a href="https://cosmos-lab-v3.vercel.app/">Open app</a> · <a href="https://cosmos-lab-v3.vercel.app/radar.html">Research Radar</a> · <a href="https://github.com/mariodinakus/cosmos-lab">GitHub</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://cortex-science-galaxy.vercel.app/"><img src="assets/gallery/cortex.svg" alt="CORTEX project artwork" width="100%" /></a>
+      <a href="https://cortex-science-galaxy.vercel.app/"><img src="assets/gallery/cortex.gif" alt="CORTEX animated concept artwork" width="100%" /></a>
       <p><strong>CORTEX</strong><br />Explore scientific disciplines and connections between papers in a 3D atlas built on OpenAlex data.</p>
       <p><a href="https://cortex-science-galaxy.vercel.app/">Open app</a></p>
     </td>
@@ -62,9 +71,9 @@ Explore works across 14 art forms. Follow connections between works, browse the 
       <a href="https://synapse-pi-one-50.vercel.app/"><img src="assets/gallery/synapse-daily-brief.gif" alt="SYNAPSE Daily Brief showing research summaries and trends" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
-      <p><strong>ORBIT EYE</strong><br />Follow satellites over an interactive 3D Earth and inspect their orbital data.</p>
+      <a href="https://orbit-eye-live.vercel.app/"><img src="assets/gallery/orbit-eye.gif" alt="ORBIT EYE animated concept artwork" width="100%" /></a><p><strong>ORBIT EYE</strong><br />Follow satellites over an interactive 3D Earth and inspect their orbital data.</p>
       <p><a href="https://orbit-eye-live.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/orbit-eye-live">GitHub</a></p>
-      <p><strong>THEORY ATLAS</strong><br />Compare approaches to a theory of everything and run numerical physics experiments.</p>
+      <a href="https://theory-atlas-nine.vercel.app/"><img src="assets/gallery/theory-atlas.gif" alt="THEORY ATLAS animated concept artwork" width="100%" /></a><p><strong>THEORY ATLAS</strong><br />Compare approaches to a theory of everything and run numerical physics experiments.</p>
       <p><a href="https://theory-atlas-nine.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/theory-atlas">GitHub</a></p>
     </td>
   </tr>
@@ -75,12 +84,12 @@ Explore works across 14 art forms. Follow connections between works, browse the 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hegemony-world-power.vercel.app/"><img src="assets/gallery/hegemony.svg" alt="HEGEMONY project artwork" width="100%" /></a>
+      <a href="https://hegemony-world-power.vercel.app/"><img src="assets/gallery/hegemony.gif" alt="HEGEMONY animated concept artwork" width="100%" /></a>
       <p><strong>HEGEMONY</strong><br />Compare world powers across economic, military, technological, and diplomatic indicators.</p>
       <p><a href="https://hegemony-world-power.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/world-faultline/tree/main/hegemony">GitHub</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://pax-peace-monitor.vercel.app/"><img src="assets/gallery/pax.svg" alt="PAX project artwork" width="100%" /></a>
+      <a href="https://pax-peace-monitor.vercel.app/"><img src="assets/gallery/pax.gif" alt="PAX animated concept artwork" width="100%" /></a>
       <p><strong>PAX</strong><br />Track conflicts, peace developments, timelines, and geopolitical risk signals.</p>
       <p><a href="https://pax-peace-monitor.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/world-faultline/tree/main/pax">GitHub</a></p>
     </td>
@@ -113,12 +122,12 @@ Explore works across 14 art forms. Follow connections between works, browse the 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://aoth.vercel.app/"><img src="assets/gallery/aoth.svg" alt="AOTH project artwork" width="100%" /></a>
+      <a href="https://aoth.vercel.app/"><img src="assets/gallery/aoth.gif" alt="AOTH animated concept artwork" width="100%" /></a>
       <p><strong>AOTH</strong><br />Study Greek high-school economics with theory, interactive exercises, and self-assessment.</p>
       <p><a href="https://aoth.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/aoth">GitHub</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://efimeria-one.vercel.app/"><img src="assets/gallery/efimeria-one.svg" alt="EFIMERIA ONE project artwork" width="100%" /></a>
+      <a href="https://efimeria-one.vercel.app/"><img src="assets/gallery/efimeria-one.gif" alt="EFIMERIA ONE animated concept artwork" width="100%" /></a>
       <p><strong>EFIMERIA ONE</strong><br />Find published hospital and pharmacy duty schedules with dates and source information.</p>
       <p><a href="https://efimeria-one.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/efimeria-one">GitHub</a></p>
     </td>
@@ -130,12 +139,12 @@ Explore works across 14 art forms. Follow connections between works, browse the 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/gallery/axon.svg" alt="AXON project artwork" width="100%" />
+      <img src="assets/gallery/axon.gif" alt="AXON animated concept artwork" width="100%" />
       <p><strong>AXON</strong><br />Market analysis and financial research tools.</p>
       <p><em>Private research project</em></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/gallery/beta-star.svg" alt="BETA STAR MONITOR project artwork" width="100%" />
+      <img src="assets/gallery/beta-star.gif" alt="BETA STAR MONITOR animated concept artwork" width="100%" />
       <p><strong>BETA STAR MONITOR</strong><br />A research dashboard that tracks the b* signal across S&P 500 stocks.</p>
       <p><em>Private research project</em></p>
     </td>

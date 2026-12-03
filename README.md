@@ -8,7 +8,7 @@ I build interactive apps for exploring art, science, and real-world data.
 
 ### Art Lab · A journey through the arts
 
-<a href="https://art-lab-gules.vercel.app/"><img src="assets/gallery/art-lab.png" alt="Art Lab homepage with a Greek title over a purple and amber background" width="100%" /></a>
+<a href="https://art-lab-gules.vercel.app/"><img src="assets/gallery/art-lab.gif" alt="Art Lab: exploring the connections map and opening an artwork card" width="100%" /></a>
 
 Explore works across 14 art forms. Follow connections between works, browse the timeline, or start with a random work. Available in Greek and English.
 
@@ -34,7 +34,7 @@ Explore works across 14 art forms. Follow connections between works, browse the 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://synapse-pi-one-50.vercel.app/"><img src="assets/gallery/synapse.svg" alt="SYNAPSE project artwork" width="100%" /></a>
+      <a href="https://synapse-pi-one-50.vercel.app/"><img src="assets/gallery/synapse.gif" alt="SYNAPSE: filtering the research feed to physics" width="100%" /></a>
       <p><strong>SYNAPSE</strong><br />Follow recent papers by field and read short summaries of their findings.</p>
       <p><a href="https://synapse-pi-one-50.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/synapse">GitHub</a></p>
     </td>
@@ -69,12 +69,12 @@ Explore works across 14 art forms. Follow connections between works, browse the 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nba-atlas.vercel.app/"><img src="assets/gallery/nba-atlas.svg" alt="NBA ATLAS project artwork" width="100%" /></a>
+      <a href="https://nba-atlas.vercel.app/"><img src="assets/gallery/nba-atlas.gif" alt="NBA Atlas: scores and East and West conference standings" width="100%" /></a>
       <p><strong>NBA ATLAS</strong><br />Follow the NBA through scores, historical records, advanced statistics, and forecasts.</p>
       <p><a href="https://nba-atlas.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/sideline-sports">GitHub</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://monokairos.vercel.app/"><img src="assets/gallery/mono-weather.svg" alt="MONO Weather project artwork" width="100%" /></a>
+      <a href="https://monokairos.vercel.app/"><img src="assets/gallery/mono-weather.gif" alt="MONO Kairos: Thessaloniki weather and the hourly forecast" width="100%" /></a>
       <p><strong>MONO Weather</strong><br />Check forecasts, compare them with station observations, and see forecast confidence.</p>
       <p><a href="https://monokairos.vercel.app/">Open app</a> · <a href="https://github.com/mariodinakus/monokairos">GitHub</a></p>
     </td>

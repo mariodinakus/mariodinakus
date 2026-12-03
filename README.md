@@ -3,112 +3,54 @@
 </p>
 
 <h1 align="center">Marios Dinakus</h1>
-<p align="center">
-  <strong>Building data-rich digital products, analytical tools and independent monitoring systems.</strong>
-</p>
-<p align="center">
-  <a href="https://github.com/mariodinakus?tab=repositories">Repositories</a>
-  ·
-  <a href="https://hegemony-world-power.vercel.app">HEGEMONY</a>
-  ·
-  <a href="https://github.com/mariodinakus/sideline-sports">NBA Atlas</a>
-  ·
-  <a href="https://github.com/mariodinakus/monokairos">MONO Weather</a>
-  ·
-  <a href="https://github.com/mariodinakus/cosmos-lab">COSMOS LAB</a>
-</p>
+<p align="center">I build data-driven apps, research tools, and interactive ways to explore art and science.</p>
+
+[Arts & Culture](#arts--culture) · [Science & Research](#science--research) · [Geopolitics](#geopolitics) · [Sports & Weather](#sports--weather) · [Education & Public Tools](#education--public-tools) · [Markets & Finance](#markets--finance)
+
+## Arts & Culture
+
+| Project | What you can explore | Links |
+| --- | --- | --- |
+| **ART LAB** | Explore works across 14 art forms through interpretive notes, a timeline, and an interactive map of connections between works. Available in Greek and English. | [Open app](https://art-lab-gules.vercel.app/) |
+| **PALIMPSESTO** | Explore Thessaloniki’s history through an interactive map, archival photography, and stories tied to places. | [Open app](https://palimpsest-thessaloniki.vercel.app/) |
+| **PARADOX** | Play through thought experiments such as the Ship of Theseus and the prisoner's dilemma. | [GitHub](https://github.com/mariodinakus/paradox) |
+
+## Science & Research
+
+| Project | What you can explore | Links |
+| --- | --- | --- |
+| **COSMOS LAB** | Run interactive physics and mathematics simulations and test models against observations. | [Open app](https://cosmos-lab-v3.vercel.app/) · [Research Radar](https://cosmos-lab-v3.vercel.app/radar.html) · [GitHub](https://github.com/mariodinakus/cosmos-lab) |
+| **CORTEX** | Explore scientific disciplines and connections between papers in a 3D atlas built on OpenAlex data. | [Open app](https://cortex-science-galaxy.vercel.app/) |
+| **SYNAPSE** | Follow recent papers by field and read short summaries of their findings. | [Open app](https://synapse-pi-one-50.vercel.app/) · [GitHub](https://github.com/mariodinakus/synapse) |
+
+## Geopolitics
+
+| Project | What you can explore | Links |
+| --- | --- | --- |
+| **HEGEMONY** | Compare world powers across economic, military, technological, and diplomatic indicators. | [Open app](https://hegemony-world-power.vercel.app/) · [GitHub](https://github.com/mariodinakus/world-faultline/tree/main/hegemony) |
+| **PAX** | Track conflicts, peace developments, timelines, and geopolitical risk signals. | [Open app](https://pax-peace-monitor.vercel.app/) · [GitHub](https://github.com/mariodinakus/world-faultline/tree/main/pax) |
+
+## Sports & Weather
+
+| Project | What you can explore | Links |
+| --- | --- | --- |
+| **NBA ATLAS** | Follow the NBA through scores, historical records, advanced statistics, and forecasts. | [Open app](https://nba-atlas.vercel.app/) · [GitHub](https://github.com/mariodinakus/sideline-sports) |
+| **MONO Weather** | Check forecasts, compare them with station observations, and see forecast confidence. | [Open app](https://monokairos.vercel.app/) · [GitHub](https://github.com/mariodinakus/monokairos) |
+
+## Education & Public Tools
+
+| Project | What you can explore | Links |
+| --- | --- | --- |
+| **AOTH** | Study Greek high-school economics with theory, interactive exercises, and self-assessment. | [Open app](https://aoth.vercel.app/) · [GitHub](https://github.com/mariodinakus/aoth) |
+| **EFIMERIA ONE** | Find published hospital and pharmacy duty schedules with dates and source information. | [Open app](https://efimeria-one.vercel.app/) · [GitHub](https://github.com/mariodinakus/efimeria-one) |
+
+## Markets & Finance
+
+| Project | Focus | Access |
+| --- | --- | --- |
+| **AXON** | Market analysis and financial research tools. | Private |
+| **BETA STAR MONITOR** | Tracks the b* signal across S&P 500 stocks, with candidate lists, an equal-weight research portfolio, and Telegram alerts. For research purposes. | Private |
 
 ---
 
-### Core projects
-
-<table>
-<tr>
-<td colspan="2" valign="top" align="center">
-  <a href="https://hegemony-world-power.vercel.app"><img src="https://raw.githubusercontent.com/mariodinakus/mariodinakus/main/assets/hegemony.svg" width="70%" alt="HEGEMONY Global Power Intelligence project" /></a>
-  <p><strong>HEGEMONY — Global Power Intelligence</strong></p>
-  <p>Live comparison of world powers: economic, military, technological and diplomatic weight, and who is winning right now.</p>
-  <p><a href="https://hegemony-world-power.vercel.app"><b>Open live app</b></a> · <a href="https://github.com/mariodinakus/world-faultline/tree/main/hegemony"><b>View source</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/mariodinakus/sideline-sports"><img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/nba-atlas.svg" width="100%" alt="NBA Atlas project" /></a>
-  <p>Live basketball information, historical records, advanced statistics and predictive analysis.</p>
-  <a href="https://github.com/mariodinakus/sideline-sports"><b>View repository</b></a>
-</td>
-<td width="50%" valign="top">
-  <img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/axon.svg" width="100%" alt="AXON private financial research project" />
-  <p>Markets, financial intelligence and research tools. <b>Private development.</b></p>
-  <p><i>Repository access is restricted.</i></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/mariodinakus/monokairos"><img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/mono-weather.svg" width="100%" alt="MONO Weather project" /></a>
-  <p>Weather forecasts, observed station verification, forecast confidence and mobile-first experiences.</p>
-  <a href="https://github.com/mariodinakus/monokairos"><b>View repository</b></a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/mariodinakus/world-faultline/tree/main/pax"><img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/pax.svg" width="100%" alt="PAX geopolitical intelligence project" /></a>
-  <p>Evidence-oriented conflict and peace monitoring, geopolitical timelines and risk signals.</p>
-  <a href="https://github.com/mariodinakus/world-faultline/tree/main/pax"><b>Explore PAX module</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-  <a href="https://github.com/mariodinakus/cosmos-lab"><img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/cosmos-lab.svg" width="100%" alt="COSMOS LAB mathematical universe project" /></a>
-  <p><strong>COSMOS LAB — The Mathematical Universe</strong></p>
-  <p>Interactive physics and mathematics labs, adjustable toy models, foundational questions and source-linked research papers with cautious summaries.</p>
-  <p><a href="https://github.com/mariodinakus/cosmos-lab"><b>View repository</b></a> · <a href="https://cosmos-lab-v3.vercel.app/radar.html"><b>Research Radar</b></a></p>
-</td>
-<td width="50%" valign="top" align="center">
-  <img src="https://raw.githubusercontent.com/mariodinakus/mariodinakus/main/assets/beta-star.svg" width="100%" alt="Beta Star Monitor private project" />
-  <p><strong>BETA STAR MONITOR</strong></p>
-  <p>Daily monitoring of the b* signal (Messis, Alexandridis &amp; Zapranis, 2025) across ~430 S&amp;P 500 stocks: DtU/UtD candidates, equal-weight portfolio and Telegram alerts. <b>Research tool, not investment advice.</b></p>
-  <p><i>Repository access is restricted.</i></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-  <a href="https://cortex-science-galaxy.vercel.app"><img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/cortex.svg" width="100%" alt="CORTEX galaxy of science project" /></a>
-  <p><strong>CORTEX — The Galaxy of Science</strong></p>
-  <p>A 3D galaxy of scientific fields and papers built from OpenAlex data: explore how disciplines connect, grow and cluster.</p>
-  <p><a href="https://cortex-science-galaxy.vercel.app"><b>Open live app</b></a> · <a href="https://github.com/mariodinakus/cortex-science-galaxy"><b>View repository</b></a></p>
-</td>
-<td width="50%" valign="top" align="center">
-  <a href="https://synapse-vibe-e850.vercel.app"><img src="https://raw.githubusercontent.com/mariodinakus/mariodinakus/main/assets/synapse.svg" width="100%" alt="SYNAPSE science papers feed project" /></a>
-  <p><strong>SYNAPSE — The Science Feed</strong></p>
-  <p>A social-style feed of the latest research papers, built on CORTEX: short summaries of what each paper found, by field, with the sciences you follow.</p>
-  <p><a href="https://synapse-vibe-e850.vercel.app"><b>Open live app</b></a> · <a href="https://github.com/mariodinakus/synapse"><b>View repository</b></a></p>
-</td>
-</tr>
-</table>
-
-### Active products
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/mariodinakus/efimeria-one"><img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/efimeria-one.svg" width="100%" alt="EFIMERIA ONE project" /></a>
-  <p>Published hospital and pharmacy duty schedules, with visible source and date limitations.</p>
-  <a href="https://github.com/mariodinakus/efimeria-one"><b>View repository</b></a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/mariodinakus/aoth"><img src="https://raw.githubusercontent.com/mariodinakus/sideline-sports/main/docs/profile/assets/aoth.svg" width="100%" alt="AOTH project" /></a>
-  <p>Greek high-school economics resources, interactive exercises and self-assessment labs.</p>
-  <a href="https://github.com/mariodinakus/aoth"><b>View repository</b></a>
-</td>
-</tr>
-</table>
-
----
-
-### How I build
-
-- **Data before decoration:** source links, timestamps and limitations when data are incomplete.
-- **From research to usable apps:** real-world dashboards, forecasts, interactive teaching and evidence-first tooling.
-- **Privacy and maintainability:** secrets stay out of Git; reviews and CI protect production code.
-- **Focused development:** eight core products, two active supporting products; experiments are reviewed before expansion.
-
-<p align="center"><sub>Built with curiosity. Maintained with evidence.</sub></p>
+[Browse all public repositories](https://github.com/mariodinakus?tab=repositories)

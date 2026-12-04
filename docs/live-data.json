@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-04T08:39:20.204769+00:00",
+  "generatedAt": "2026-12-04T17:28:17.205322+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-04T08:39:19.695Z",
+      "asOf": "2026-12-04T17:28:16.000Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 27.8,
-          "wins": 59.1
+          "champion": 27.3,
+          "wins": 59.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.8,
+          "champion": 10.5,
           "wins": 55.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.3,
-          "wins": 51.3
+          "champion": 9.6,
+          "wins": 51.2
         },
         {
           "name": "Miami Heat",
-          "champion": 7.4,
-          "wins": 51.3
+          "champion": 8.3,
+          "wins": 51.4
         },
         {
-          "name": "Minnesota Timberwolves",
-          "champion": 6.3,
-          "wins": 52.1
+          "name": "Los Angeles Lakers",
+          "champion": 5.6,
+          "wins": 52.6
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-04T08:39:16.392Z",
+      "asOf": "2026-12-04T17:28:12.597Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 50
+          "score": 39
         },
         {
           "name": "RUS / NATO",
@@ -45,11 +45,11 @@
         },
         {
           "name": "ISR / IRN",
-          "score": 81
+          "score": 84
         },
         {
           "name": "IND / PAK",
-          "score": 74
+          "score": 69
         },
         {
           "name": "CHN / TWN",
@@ -57,36 +57,36 @@
         },
         {
           "name": "CHN / JPN",
-          "score": 81
+          "score": 79
         },
         {
           "name": "KOR / PRK",
-          "score": 44
+          "score": 48
         },
         {
           "name": "USA / VEN",
-          "score": 57
+          "score": 58
         },
         {
           "name": "GRC / TUR",
-          "score": 29
+          "score": 67
         },
         {
           "name": "RUS / UKR",
-          "score": 80
+          "score": 84
         },
         {
           "name": "USA / IRN",
-          "score": 75
+          "score": 82
         },
         {
           "name": "CHN / PHL",
-          "score": 18
+          "score": 20
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-04T08:39:16.658Z",
+      "asOf": "2026-12-04T17:28:13.207Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 12,
+          "score": 7,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "30 mHz",
-              "s": 12
+              "v": "13 mHz",
+              "s": 7
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 16,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "35.7%",
-              "s": 0
+              "v": "48.1%",
+              "s": 16
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-04T08:39:20.193Z",
+      "asOf": "2026-12-04T17:28:17.087Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 22
+      "ongoing": 23
     },
     "science": {
-      "asOf": "2026-12-04T08:39:16.001Z",
+      "asOf": "2026-12-04T17:28:12.770Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-04T08:39:17.209Z",
+      "asOf": "2026-12-04T17:28:14.529Z",
       "items": [
         {
-          "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVlGQXUxUU9ZeU55Yjd1NkV0Wm02NkhPaVM0cFpMRUZ1aW9zZzRMM1RVMzI3UWpPX2o2WHF1UWczZEd2dkw4TzB1cTlhVHlmaWFlU0xGY0xjdDNHa3NyQS1XeEZSbXFGb2pNc1BmM0pPM05odHN5SGxnT1MzZ203U0ZCMi1QQjlfeXJXN090ck5acmREeFowWlNTRGFOWFhYeDJNMUdieDlsNmZ2WmZfUHNjRExQdw?oc=5",
-          "publishedAt": "2026-12-04T07:44:00.000Z"
+          "title": "Opinion: Russia-Ukraine war — a peace deal without peace",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaG5UM1RBWV9rNDdkcGFVZ0QtQzdsVGZJOEh3c1FEcWNDT3A2Uk1TaGQwTTd6bWcxYWFDSFBCM1NiaVg1dlE2S29SSlhQZjVfdGlERWJ0Y3VEQWRhQ0FTcDVCMGFjRUduWjNIQVhHM2k2bVhVX2VhYWVKSUJoNjd3Nk1TbTdXeEU?oc=5",
+          "publishedAt": "2026-12-04T17:11:58.000Z"
         },
         {
-          "title": "Washington 'Soul-Searches' Over Ukraine Peace As Rubio Questions Putin And Congress Presses For Action",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUhsY09xSTM1amV0eGlaRXR0YXZzMkR3MHdXWU1NR09kV3BTVHhYSXZTbDkyanVKeGItTGJweGhTLVp2SHpaMnc2RTZkSGF2SVA0cGVjWGUxV3dncG5rZi1ybElMNVpIMFE2SGdURlQtZVc0LTk3VF9KX2h3RHZaRC1XRGJ4TTcxelJLX3pR0gGQAUFVX3lxTFBWNjVQcDNQU2otRDBYSk43U3A2WDE2cE5tcmZnbDh3U1d1QkhvYlNMbTJEUno4OElRZGhMci11ajk0NDBOUEVfYXVvMHI3d3RPaGxZN2k1Njg5ZVd2dmdlcDNnOVprWUZDZURqNzdRY1dzLWlYdGE4bjJQZjJCRFR4UUJyZHNpZVI1RENSMElCYg?oc=5",
-          "publishedAt": "2026-12-04T07:25:35.000Z"
+          "title": "Franco-British joint statement lambasts Russia for 'blatant stalling tactics' on peace talks",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTmR0LUxlbVROMGc4NkdZbDVwVmVNVTk4RS10NnpQa3phR3hxMUNORHVIai1IeHZVUnB4ZXBWdGNFUG9CVUxOSk1KRFJOQ3AyT0MyUU14bFd4RWxIWW9FVFJfQ0hCWVQyUlpzdkx5MDFYVTFoSmg3OXJoTVJPelZLUEJxZ19MY1JKWGNkUzJISklQQ1E0T19BXzVvZ2hHME9Oc20zVVF0dXdJVE1kLWQ5VXBsUElFNWRWYlpz?oc=5",
+          "publishedAt": "2026-12-04T16:44:09.000Z"
         },
         {
-          "title": "Rubio Doubts Russia’s Commitment to Peace Talks, WSJ Reports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3NkZ2VqMVdjMlp3NkluTGJCR3ZXLTZPQndtTWZHVGJOSnh3RGpVNHl2dHpWT2pYZmo5a1BaQTNYaW9pZTQ4VkZTZVhjbVFhNjJLOUF2SWR3ZV94REcwOEZRWDFkVDNNb0Q0WWZORDRpSDgwRTh4OUIxbTBvUzdXUGZfeWRKSWVJOTh30gGQAUFVX3lxTFBaNXg2SlRVMURtdnBqeWJuVTNpM0FtdnZ2Yld5Y0xvbEJVenFfM28zeFI5WTQ4M21heFJFWThvUVJaMHhQdnpGUkJfbVRRb1lJRTBRdGlJNjhpUWE2THk4aWZUUVdMcjZaSEtiUERuSHN2eVRzOEl1cXp4ak5qNldXXy0yUjlZTlRSOWdMSUp1dQ?oc=5",
-          "publishedAt": "2026-12-04T07:23:19.000Z"
+          "title": "Kyiv strikes, phone call row signal Russia's escalating pressure on Europe",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmMzb3dROXdwWjdqMU9IZGl3QlR3UW1Hbk5reDFaRG0tOUhIdWVhYzktSUFGX01BYnVRUExxZ2JTV2s4NzVBbXlXa2g3WG9QMy0zYWNUREVCd296bEhZTmhVRlNVMnhteUJYQUw5R2pTSUJkakQyMWdlc1R5eFZvQThRY201RVNKSnpVdS12SVoxOVFsNEpGX21SMG4xM3g0dXZEa3lqN2xQV1owSmM3MWIzdHNiZlk4aWJCSg?oc=5",
+          "publishedAt": "2026-12-04T16:37:21.000Z"
         },
         {
-          "title": "US Secretary of State: Russia does not take peace talks seriously",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzBNWHlVcXBkaFp0dHZkZFZZdGdtMEh5ZzZ0RG1seXV4M2xPM0pSWWc3cFZxSE83QXV0YUMtQ0tNd2hQeTdidEl5cGhxaFd1SVlDelhiYWtRRnB0TzItVTVtRVQ5bjNQcnhIbTBOVGdaNkN1T3p0LTdRSVFVNTdKT2t2RFJGVVZOc3VqTFAwM0FteXl4YW1KNnc5NENDRlJt?oc=5",
-          "publishedAt": "2026-12-04T07:17:24.000Z"
+          "title": "Five killed in fire at Russian nuclear research centre",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "publishedAt": "2026-12-04T16:07:39.000Z"
         },
         {
-          "title": "Rubio claims Russia is not serious about Ukraine peace deal",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGJFU1VMVWlyamkwQ1lfV0F5Qmxia2JVNG5ybEEzWHRybkRQbGhadldvd1pmYkNHaVhCNlRVemtsQzZoZW02QUhLbWp5RG1QOWpxekxoMGxXR1RUS0dEdHFxSTFxWldId052cGtjLWpvQkNGamptYTBfNkx0Wk5tYnlCSXhZbEVBbTdvVWdQcjBXNHhHUm45VHB3?oc=5",
-          "publishedAt": "2026-12-04T06:25:00.000Z"
+          "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5",
+          "publishedAt": "2026-12-04T16:01:00.000Z"
         },
         {
-          "title": "Germany has a bold plan to lock in EU support for Ukraine. Will it work?",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVBjM1BDZkllTlNMdTF1ZkxWMzU3YjM3Q01vUVlrVkJmbWYtYjBYTF9obFMxTnMtenZkWW03QUJpdWlabXRyNlRrSHcwNkRKVWtNLV9mT2dybGFHeUxTVEExTmladFRqcUdjUFRzZk9oT0ZjODhrUXJjYUFNWFFsclM0OUx0VnotcVJQOWVoYU52Z3J3dnJkTzlmaUgtQ29qakxBUmVzcm53QS1qMDFJ?oc=5",
-          "publishedAt": "2026-12-04T06:00:18.000Z"
+          "title": "Russia threatens Britain, France with ‘retaliatory actions’ over false transcript of Burnham and Macron call – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+          "publishedAt": "2026-12-04T15:53:09.000Z"
         },
         {
-          "title": "Rubio Questions Putin's Commitment to Ukraine Peace Deal as Trump Push Faces Growing Doubts",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOay0xT2tCNVpPbXhPVVlRdG5zTFQzZWFSMmNMS0lUZk1sRlpwRW5wRGhPd3pXZHlyRFdXTVQzQndMYUJGSnlBcXltZ3dHZWtrSzdVTVhDMk5ZbXVIOGsxaXc2aThBbXg4OGRVVnY2TzRTSWRmNUN0eTVITW5hUzBMU0lsTVk2Vl9BdWFMeUZPdHhFWDQ1S1hSVFJ4QXVXdGJiS2V2MXk2ZW00ZXNlZkZJVkpDY0VTT1RNZ2RDR3VBQmdMQzE4aFhrNg?oc=5",
-          "publishedAt": "2026-12-04T05:55:52.000Z"
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T15:41:38.000Z"
         },
         {
-          "title": "Russia not serious about peace negotiations with Ukraine, Rubio tells NATO officials—report",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmJ2RDF4N21acm1UYjNKWWZzX1JmMlpiQmlWM0VzNG5pa0lMZHZpTW14TmhELWM0T3ZORjBZTFhpS1lGMXNhMXBWV21xQjE5eVFheDk0cXpKbzJubEo2RmFCbU5uZ1JrQkJlYVRrc1BFZGRYMXlXcGJ0dWZYSkFwNm9sa000SkJ3cEdfRGxSWVNmWFJvMG9uck5GeTBzSUdpY3RKMGNCV3k1R1phMFJWWjFqNzh1TzZqaXVuRmI5WnBhN0HSAcgBQVVfeXFMT2NCVG1WMllSUXRGeFk4MHpidFVDcF9WZVl6alNlWGIwcHpZQm1XWFdDTnM3T3MyS2ZBblUwMFlsSFpLNFdIZlN5M1puV0tuRXpxTmFtbGQ0Wlo3aFNLTVZGOWJvOEJnUV94TEpBMEZlN2JTWmRuSWExQk1jdTJyYk1oV1hKOWVIelRHQ2J5aVBlcjdBR0xzMThmUUlrb1BtT3pqcENuU2ZOdVhlbFRkRHljNjhWTkx2UVdIdjlFVUtqdHFuUWlvdUE?oc=5",
-          "publishedAt": "2026-12-04T04:12:59.000Z"
+          "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5",
+          "publishedAt": "2026-12-04T15:14:39.000Z"
         },
         {
-          "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
-          "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-          "publishedAt": "2026-12-04T03:27:17.000Z"
+          "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUpBV2xmN3B3NHJhMk8ybGl6UkdUTE5YbWdEQWR5QUtnRUdLMVZpY0hTR1BVLUNha2htT1VwSzJrREhvVjVFeWZCN0xuRXFSY1FPSFplYmEyclJoY2VpUmppeXJmNksxRk5GdklYNHJQUmxZN1g2SjdsNXctbUVwazBHRUpiUHNubnM4dW1wRjQtMkhhaGk2NDVXLU5RR0V4RG9GLTlVMFhyQdIBrwFBVV95cUxQd3A5MXlIUjlrYXZhNE9jUGdiWUVQb0M3MFN3MG01X1RUVkZEUFBSNUNaVEZ1aWE2WXpsV0dYbDNGSlR5T1V5ZTRpVlhqY0pVTU94Z1dRZXg0cmRFTzE2Xy1lWkJjanRTZGNtTTN6cElkN1plVkYyT2I5RmFSTHRiQkl3bjQwc2JfV2xORHNsOUdnUXNDa3lMRlNqczhDZTUtNFpQUTR3Y09adllON3pN?oc=5",
+          "publishedAt": "2026-12-04T15:00:00.000Z"
         },
         {
-          "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
-          "publishedAt": "2026-12-04T01:30:00.000Z"
+          "title": "Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRzg1eG80YlZRSk1FdjBnWWNncEZuVGx1Rm5lbXNERWRadE9oTzJQMXNVdEkyMDh5TE9SWWxTcm1nRXkzY2hXZ1BpdTdxaWZFSmJDd2IzRlZXZFRXRW5jZ3dzWkZoUjNDRHZGbTdPMlg4Q1ByYU1GdGpDb2RJZw?oc=5",
+          "publishedAt": "2026-12-04T14:48:58.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-04T08:39:17.733109+00:00",
+      "asOf": "2026-12-04T17:28:14.370616+00:00",
       "date": "2026-12-04",
       "entries": [
         {

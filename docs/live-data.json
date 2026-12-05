@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-04T17:28:17.205322+00:00",
+  "generatedAt": "2026-12-05T00:14:49.222928+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-04T17:28:16.000Z",
+      "asOf": "2026-12-05T00:14:48.191Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 27.3,
-          "wins": 59.2
+          "champion": 27.5,
+          "wins": 59.1
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.5,
-          "wins": 55.3
+          "champion": 10.9,
+          "wins": 55.2
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.6,
-          "wins": 51.2
+          "champion": 9.2,
+          "wins": 51.3
         },
         {
           "name": "Miami Heat",
-          "champion": 8.3,
-          "wins": 51.4
+          "champion": 7.6,
+          "wins": 51.5
         },
         {
-          "name": "Los Angeles Lakers",
-          "champion": 5.6,
-          "wins": 52.6
+          "name": "Oklahoma City Thunder",
+          "champion": 5.9,
+          "wins": 47.8
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-04T17:28:12.597Z",
+      "asOf": "2026-12-05T00:14:45.197Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 39
+          "score": 32
         },
         {
           "name": "RUS / NATO",
-          "score": 72
+          "score": 65
         },
         {
           "name": "ISR / IRN",
-          "score": 84
+          "score": 74
         },
         {
           "name": "IND / PAK",
-          "score": 69
+          "score": 58
         },
         {
           "name": "CHN / TWN",
-          "score": 42
+          "score": 43
         },
         {
           "name": "CHN / JPN",
-          "score": 79
+          "score": 76
         },
         {
           "name": "KOR / PRK",
@@ -65,11 +65,11 @@
         },
         {
           "name": "USA / VEN",
-          "score": 58
+          "score": 47
         },
         {
           "name": "GRC / TUR",
-          "score": 67
+          "score": 55
         },
         {
           "name": "RUS / UKR",
@@ -77,16 +77,16 @@
         },
         {
           "name": "USA / IRN",
-          "score": 82
+          "score": 73
         },
         {
           "name": "CHN / PHL",
-          "score": 20
+          "score": 19
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-04T17:28:13.207Z",
+      "asOf": "2026-12-05T00:14:45.694Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 7,
+          "score": 10,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "13 mHz",
-              "s": 7
+              "v": "10 mHz",
+              "s": 10
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 16,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "48.1%",
-              "s": 16
+              "v": "35%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-04T17:28:17.087Z",
+      "asOf": "2026-12-05T00:14:49.223Z",
       "down": 1,
-      "degraded": 2,
-      "ongoing": 23
+      "degraded": 3,
+      "ongoing": 22
     },
     "science": {
-      "asOf": "2026-12-04T17:28:12.770Z",
+      "asOf": "2026-12-05T00:14:45.131Z",
       "count": 45,
       "items": [
         {
@@ -161,64 +161,68 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-04T17:28:14.529Z",
+      "asOf": "2026-12-05T00:14:46.362Z",
       "items": [
         {
-          "title": "Opinion: Russia-Ukraine war — a peace deal without peace",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaG5UM1RBWV9rNDdkcGFVZ0QtQzdsVGZJOEh3c1FEcWNDT3A2Uk1TaGQwTTd6bWcxYWFDSFBCM1NiaVg1dlE2S29SSlhQZjVfdGlERWJ0Y3VEQWRhQ0FTcDVCMGFjRUduWjNIQVhHM2k2bVhVX2VhYWVKSUJoNjd3Nk1TbTdXeEU?oc=5",
-          "publishedAt": "2026-12-04T17:11:58.000Z"
+          "title": "Russia: What really happened at the nuclear research center blast?",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-04T23:59:00.000Z"
         },
         {
-          "title": "Franco-British joint statement lambasts Russia for 'blatant stalling tactics' on peace talks",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTmR0LUxlbVROMGc4NkdZbDVwVmVNVTk4RS10NnpQa3phR3hxMUNORHVIai1IeHZVUnB4ZXBWdGNFUG9CVUxOSk1KRFJOQ3AyT0MyUU14bFd4RWxIWW9FVFJfQ0hCWVQyUlpzdkx5MDFYVTFoSmg3OXJoTVJPelZLUEJxZ19MY1JKWGNkUzJISklQQ1E0T19BXzVvZ2hHME9Oc20zVVF0dXdJVE1kLWQ5VXBsUElFNWRWYlpz?oc=5",
-          "publishedAt": "2026-12-04T16:44:09.000Z"
+          "title": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa21fbWMxZXZnSHludzJOdVZOS04zbi1sdkxSZ3hPS3JlR2c5VmNKSVVNQVhJVFJra0F4VVB6QmRYRzBjMnZJQmVJMWtzajZMSmkybG12c0ZWNWpsMWw3cURQTU5jbVAtc3FiSFNKY3BSYlF3S0l5QU5GdF9Kb2xkTkplUFBxWFItRDAxV29UVWUzdGdaaHU5Ym1HT1hycGtfNXlJdlpjQUpCUzNVSURmZ2FTR29IeDBma2c?oc=5",
+          "publishedAt": "2026-12-04T23:38:03.000Z"
         },
         {
-          "title": "Kyiv strikes, phone call row signal Russia's escalating pressure on Europe",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmMzb3dROXdwWjdqMU9IZGl3QlR3UW1Hbk5reDFaRG0tOUhIdWVhYzktSUFGX01BYnVRUExxZ2JTV2s4NzVBbXlXa2g3WG9QMy0zYWNUREVCd296bEhZTmhVRlNVMnhteUJYQUw5R2pTSUJkakQyMWdlc1R5eFZvQThRY201RVNKSnpVdS12SVoxOVFsNEpGX21SMG4xM3g0dXZEa3lqN2xQV1owSmM3MWIzdHNiZlk4aWJCSg?oc=5",
-          "publishedAt": "2026-12-04T16:37:21.000Z"
+          "title": "America and Europe will not agree on Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzhiUzBWU0NKNkpwcW5MN0tYZjc0cUh1UlpveGdOMDFfYldlOTBMdE44NzNodWhGNzBZdVBzVm01NzBHQ0I4Qmh0U05jRjNIN3hZa1B3U3Y1UUZaRkE2SW55Z2RkNlFBTEhUd29IODdzRDYzYVNUcmxUR2tFTFFXcVdkLUhhZGtOWGg2cWVjU2U?oc=5",
+          "publishedAt": "2026-12-04T23:26:15.000Z"
         },
         {
-          "title": "Five killed in fire at Russian nuclear research centre",
-          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-          "publishedAt": "2026-12-04T16:07:39.000Z"
+          "title": "Russia Cites Fake Phone Call to Nix European Role in Peace Talks",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjM3XzBFMElJTGZxRUlqanZZSFRqejdDOS1WeTNBWUpDbW9MWThmaFIzZWRqUHJhQ0k5c1ZwUVJBdTd2ODlSN3lJWjdHLVhoLWphR0h4VzZuaVA3QWhlUXFwTGRNejlTT1k0WURPcWJUVzI0Mnk5c3VyamFCYVZMWm4wUzlyWVN2SG92LTRRQlg2Rk5CUi1NSGdxQQ?oc=5",
+          "publishedAt": "2026-12-04T22:55:25.000Z"
+        },
+        {
+          "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEZ3QzkzZ1oyYUd3RExjUnJFYkk3RFR1WkR5M1IyclJRbUR2OHZRdFBTYUEyUFg0b3hTZkZfYndjTVFPbDhxZ2xvTGhDeTJud1Rmb0VnVlF1TTNZa2NESEJJQXBvODg1OHR4ZWVBeklhcnNkRUU1T0tibDNiR1hqME9wYWhIYWk4MEh0QU9IenQyR1dJT2lsMmJidzFkb3dZVi11U1ZfeE40TTlwSTAxXzhxNA?oc=5",
+          "publishedAt": "2026-12-04T21:45:17.000Z"
+        },
+        {
+          "title": "Russia’s war has transformed Ukraine into Europe’s newest middle power",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0VMcmsxVmNwMEZDa3JxdWFZVk5SaHZYTkZtQUE2V291WDRjdDYwMlIzNzFRRW5IWFNhMjRjZDJnZ0t5Ty1RWjFVaVQtNU1nalc4bGItUGFNRXB1SldtcENIZ3lUaXRzX1IzS0xOZDk3OW1hcUxHT1AtWWVZTml6ekFzR19uODJTMTF3Q0R2SThac2RFbmxJYVFIVm1neWxqZ2I2YVM3WGdLWE53X2lSeDIwRllMSm5ETnJvTg?oc=5",
+          "publishedAt": "2026-12-04T21:17:00.000Z"
+        },
+        {
+          "title": "Russian Occupation Update, December 4, 2026",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORElXRVZFVGxvM2Z6aW9iV3JKNkdubF9hSEY3Wi1YNjZuS0NNM01ZRnlJQm1abDBsRU9MWW5pZ0UycU80VnpKY0Z6TjU5bmJHMjNTblFISnRJYkJ1ZXgyd24xc3J0c0UyempHTGkzZGJ1SXF6ZGNmRFVMSUM5clNQU1doMm9tSHFfR2V5eDJ6cGVQVUt0LVlHSGNfNA?oc=5",
+          "publishedAt": "2026-12-04T20:33:24.000Z"
         },
         {
           "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5",
-          "publishedAt": "2026-12-04T16:01:00.000Z"
+          "publishedAt": "2026-12-04T20:17:00.000Z"
         },
         {
-          "title": "Russia threatens Britain, France with ‘retaliatory actions’ over false transcript of Burnham and Macron call – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-          "publishedAt": "2026-12-04T15:53:09.000Z"
+          "title": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVA5dnR3bmtsVk5YNmZzbm9rc3Q0RVV3OTZWdWw0bExUM0xEenBCNFItaXRUaHp6SFBlNmdYLXVKVTFRTXJiTEJqdmFObVNfSmRkV2dFTGFlWHhteUV2LWJFdjVZX2hWd3RwTE1relZXZi0wRE5PVDIzbHVZMDhUX05yVDNqNVZCcHlTMmlQSDN0OVdQSXdfYjFfc3hsSV9mckFLd0RkazMteFNFVjdXNDJtbEczZ21PV0NDcV9GQmQ0NW_SAcgBQVVfeXFMT1pLb3Z6UzhwVWowRWpMTWpySmR0Q3BKWjJDMG9aUXNMakVPaDZiQXQ1Z2NxcjhqbDdEUkdqeGFzemVvMEdIZ2JrUHhBcGJfdmtDYXFaSDZGWGtfd1RGcFc4czBpUWlVNFkwT0F4Tldka19zMXdjcWlHZmdCQm5Fb1dRd2Y3UHdUeHh2T2R0cWVrVGhXd1BzQ3FMckR5N1QxVklwZGNXVUxCdF80WDVwRjE3TWtkck9EUGFLNlBzOFZYZHM5am5YcGU?oc=5",
+          "publishedAt": "2026-12-04T19:41:36.000Z"
         },
         {
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-04T15:41:38.000Z"
-        },
-        {
-          "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5",
-          "publishedAt": "2026-12-04T15:14:39.000Z"
-        },
-        {
-          "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUpBV2xmN3B3NHJhMk8ybGl6UkdUTE5YbWdEQWR5QUtnRUdLMVZpY0hTR1BVLUNha2htT1VwSzJrREhvVjVFeWZCN0xuRXFSY1FPSFplYmEyclJoY2VpUmppeXJmNksxRk5GdklYNHJQUmxZN1g2SjdsNXctbUVwazBHRUpiUHNubnM4dW1wRjQtMkhhaGk2NDVXLU5RR0V4RG9GLTlVMFhyQdIBrwFBVV95cUxQd3A5MXlIUjlrYXZhNE9jUGdiWUVQb0M3MFN3MG01X1RUVkZEUFBSNUNaVEZ1aWE2WXpsV0dYbDNGSlR5T1V5ZTRpVlhqY0pVTU94Z1dRZXg0cmRFTzE2Xy1lWkJjanRTZGNtTTN6cElkN1plVkYyT2I5RmFSTHRiQkl3bjQwc2JfV2xORHNsOUdnUXNDa3lMRlNqczhDZTUtNFpQUTR3Y09adllON3pN?oc=5",
-          "publishedAt": "2026-12-04T15:00:00.000Z"
-        },
-        {
-          "title": "Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRzg1eG80YlZRSk1FdjBnWWNncEZuVGx1Rm5lbXNERWRadE9oTzJQMXNVdEkyMDh5TE9SWWxTcm1nRXkzY2hXZ1BpdTdxaWZFSmJDd2IzRlZXZFRXRW5jZ3dzWkZoUjNDRHZGbTdPMlg4Q1ByYU1GdGpDb2RJZw?oc=5",
-          "publishedAt": "2026-12-04T14:48:58.000Z"
+          "title": "Trump says it's up to Poland whether to shoot down Russian missiles",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGhTcFlwWEVOT2FiOTlZN0ZLaFJEZ01SbjJpTFIyZHFUZmMxTm9KSVJKRHhudnBBN0RiWFIzT1NYbGJvUlZvMUltM1REcURlR3FHR1U3clJ1WU90TXpjcjdUWnFUb195YnZZS1NuQTRzc3ZmdUl3OXM5MmYzTW03RklXSVc4Nno3dktpdVcxd01OVXZKYnlxbnk4WEV3WjJ0U254QQ?oc=5",
+          "publishedAt": "2026-12-04T18:56:44.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-04T17:28:14.370616+00:00",
-      "date": "2026-12-04",
+      "asOf": "2026-12-05T00:14:46.514113+00:00",
+      "date": "2026-12-05",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
@@ -228,15 +232,11 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
+          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
           "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

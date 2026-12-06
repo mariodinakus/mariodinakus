@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-05T23:19:00.464689+00:00",
+  "generatedAt": "2026-12-06T04:19:25.241162+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-05T23:18:58.779Z",
+      "asOf": "2026-12-06T04:19:21.729Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.7,
+          "champion": 27.7,
           "wins": 59.6
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.8,
-          "wins": 51.4
+          "champion": 10.5,
+          "wins": 52
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.7,
+          "champion": 10.5,
           "wins": 55.2
         },
         {
           "name": "Miami Heat",
-          "champion": 7.4,
+          "champion": 7.3,
           "wins": 51.4
         },
         {
-          "name": "Oklahoma City Thunder",
-          "champion": 5.8,
-          "wins": 47.8
+          "name": "Los Angeles Lakers",
+          "champion": 5.6,
+          "wins": 52.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-05T23:18:56.468Z",
+      "asOf": "2026-12-06T04:19:19.513Z",
       "pairs": [
         {
           "name": "USA / CHN",
@@ -41,11 +41,11 @@
         },
         {
           "name": "RUS / NATO",
-          "score": 61
+          "score": 62
         },
         {
           "name": "ISR / IRN",
-          "score": 78
+          "score": 80
         },
         {
           "name": "IND / PAK",
@@ -53,55 +53,55 @@
         },
         {
           "name": "CHN / TWN",
-          "score": 41
+          "score": 43
         },
         {
           "name": "CHN / JPN",
-          "score": 78
+          "score": 73
         },
         {
           "name": "KOR / PRK",
-          "score": 53
+          "score": 52
         },
         {
           "name": "USA / VEN",
-          "score": 47
+          "score": 44
         },
         {
           "name": "GRC / TUR",
-          "score": 56
+          "score": 55
         },
         {
           "name": "RUS / UKR",
-          "score": 72
+          "score": 74
         },
         {
           "name": "USA / IRN",
-          "score": 85
+          "score": 88
         },
         {
           "name": "CHN / PHL",
-          "score": 42
+          "score": 50
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-05T23:19:00.252Z",
+      "asOf": "2026-12-06T04:19:19.948Z",
       "headline": {
-        "score": 33,
-        "system": "Διαστημικός καιρός",
-        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
-        "tone": "watch"
+        "score": 15,
+        "system": "Ηπειρωτική Ευρώπη",
+        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
+        "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 12,
+          "score": 15,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "16 mHz",
-              "s": 12
+              "v": "34 mHz",
+              "s": 15
             }
           ]
         },
@@ -111,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "34.7%",
+              "v": "37.9%",
               "s": 0
             }
           ]
@@ -119,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-05T23:19:00.448Z",
+      "asOf": "2026-12-06T04:19:25.232Z",
       "down": 1,
-      "degraded": 4,
-      "ongoing": 23
+      "degraded": 3,
+      "ongoing": 24
     },
     "science": {
-      "asOf": "2026-12-05T23:18:56.147Z",
+      "asOf": "2026-12-06T04:19:19.609Z",
       "count": 45,
       "items": [
         {
@@ -161,8 +161,33 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-05T23:18:57.493Z",
+      "asOf": "2026-12-06T04:19:20.779Z",
       "items": [
+        {
+          "title": "CIA Director Warns Russia Won’t Seek Ukraine Peace Until Spring, Says Putin May Be Forced to Negotiate",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nelAyQzduMEpXRWNQUktuOHJBLWpFcENDMXMxbnc3Yi1uZlpQZ25KTUZrajBjaWN1WjVadFlobTE4Z29YbE9nOEpmR0hxNjRuZTliSUlOTFhCdWdWV1dCaVFn?oc=5",
+          "publishedAt": "2026-12-06T02:08:24.000Z"
+        },
+        {
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+          "publishedAt": "2026-12-06T02:08:10.000Z"
+        },
+        {
+          "title": "France to slash Russian tourist visas by half in 2027",
+          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+          "publishedAt": "2026-12-06T01:31:54.000Z"
+        },
+        {
+          "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUVQWm5SV1JHVnRIRjNzNHNtYldhQWhxc3VnOXpMV1VDYzJvVUhqcGtFQzFZenlKS2trRG90M2FyRFFPWE02Z2RRdmJ5R2JnLW1VYXhnZTZiRGlqYWM2T1JpX25SSWV4dDlMQzRKYXROSjBmaFVmQ0c0ME5YNzhuN1V6ZlV0ZXNrUlpoZGZkRFRwM0xYcW5nVVI1VVY5Vlc3ZWhHNmpxOTRZbWs?oc=5",
+          "publishedAt": "2026-12-06T00:32:00.000Z"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, December 5, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVjY0dvX0pyVXA0M2tIVnY4c2hNU1pnbFR2RGZnendZODc2NmZaTmVpSVYwaF9qcVByelF2T1VCWTFRc3JxeXFlYmphOHRxYVhTQW9WTEpLXzBOd25GckNRUXJReXEwQTVVbm1IcmZxWlh1N3dHNTRoclM1U1owSW13dnFIMllzRjlUdEh4bko3Z2VrVXl0YlZNZ1NoN2o4aWt0SVRoM2c3aE0?oc=5",
+          "publishedAt": "2026-12-06T00:11:46.000Z"
+        },
         {
           "title": "At least 12 people killed in Russian attacks across Ukraine",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
@@ -172,11 +197,6 @@
           "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
           "publishedAt": "2026-12-05T18:55:00.000Z"
-        },
-        {
-          "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0l4TFFqTUxSYUZjVUpqdXlyaVBTYTQ0ZUFLaU9Ub1FtWVpvUGNWSkVEUEQ1a2ozZzNwV2QxSlJIZXhhZ0hCT2JkZ2J5Q2NQRzBLNnk5M2wyWlJLaHdJd2FWSHcxVXZfTHNLQTBRYUg2aWI0UDFRWERXMVJ6aG1kOWRnWGxDNEp2TDY1M0lwbnpwb2FDRDhjWkRSSDFLaVQ0Zk5tY0h3?oc=5",
-          "publishedAt": "2026-12-05T16:32:14.000Z"
         },
         {
           "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
@@ -189,34 +209,14 @@
           "publishedAt": "2026-12-05T15:56:01.000Z"
         },
         {
-          "title": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3N1TEtrMmNrSVJObzREWFN1YndiazVQSjhiWTEwdHNKREFJS1pFSUlSSldNNGRVeDNlTXI3NDhfTWNfXzMwd2ZFVEhvWm1PTDdPckczUEJNOVdldFFsQVcydFVOSHNCcU5rRW5mR1p2ZmlXWFUzcTN2V3dXOGsxNWc2enMwbENxNFhaSHNCM1JiYkNW?oc=5",
-          "publishedAt": "2026-12-05T15:07:27.000Z"
-        },
-        {
-          "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-          "publishedAt": "2026-12-05T13:49:14.000Z"
-        },
-        {
-          "title": "Russia sees talks with Europe on Ukraine 'useless' in wake of 'Macron-Burnham call'",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhblh1TUlCMFlGZGFzTXpPTXpxd1VIbFdfYllTV21WNlNhY2R3eURXVHd5SEZETS04SHZaNWVnTUVxWEp3WHZVeUZRUDNndWtJNEFtdUxWN2E?oc=5",
-          "publishedAt": "2026-12-05T13:34:04.000Z"
-        },
-        {
-          "title": "EU says recent Russian attacks on Ukraine could amount to war crimes",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVE5Y1puX2xRVS1TV28xSzhtSTU2X3pzbjBUUkc1c0hYQ1JUa2hSeVBUVlIzUDIwZjdJYzZLRjl1RWx4QnRPTzI3VFloVlpCQXZyOFIxU05JMWFSNXNtTEpXLVRvWTVFY1ZEWi1mTHJCaF9XcTdUZjRxMlpzNHRlWF92U3hfcV9haE4ybDFESldlZFhrTDUyQ3hiOV9BMTl6ZVdLUlVZWWFHWW5ZZEpLdmwwZ0NXV2xyUnc?oc=5",
-          "publishedAt": "2026-12-05T13:09:26.000Z"
-        },
-        {
-          "title": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5",
-          "publishedAt": "2026-12-05T13:05:43.000Z"
+          "title": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjVUbE0tc215bGw2cjN4S3Zhb3BXcG9kSU13VmxqbWZvai15OGhhbzZNSXoxMllsdVNsTEZQNmlFQ0lKWlBoc1pLZ2szeldYOW9pNVE1ZE5fSW5mUjNUNERPbUxReDdwZU5Bd1VGYVFtRjZpZVd5Nmg0Wk9jMlBYVFNxYlRZdWoxWC1EdndvT3pvcFJrekE4WUc5ZkVCek5vdG5vV0liYWI2VXJvTXJQcWhxNzQtbEZKS1E?oc=5",
+          "publishedAt": "2026-12-05T15:15:02.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-05T23:18:58.077122+00:00",
+      "asOf": "2026-12-06T04:19:20.874974+00:00",
       "date": "2026-12-06",
       "entries": [
         {

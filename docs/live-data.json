@@ -1,75 +1,75 @@
 {
-  "generatedAt": "2026-12-06T13:59:08.134454+00:00",
+  "generatedAt": "2026-12-06T21:55:27.237537+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-06T13:59:06.593Z",
+      "asOf": "2026-12-06T21:55:25.461Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 27.8,
+          "champion": 28.3,
           "wins": 59.5
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.8,
+          "champion": 10.9,
           "wins": 55.2
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.5,
+          "champion": 8.5,
           "wins": 51.5
         },
         {
           "name": "Miami Heat",
-          "champion": 7.8,
+          "champion": 8.3,
           "wins": 51.5
         },
         {
-          "name": "Minnesota Timberwolves",
-          "champion": 5.9,
-          "wins": 52
+          "name": "Oklahoma City Thunder",
+          "champion": 5.8,
+          "wins": 47.8
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-06T13:59:04.395Z",
+      "asOf": "2026-12-06T21:55:23.166Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 33
+          "score": 32
         },
         {
           "name": "RUS / NATO",
-          "score": 58
+          "score": 61
         },
         {
           "name": "ISR / IRN",
-          "score": 77
+          "score": 75
         },
         {
           "name": "IND / PAK",
-          "score": 83
+          "score": 89
         },
         {
           "name": "CHN / TWN",
-          "score": 45
-        },
-        {
-          "name": "CHN / JPN",
-          "score": 63
-        },
-        {
-          "name": "KOR / PRK",
-          "score": 56
-        },
-        {
-          "name": "USA / VEN",
           "score": 50
         },
         {
+          "name": "CHN / JPN",
+          "score": 59
+        },
+        {
+          "name": "KOR / PRK",
+          "score": 58
+        },
+        {
+          "name": "USA / VEN",
+          "score": 53
+        },
+        {
           "name": "GRC / TUR",
-          "score": 75
+          "score": 73
         },
         {
           "name": "RUS / UKR",
@@ -77,18 +77,18 @@
         },
         {
           "name": "USA / IRN",
-          "score": 91
+          "score": 89
         },
         {
           "name": "CHN / PHL",
-          "score": 72
+          "score": 76
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-06T13:59:05.098Z",
+      "asOf": "2026-12-06T21:55:23.298Z",
       "headline": {
-        "score": 10,
+        "score": 11,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 10,
+          "score": 11,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-22 mHz",
-              "s": 10
+              "v": "15 mHz",
+              "s": 11
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 69,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "74.7%",
-              "s": 69
+              "v": "35.2%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-06T13:59:08.125Z",
+      "asOf": "2026-12-06T21:55:27.231Z",
       "down": 1,
-      "degraded": 2,
+      "degraded": 3,
       "ongoing": 21
     },
     "science": {
-      "asOf": "2026-12-06T13:59:04.031Z",
+      "asOf": "2026-12-06T21:55:22.955Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-06T13:59:05.347Z",
+      "asOf": "2026-12-06T21:55:24.232Z",
       "items": [
+        {
+          "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ09GSmVwQWJ5Q0xKUjNkdktOaWtWWDg3dDdaN0QtQ1NwcnJNY0YxTkhBYUVBYXpqaFZtdWQtX3dLaDJaM24wQ1UwT1hLbnFGcFBGNk9GWHhsbnV2NmZxMnc1UUpvcm9iLWdFRFRLZmFqcGxQOGxfVHpXSHd1VnZlZkVqTnhEeWpZYkNFeUpLTnJBN2xzODB0dmk1RXhsWlNsZG1fSHNuaUNrd1I3MnhmaDFob2Rwa3FnRnlSRjNHSQ?oc=5",
+          "publishedAt": "2026-12-06T20:13:00.000Z"
+        },
+        {
+          "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+          "publishedAt": "2026-12-06T19:12:09.000Z"
+        },
+        {
+          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZE92a2pmczlfZFRCTHN6ZHA3amp5azNGcEppMENUM0p0UVBqSmJ5SU1WbEJVT01xenZFQVZiV1kwSjZtUUxCQmNYTHhFZXlQTlRoTDVJdFlxcUR6Nnc1YWhMLTN5OEJrMWJVdHN6cVNEODU4RHlSVm9DZE5UdE51RjctMHR6MVJhYi1QV282SU50N0NISlNyN3dXZ3cxYm50ckQyRlh5V3I0NXEyeWdCN2hYT2xWdDByT1NvS2NRVUNsak9rUVgyS3I4b1FZb05G?oc=5",
+          "publishedAt": "2026-12-06T18:35:00.000Z"
+        },
+        {
+          "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+          "url": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-06T16:28:00.000Z"
+        },
+        {
+          "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+          "publishedAt": "2026-12-06T15:39:18.000Z"
+        },
+        {
+          "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5",
+          "publishedAt": "2026-12-06T14:35:43.000Z"
+        },
+        {
+          "title": "Russia wants its ballistic missiles to reach west of Ukraine, which borders four NATO countries. It is stretching Iskander range to 1,000 km, Ukrainian lawmaker says",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZ3NvanJwSXl6dXlSZnJ1UUs5MDFlQ3dPRUw1WTVzcTV6cW4tWUpmSkwyMXJ4U2czWDRkdjZELUxib01sUWIwTldsY2RDcnhSYjlQXzBlbjBCUUZvbmI2dW5MQWVhcHdhanlNM0k1UUVBMWZiQkNFS0RTOTIzUGpqX19uVkNYQXowMURFN2dKY3JkcS1lRlJ5NE1PN0xwaU9oVzRacUxlV0NYTFM5aWR5aXc4bGQtS1V3TU90VVNvV0h1a21zd1dYWGVGTHhwVF9hbHhvTUxuLXFLYVJrQ1RsaE0wZmRLVFR3YWN6cGJVdlhEZDJhcUZfZzRlNGtlSGpXT2hGWEtSbUxMU3pnS3lsUHp5cDdURVAzamNXRTBjanNJWU5xNlBWaw?oc=5",
+          "publishedAt": "2026-12-06T14:34:05.000Z"
+        },
         {
           "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJjenB2YjNCazc3S09zMThIYkhmZTFIUGFjUDNfT2JZcFRaanJzR19YVFY0aVlJeFJ0ejlERmlYZ2txdHVWem5mNXQwaU50NEFZTFlkNG1HM2lNMzJXUTVTQU0xYmZHMzhsRDlUWmt3YnZRM2VIWmRTdHN2eXZBcVBtb1diM3o0Q013VWRpTQ?oc=5",
           "publishedAt": "2026-12-06T13:15:00.000Z"
         },
         {
-          "title": "Russia wants its ballistic missiles to reach west of Ukraine, which borders four NATO countries. It is stretching Iskander range to 1,000 km, Ukrainian lawmaker says",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZ3NvanJwSXl6dXlSZnJ1UUs5MDFlQ3dPRUw1WTVzcTV6cW4tWUpmSkwyMXJ4U2czWDRkdjZELUxib01sUWIwTldsY2RDcnhSYjlQXzBlbjBCUUZvbmI2dW5MQWVhcHdhanlNM0k1UUVBMWZiQkNFS0RTOTIzUGpqX19uVkNYQXowMURFN2dKY3JkcS1lRlJ5NE1PN0xwaU9oVzRacUxlV0NYTFM5aWR5aXc4bGQtS1V3TU90VVNvV0h1a21zd1dYWGVGTHhwVF9hbHhvTUxuLXFLYVJrQ1RsaE0wZmRLVFR3YWN6cGJVdlhEZDJhcUZfZzRlNGtlSGpXT2hGWEtSbUxMU3pnS3lsUHp5cDdURVAzamNXRTBjanNJWU5xNlBWaw?oc=5",
-          "publishedAt": "2026-12-06T11:26:05.000Z"
+          "title": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2c2ejVkQ2s2UVpCNnZHOWxYb1FZWEk4aFMwcnhlZ19xQk5IR1E5SjRZUEx4djlwemtGYldUWXoyZHZ3NnFqM1VfZks2a3llWllJRm1iQ1RDcUdLN0xGeWRHSGtZRzN6YUM4RTJyUl81eHNHb2htb1dhYnJJcmJqeGQ3aVBJN3dtUGRIYUNieU95XzBYdmtPbmFYMURVOXpmWXpMVW1ZbnpVYzRjWkt1SlpGZEZsZw?oc=5",
+          "publishedAt": "2026-12-06T12:45:25.000Z"
         },
         {
           "title": "CIA Chief: Russia Unlikely to Consider Ukraine Peace Deal Before Spring",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX1R1eDRFaG9lNk5rOHRicDNMVkI3UExwQjhVX25WWTUxSWE0akFRRV91enZIWFlxMVlTSVpocFN0TjB5MmwwZ1lqZ3ZwdGdjN3ZiUzZQbzBPbWdEQkRYUnF3VHctWEtRUi1scG9yYTJHaGRfM1JjSXBJWFpQSHhvbUVZcmZBOE5iUXFMeFRrT3FmMjNZcEpKNHI1RzNlMWFqYjEzR2R4LUFieFdLTEE?oc=5",
           "publishedAt": "2026-12-06T10:06:12.000Z"
-        },
-        {
-          "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmp3UG13RTY1aHJsUmtKemFqMkxfYjZaMk5GRkhZaml3Ni1GcC1tbGdWdDFqZDJDczF0U2RaOTRxX0twSmtVM2V5Y2RYSFlXOUoyaDkzTmxfdFI3SmN4VUVkVnNXY1lWdUN3aGJNZGZmUS1pUXVKeUVvQjk3OXdvOHEteXNXaXdvU2JxWGtkTXNTTVFYbXl1d2NqaE1YSzB0Y2Z5RVhoOG4?oc=5",
-          "publishedAt": "2026-12-06T09:38:24.000Z"
-        },
-        {
-          "title": "Europe, NATO, Ukraine Urge Russia to Agree Date for Peace Talks",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVHlhZUhlRUZPb0VkczdpSVI1aWlqN0R3Rm5WUnRDSlhtQ0l5UU9hWE9jeWxGeG5vWDY0VnhGS3d3VDZBQmJfWXZJQldDamotNHFCbUNoWGhjMHotVTA0eFl2cXpFLVRDckd3cnE3d3d4dlNMZzNoSV9ScnFlWG9IeFpNbUtmOHNOMldkalRLbUUzd1FXVVhuSXRRQVdnN3hyRFHSAacBQVVfeXFMT3hobEotMkNnN0FQdmtZMGFPb3NnbUxIaGdPY1ctT25lMlAzOUZGMzhPdUhZQkNtNDJBZ3U2cjZ3RVNOWmhXUjhpY0JPUVk4bGY5WWdkTUZqSW05ZXRJNk9lNTdGcnNyMFBtc001UDFnWkhLQ3pISGJMVHN5QlgxU3pidzY2MzJKNWtmNUpEcXExMWc5blVJZlhsWHRVblVLbEFHQVhMOHM?oc=5",
-          "publishedAt": "2026-12-06T05:18:02.000Z"
-        },
-        {
-          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZE92a2pmczlfZFRCTHN6ZHA3amp5azNGcEppMENUM0p0UVBqSmJ5SU1WbEJVT01xenZFQVZiV1kwSjZtUUxCQmNYTHhFZXlQTlRoTDVJdFlxcUR6Nnc1YWhMLTN5OEJrMWJVdHN6cVNEODU4RHlSVm9DZE5UdE51RjctMHR6MVJhYi1QV282SU50N0NISlNyN3dXZ3cxYm50ckQyRlh5V3I0NXEyeWdCN2hYT2xWdDByT1NvS2NRVUNsak9rUVgyS3I4b1FZb05G?oc=5",
-          "publishedAt": "2026-12-06T05:15:00.000Z"
-        },
-        {
-          "title": "Russian Offensive Campaign Assessment, December 5, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVjY0dvX0pyVXA0M2tIVnY4c2hNU1pnbFR2RGZnendZODc2NmZaTmVpSVYwaF9qcVByelF2T1VCWTFRc3JxeXFlYmphOHRxYVhTQW9WTEpLXzBOd25GckNRUXJReXEwQTVVbm1IcmZxWlh1N3dHNTRoclM1U1owSW13dnFIMllzRjlUdEh4bko3Z2VrVXl0YlZNZ1NoN2o4aWt0SVRoM2c3aE0?oc=5",
-          "publishedAt": "2026-12-06T04:58:35.000Z"
-        },
-        {
-          "title": "CIA Chief Says Putin Unlikely To End Ukraine War This Winter, Sees Spring Opening For Talks",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdW40QUY4bmoxOWFGOVdCR0s2dkZMMXFaMDVmbWNlQThHTlgzdldKTkJOZ3ZfcFN5Q3lqUVpWb3BqRGRBR3dQZmNnZFhYczl4ZWZ4Tk9SSUxyRWJNS3hJUkZreXFwblJ6NkFDbHBoR3Q3TkZuWGs1c1Z0OThiWjJLcUVLN1BPUFVzTnVoU01kRS3SAZMBQVVfeXFMUDVUMHpURmdqaUJPS2dlZTNkSHRocTdvQUFqNmYzUEdYczRtQ0ItMnd4aWswV2hxaFdQZHhQekNLd2NtSGsxLVlrbVkwTFI5MUFuYV9VeHFCVWZCMGJNWEZoUXB0MmFmZmxUUFRScmVRT1pYU0ZJNHZVSFhCWEhhNGYzNVdnZVdTUzZSVjBocEJWUE1j?oc=5",
-          "publishedAt": "2026-12-06T03:33:06.000Z"
-        },
-        {
-          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
-          "publishedAt": "2026-12-06T02:08:10.000Z"
-        },
-        {
-          "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUVQWm5SV1JHVnRIRjNzNHNtYldhQWhxc3VnOXpMV1VDYzJvVUhqcGtFQzFZenlKS2trRG90M2FyRFFPWE02Z2RRdmJ5R2JnLW1VYXhnZTZiRGlqYWM2T1JpX25SSWV4dDlMQzRKYXROSjBmaFVmQ0c0ME5YNzhuN1V6ZlV0ZXNrUlpoZGZkRFRwM0xYcW5nVVI1VVY5Vlc3ZWhHNmpxOTRZbWs?oc=5",
-          "publishedAt": "2026-12-06T00:32:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-06T13:59:05.771728+00:00",
+      "asOf": "2026-12-06T21:55:24.396961+00:00",
       "date": "2026-12-06",
       "entries": [
         {

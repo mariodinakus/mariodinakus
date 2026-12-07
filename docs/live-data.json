@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-07T03:33:09.432311+00:00",
+  "generatedAt": "2026-12-07T14:17:06.847611+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-07T03:33:07.599Z",
+      "asOf": "2026-12-07T14:17:06.023Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.7,
-          "wins": 59.5
+          "champion": 28.6,
+          "wins": 59.6
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.9,
-          "wins": 55.6
+          "champion": 11.1,
+          "wins": 55.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.4,
+          "champion": 9,
           "wins": 51.6
         },
         {
           "name": "Miami Heat",
-          "champion": 7.9,
+          "champion": 7.6,
           "wins": 51.2
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 5.9,
-          "wins": 53.2
+          "champion": 6.1,
+          "wins": 53.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-07T03:33:05.176Z",
+      "asOf": "2026-12-07T14:17:03.495Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 37
+          "score": 44
         },
         {
           "name": "RUS / NATO",
-          "score": 61
+          "score": 64
         },
         {
           "name": "ISR / IRN",
-          "score": 80
+          "score": 84
         },
         {
           "name": "IND / PAK",
-          "score": 92
+          "score": 97
         },
         {
           "name": "CHN / TWN",
-          "score": 50
-        },
-        {
-          "name": "CHN / JPN",
           "score": 65
         },
         {
+          "name": "CHN / JPN",
+          "score": 74
+        },
+        {
           "name": "KOR / PRK",
-          "score": 59
+          "score": 41
         },
         {
           "name": "USA / VEN",
@@ -69,154 +69,154 @@
         },
         {
           "name": "GRC / TUR",
-          "score": 70
+          "score": 50
         },
         {
           "name": "RUS / UKR",
-          "score": 74
+          "score": 76
         },
         {
           "name": "USA / IRN",
-          "score": 91
+          "score": 81
         },
         {
           "name": "CHN / PHL",
-          "score": 83
+          "score": 87
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-07T03:33:05.776Z",
+      "asOf": "2026-12-07T14:17:03.732Z",
       "headline": {
-        "score": 9,
-        "system": "Μεγάλη Βρετανία",
+        "score": 18,
+        "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 7,
+          "score": 18,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "9 mHz",
-              "s": 7
+              "v": "-20 mHz",
+              "s": 18
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 77,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "36.8%",
-              "s": 0
+              "v": "78.7%",
+              "s": 77
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-07T03:33:09.328Z",
+      "asOf": "2026-12-07T14:17:06.838Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 22
+      "ongoing": 17
     },
     "science": {
-      "asOf": "2026-12-07T03:33:04.897Z",
+      "asOf": "2026-12-07T14:17:03.207Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.07523v1",
-          "title": "On tunneling of electrons between two conducting coplanar half-planes",
-          "url": "https://arxiv.org/abs/2612.07523v1",
-          "published": "2026-12-04T14:06:52.000Z"
+          "id": "arxiv:2612.07982v1",
+          "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
+          "url": "https://arxiv.org/abs/2612.07982v1",
+          "published": "2026-12-04T18:59:47.000Z"
         },
         {
-          "id": "arxiv:2612.07518v1",
-          "title": "Fejér-Averaged Operator Fourier Sawtooth Expansion for Effective Hamiltonian Optimal Control",
-          "url": "https://arxiv.org/abs/2612.07518v1",
-          "published": "2026-12-04T14:02:59.000Z"
+          "id": "arxiv:2612.07973v1",
+          "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
+          "url": "https://arxiv.org/abs/2612.07973v1",
+          "published": "2026-12-04T18:57:26.000Z"
         },
         {
-          "id": "arxiv:2612.07508v1",
-          "title": "Sensing Life Beyond the Classical Limit: Quantum Biotechnology from Cell to Clinic",
-          "url": "https://arxiv.org/abs/2612.07508v1",
-          "published": "2026-12-04T13:57:35.000Z"
+          "id": "arxiv:2612.07970v1",
+          "title": "Bubble hydrodynamics with a conserved particle number",
+          "url": "https://arxiv.org/abs/2612.07970v1",
+          "published": "2026-12-04T18:56:32.000Z"
         },
         {
-          "id": "arxiv:2612.07502v1",
-          "title": "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?",
-          "url": "https://arxiv.org/abs/2612.07502v1",
-          "published": "2026-12-04T13:55:09.000Z"
+          "id": "arxiv:2612.07967v1",
+          "title": "Backreacted domain-walls in scale-separated AdS vacua",
+          "url": "https://arxiv.org/abs/2612.07967v1",
+          "published": "2026-12-04T18:56:04.000Z"
         },
         {
-          "id": "arxiv:2612.07497v1",
-          "title": "Quantum Fields and their Relative Entropy near Noncommutative Black Hole Horizons in Spherically Symmetric Spacetimes",
-          "url": "https://arxiv.org/abs/2612.07497v1",
-          "published": "2026-12-04T13:53:39.000Z"
+          "id": "arxiv:2612.07961v1",
+          "title": "Tensor diagrams and Ward identities in unitary matrix models",
+          "url": "https://arxiv.org/abs/2612.07961v1",
+          "published": "2026-12-04T18:53:32.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-07T03:33:06.450Z",
+      "asOf": "2026-12-07T14:17:04.613Z",
       "items": [
         {
-          "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5",
-          "publishedAt": "2026-12-07T02:59:15.000Z"
+          "title": "Zelenskyy says ‘monstrous’ Russia wants to ‘destroy’ Britain’s financial markets, as he meets with Burnham – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+          "publishedAt": "2026-12-07T13:39:09.000Z"
         },
         {
-          "title": "As Putin tries to freeze Ukraine, Russians also face winter woes",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTnlSdjBpdlZiOFprdmdSR2VRVjFVMDdGX0pIYmF2enNSZDVNQlVPZ1BORDY0MkFMY25QN1drZ2J5ekZ1UmVGVjVWWk5oTEhQNnhTUUtSYThYTklNTjBKdS1iRU5xcHplVktDSGFtMXMwamowUFBaZU1ienJlbzFHTTZsVFdyaEh4VEpvVVRUMkdUU19hNnRTWlMweTRxSU5qdHh1ZWZaM2hDWUF2VGtzb1B3XzRLdw?oc=5",
-          "publishedAt": "2026-12-07T01:20:09.000Z"
+          "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+          "publishedAt": "2026-12-07T13:30:00.000Z"
         },
         {
-          "title": "Ukraine’s army chief says ceasefire with Russia on current terms would leave Kyiv in a ‘weak position’",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWUJ4MHJOS3Vua0FKUmpUVGtsSGNwVzg0MjNaZV94MmFaZFJ6RlRYdmxBUzlpWDNsSDgtdWZyaFRYZElFOFFMM1F0UUx2aC03OW1XdjdVZ1ZtMzU0ZzhZcWt4MXhhZ1ZZNU5OcEliSmJraW1zbnlSdUYzcDgtck42VWxxRkx0WUdic0NzSzZuY1RWSGcwTHNJTE05a25WS3IxdWFldFVSVTdnanJ2dmxDdEVYYkttNzhQLWc3UmQyejN0V3prWlVvYzhubkxnYm5Hc180ZQ?oc=5",
-          "publishedAt": "2026-12-07T00:13:19.000Z"
+          "title": "EU says it’s ready for Ukraine peace talks, next move must come from Russia",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSjFnUk5VeDRYWnFHa3lZTk50dVNqTTY5N1BqOXRKcVVKemdoNEt1MzJwdC1XSzJqRU9UQ2ZQYWRPZE1pVkFLUEhUc3Bob1ozOE5VN3VWWkN4RWQ1YjVYbGN5LUdXNVB2NlU3RnI5bkVNbnJjNVdtSzdVUWNQWW9kbzNjandEZ1pCSThmc0wwdmppSkVYNXVsbmlZandqUQ?oc=5",
+          "publishedAt": "2026-12-07T13:28:00.000Z"
         },
         {
-          "title": "Ukraine cut troop losses by a quarter while holding back Russia, commander says",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFWS0padlFuMjlCVGJUQS0xRHpQcUNNbU5PRldQME95NHZzQ0FGcmkzR21RdklhcmduVlJIZVhRQXM1cm9zR1VWV0ZQYlNtbXljSU1jajgyclQxeEI0SzV1TWlTOXZrczFYUkJ5R0NOWkg5UUdLblpVU254U3pWNDVwN0ZxWjc1Y0NyeW9wNy1MY1hWZDRZUXJCWThjRWp2N0lVWXVlZ1AyREViSjM2YTMzQlBnZG9LN0g4cWRydG52S3R2dEZoaDM3ZU9lRWtlZnlkcFpn?oc=5",
-          "publishedAt": "2026-12-06T23:10:10.000Z"
+          "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+          "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-07T13:09:00.000Z"
         },
         {
-          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFZ3M1NmTU5uVXlwZEduUEkyLUdsMmR1YzZ0YkN2YlZ5TWNrZWlTQzgyUkR6UHdKZjh4X21jbG9xVG03c3NnYk05UzdfaHlvR3RKd1BDaTZBeGdkZ0ZUc2tEZWFPZ2VJbnBOVE0xeDVyUF94aXdJdUhIanBGUk5oNA?oc=5",
-          "publishedAt": "2026-12-06T23:09:18.000Z"
+          "title": "No new round of trilateral Ukraine peace talks planned before end of 2026: Russia",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnF6d3VGeHZaMWo5TnBFM2p5VmZqOXNJcXpfOVEtV1FPWVdfalJscFNQZGExNnlrNFBpbDdBLTZJM3p6VU9jVS1VUm12cHVHclF0TlRVcU9GM0thUGNzUFZpaEtsX0I5S05TUHktaGhEeWx4MUZJbnVRZFRLYVJEakpJa1dnNl9ONFNuNGJ1S0UxblgxWko1LV9wUVBaQjZTZHdkd1JKTWJrYWdVeE40M1MwSm93N1c5V3hybVVB?oc=5",
+          "publishedAt": "2026-12-07T12:33:45.000Z"
         },
         {
-          "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ09GSmVwQWJ5Q0xKUjNkdktOaWtWWDg3dDdaN0QtQ1NwcnJNY0YxTkhBYUVBYXpqaFZtdWQtX3dLaDJaM24wQ1UwT1hLbnFGcFBGNk9GWHhsbnV2NmZxMnc1UUpvcm9iLWdFRFRLZmFqcGxQOGxfVHpXSHd1VnZlZkVqTnhEeWpZYkNFeUpLTnJBN2xzODB0dmk1RXhsWlNsZG1fSHNuaUNrd1I3MnhmaDFob2Rwa3FnRnlSRjNHSQ?oc=5",
-          "publishedAt": "2026-12-06T20:13:00.000Z"
+          "title": "In London, Zelenskiy says Russia wants to destroy UK's financial centre",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGlFUkNnQkxfcmNPVHJzYzVIMXVGN1ZVZlFxZ1pwZjBVRXVBYTd1cE11dDNvRngxYUJuRVYwaHZJVmJvS3ZHV2ZRRkh0cUJDem9nNDRHZkdlN1A1Z3pHbjJRTFA1UTFmcHpVWlRicFE4Z3lFYXlKelJwaHpUTm5pUWQ3QjU4VDBvUW94WW1Nb3NxcE1xc1Y1bnFmbEE1ZTRhU19Sc05OUjZPWDZYQWN0UTQ4UXdYRnM4NmNhblFqRQ?oc=5",
+          "publishedAt": "2026-12-07T12:29:48.000Z"
         },
         {
-          "title": "Ukraine's Zelenskiy in Britain for talks with PM, meeting of Crimea Platform",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5",
-          "publishedAt": "2026-12-06T20:02:52.000Z"
+          "title": "Zelenskyy: US 'can stop' war in Ukraine by putting pressure on Russia",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGJxd2FuelJOVC1tRG5ZZ0UteC1FbWRGRWhjb0hobVlOMmROQk1Zc3RNdVY3c0xlZ2JDbXJQOXBxbzg5WlFoTTR1em9ROWR5ek93NHpMTVI0ZGEyMnIxVzhtbV9xQ3FWN2w2ZHQzVXZRTEZOalducGEtY3RFOGV4cDhiZ01EVnRTY3QwOUhFb2ZmbTBiV0RZTkY2UnZFQkg3VzhEVw?oc=5",
+          "publishedAt": "2026-12-07T12:26:03.000Z"
         },
         {
-          "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
-          "publishedAt": "2026-12-06T19:12:09.000Z"
+          "title": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFlTampWclB4TVlabUdPbzE2ZEtDTXQ4RHBNY0Nnc2hwQS15V1hEbEMwWGlvNnd0TFlUdy1fS3BITE5ERmNRT3VuWkFJams1aGd3MzFKaFAyUENYZXZTZktLWGNsN0lvVFREX2VSX0FmMHkzVHJLZkljREYyeUFfUVZnX2FEX1hNeGpMUnJrbnZyN0thRXRaX3Rqb2RITmx5VTN5R2N1Y1ZJZURjR3hPQXN3RW5NQ1p5aGh6TjRHUjVBWkNJZWhV?oc=5",
+          "publishedAt": "2026-12-07T12:01:55.000Z"
         },
         {
-          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief | Russia",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZE92a2pmczlfZFRCTHN6ZHA3amp5azNGcEppMENUM0p0UVBqSmJ5SU1WbEJVT01xenZFQVZiV1kwSjZtUUxCQmNYTHhFZXlQTlRoTDVJdFlxcUR6Nnc1YWhMLTN5OEJrMWJVdHN6cVNEODU4RHlSVm9DZE5UdE51RjctMHR6MVJhYi1QV282SU50N0NISlNyN3dXZ3cxYm50ckQyRlh5V3I0NXEyeWdCN2hYT2xWdDByT1NvS2NRVUNsak9rUVgyS3I4b1FZb05G?oc=5",
-          "publishedAt": "2026-12-06T18:35:00.000Z"
+          "title": "Russia strikes power plant in Ukraine after Trump announces energy ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTVKVU8tajFBRnZmQ2NNNldFMDZ0S1F5c2hKYjB1cEo3bkkwdjZodFFRU3c2V1ZPN3J5NzI1UzZRV2s3dndKSFF2UUxMQ3BTQnV0WkNUVGdQeGdnU25oM1lNUGRTREFsTUF6YUJFTU1lVlI3Q3U2bjQ0RG1vOHJCMC05eTJTNE9hdzNwMkNvMHBjNFAyb0ZUOExhaVFCN05EdWUwM3dlOXNkVTZyMWfSAbMBQVVfeXFMT0p1Wm5MMXNsSDQ4SUVzTjBlajdXUFBWM1EtNzF1MHJJYkJzTzhsSFZTMEx3eExROHhHQ2xBQmRUQU11OXFjMFFmR1RqZDl0NkxLdV81UHZqeExiQ3JSM3QyQkVST3dXeXU4OEM2ZU5tYWhJLWhKSTZtbXJFNURJRXNZTzRkclkxZ3ZZRzgzQjd3V2RIeEFXXzdXblNYVFNWaVJGZXhxcHp0VHlhZVZWeTJRNzA?oc=5",
+          "publishedAt": "2026-12-07T11:39:21.000Z"
         },
         {
-          "title": "‘You choose a side – darkness or light’: the Russian exile making missiles for Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQam90UVlkZFVYc0FtQUxrc2Yzbm9hSVpxUG1xY2lLODBxOUI3SWNTamJ2ZDFDVWRRWUlSNzItb2dXTlFmUU11UjVKaGJySTR6Umh1YlZoUEFsMTNQc3NMc3c0MjZZOVc5OVBOZTdqUVVtZ2FYY003NDlMNTRIbjNLODViVnZXREhfc2puTWZwN09DYzF1aDY1d1U3dThfRHk1clduTHVJcDVmU2dlZXhrdEhyUXVVbk5TUE5Va2t2MV9ncFpl?oc=5",
-          "publishedAt": "2026-12-06T18:35:00.000Z"
+          "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-07T11:34:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-07T03:33:06.660975+00:00",
+      "asOf": "2026-12-07T14:17:04.931314+00:00",
       "date": "2026-12-07",
       "entries": [
         {

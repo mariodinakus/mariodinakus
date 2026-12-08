@@ -10,9 +10,66 @@ Building interactive tools for a curious world.
 
 </div>
 
-## Featured
+## Featured projects
 
-[MONO Weather](https://monokairos.vercel.app/) · [NBA ATLAS](https://nba-atlas.vercel.app/) · [SYNAPSE](https://synapse-pi-one-50.vercel.app/) · [CORTEX](https://cortex-science-galaxy.vercel.app/) · [COSMOS LAB](https://cosmos-lab-v3.vercel.app/) · [AXON](#markets--finance) *(private)*
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://art-lab-gules.vercel.app/"><img src="assets/gallery/art-lab.gif" alt="Art Lab" width="100%" /></a>
+<p><strong>Art Lab</strong><br />A journey through 14 art forms</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://liminal-roan.vercel.app/"><img src="assets/gallery/liminal.svg" alt="LIMINAL" width="100%" /></a>
+<p><strong>LIMINAL</strong><br />Beyond known reality</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://cosmos-lab-v3.vercel.app/"><img src="assets/gallery/cosmos-lab.gif" alt="COSMOS LAB" width="100%" /></a>
+<p><strong>COSMOS LAB</strong><br />Physics and maths simulations</p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cortex-science-galaxy.vercel.app/"><img src="assets/gallery/cortex.gif" alt="CORTEX" width="100%" /></a>
+<p><strong>CORTEX</strong><br />3D atlas of science</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://synapse-pi-one-50.vercel.app/"><img src="assets/gallery/synapse.gif" alt="SYNAPSE" width="100%" /></a>
+<p><strong>SYNAPSE</strong><br />Recent papers by field</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://orbit-eye-live.vercel.app/"><img src="assets/gallery/orbit-eye.gif" alt="ORBIT EYE" width="100%" /></a>
+<p><strong>ORBIT EYE</strong><br />Satellites over a 3D Earth</p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://theory-atlas-nine.vercel.app/"><img src="assets/gallery/theory-atlas.gif" alt="THEORY ATLAS" width="100%" /></a>
+<p><strong>THEORY ATLAS</strong><br />Theories of everything</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://hegemony-world-power.vercel.app/"><img src="assets/gallery/hegemony.gif" alt="HEGEMONY" width="100%" /></a>
+<p><strong>HEGEMONY</strong><br />Compare world powers</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://pax-peace-monitor.vercel.app/"><img src="assets/gallery/pax.gif" alt="PAX" width="100%" /></a>
+<p><strong>PAX</strong><br />Conflicts and risk signals</p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nba-atlas.vercel.app/"><img src="assets/gallery/nba-atlas.gif" alt="NBA ATLAS" width="100%" /></a>
+<p><strong>NBA ATLAS</strong><br />Scores, stats and forecasts</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://monokairos.vercel.app/"><img src="assets/gallery/mono-weather.gif" alt="MONO Weather" width="100%" /></a>
+<p><strong>MONO Weather</strong><br />Forecasts vs observations</p>
+</td>
+<td width="33%" valign="top">
+<img src="assets/gallery/axon.gif" alt="AXON" width="100%" />
+<p><strong>AXON</strong><br />Market research (private)</p>
+</td>
+</tr>
+</table>
 
 ## What I’m into
 

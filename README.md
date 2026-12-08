@@ -121,6 +121,25 @@ Building interactive tools for a curious world.
 - **Economics and geopolitics.** The Greek economy, financial markets, and how countries build and lose influence. [AXON](#featured-projects) · [Hegemony](https://hegemony-world-power.vercel.app/)
 - **NBA and weather.** Player performance, playoff forecasts, and how weather models compare with what actually happens. [NBA Atlas](https://nba-atlas.vercel.app/) · [MONO Weather](https://monokairos.vercel.app/)
 
+## More projects
+
+- **ROADPULSE** — Live Thessaloniki traffic, incidents, parking and routes. [Open app](https://roadpulse-gray.vercel.app/) · [GitHub](https://github.com/mariodinakus/ROADPULSE)
+- **ARAXE** — Thessaloniki parking finder built on OpenStreetMap data. [GitHub](https://github.com/mariodinakus/araxe-thessaloniki)
+- **BLACKOUT** — Watch how close the world is to a global or regional power blackout. [Open app](https://blackout-global-monitor.vercel.app/) · [GitHub](https://github.com/mariodinakus/blackout-global-monitor)
+- **GLITCH** — World-news radar. [Open app](https://glitch-radar-github.vercel.app/) · [GitHub](https://github.com/mariodinakus/glitch-radar)
+- **GEOPULSE** — Geopolitics on an interactive 3D globe. [Open app](https://geopulse-lyart.vercel.app/) · [GitHub](https://github.com/mariodinakus/geopulse)
+- **WORLD FAULTLINE** — Global systems and crisis observatory; home of HEGEMONY and PAX. [GitHub](https://github.com/mariodinakus/world-faultline)
+- **FRONTIER** — How close are we? Quantum gravity, cancer, energy and poverty. [Open app](https://frontier-how-close.vercel.app/) · [GitHub](https://github.com/mariodinakus/frontier-how-close)
+- **MANIFOLD** — Universe Geometry Lab. [Open app](https://manifold-universe-lab.vercel.app/) · [GitHub](https://github.com/mariodinakus/manifold-universe-lab)
+- **ABYSS** — Ocean atlas. [GitHub](https://github.com/mariodinakus/abyss-ocean-atlas)
+- **PAPERLAB** [Open app](https://paperlab-orpin.vercel.app/) · [GitHub](https://github.com/mariodinakus/paperlab)
+- **VERITAS** — Academic integrity checker. [GitHub](https://github.com/mariodinakus/veritas-integrity)
+- **PAME Greece** — Smart cafe, bar and food discovery. [Open app](https://pame-greece.vercel.app/) · [GitHub](https://github.com/mariodinakus/pame-greece)
+- **NO SIGNAL** [Open app](https://no-signal-kwh2.vercel.app/) · [GitHub](https://github.com/mariodinakus/no-signal)
+- **NOCTIS** — Cinema. [GitHub](https://github.com/mariodinakus/noctis-cinema-)
+- **ECHO PROTOCOL** — Browser game. [Open app](https://echo-protocol-game.vercel.app/) · [GitHub](https://github.com/mariodinakus/echo-protocol-game)
+- **PRAXIS** — AOTH real lab 2027. [GitHub](https://github.com/mariodinakus/praxis-aoth-real-lab-2027)
+
 ---
 
 [Browse all public repositories →](https://github.com/mariodinakus?tab=repositories)

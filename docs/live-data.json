@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-08T03:40:05.388065+00:00",
+  "generatedAt": "2026-12-08T14:56:35.953456+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-08T03:40:04.348Z",
+      "asOf": "2026-12-08T14:56:35.852Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.1,
+          "champion": 28.6,
           "wins": 59.6
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.4,
+          "champion": 11.5,
           "wins": 55.8
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.5,
+          "champion": 9.3,
           "wins": 51.5
         },
         {
           "name": "Miami Heat",
-          "champion": 6.8,
-          "wins": 50.1
+          "champion": 6.7,
+          "wins": 50
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.1,
-          "wins": 53.5
+          "champion": 6,
+          "wins": 53.4
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-08T03:40:01.976Z",
+      "asOf": "2026-12-08T14:56:33.442Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 40
+          "score": 34
         },
         {
           "name": "RUS / NATO",
-          "score": 58
+          "score": 62
         },
         {
           "name": "ISR / IRN",
@@ -49,46 +49,46 @@
         },
         {
           "name": "IND / PAK",
-          "score": 93
+          "score": 95
         },
         {
           "name": "CHN / TWN",
-          "score": 64
+          "score": null
         },
         {
           "name": "CHN / JPN",
-          "score": 71
+          "score": 66
         },
         {
           "name": "KOR / PRK",
-          "score": 29
+          "score": 32
         },
         {
           "name": "USA / VEN",
-          "score": 63
+          "score": 59
         },
         {
           "name": "GRC / TUR",
-          "score": 39
+          "score": null
         },
         {
           "name": "RUS / UKR",
-          "score": 75
+          "score": 78
         },
         {
           "name": "USA / IRN",
-          "score": 83
+          "score": 89
         },
         {
           "name": "CHN / PHL",
-          "score": 87
+          "score": null
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-08T03:40:02.554Z",
+      "asOf": "2026-12-08T14:56:33.726Z",
       "headline": {
-        "score": 9,
+        "score": 11,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,127 +96,127 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 9,
+          "score": 11,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-19 mHz",
-              "s": 9
+              "v": "-18 mHz",
+              "s": 11
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 28,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "20.3%",
-              "s": 0
+              "v": "54.2%",
+              "s": 28
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-08T03:40:05.383Z",
+      "asOf": "2026-12-08T14:56:35.251Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 18
+      "ongoing": 16
     },
     "science": {
-      "asOf": "2026-12-08T03:40:01.770Z",
+      "asOf": "2026-12-08T14:56:33.166Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.09225v1",
-          "title": "Effect of hydroxyl ligand deformation on P,T-odd parameters in LuOH$^+$",
-          "url": "https://arxiv.org/abs/2612.09225v1",
-          "published": "2026-12-05T22:46:40.000Z"
+          "id": "arxiv:2612.11714v1",
+          "title": "Low-overhead quantum memories with higher-weight stabilizers",
+          "url": "https://arxiv.org/abs/2612.11714v1",
+          "published": "2026-12-07T18:59:47.000Z"
         },
         {
-          "id": "arxiv:2612.09215v1",
-          "title": "Residual Modular Anomalies and Formal Quantum Boundary Reduction in Affine and Contact Jacobi Sigma Models",
-          "url": "https://arxiv.org/abs/2612.09215v1",
-          "published": "2026-12-05T22:17:37.000Z"
+          "id": "arxiv:2612.11713v1",
+          "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
+          "url": "https://arxiv.org/abs/2612.11713v1",
+          "published": "2026-12-07T18:59:35.000Z"
         },
         {
-          "id": "arxiv:2612.09189v1",
-          "title": "Relativistic Spin--Orbit Dynamics of Highly Oblique Exoplanetary Systems I: Cassini Equilibria and Separatrix-Mediated Transitions with a Fixed External Axis",
-          "url": "https://arxiv.org/abs/2612.09189v1",
-          "published": "2026-12-05T21:35:18.000Z"
+          "id": "arxiv:2612.11708v1",
+          "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+          "url": "https://arxiv.org/abs/2612.11708v1",
+          "published": "2026-12-07T18:59:10.000Z"
         },
         {
-          "id": "arxiv:2612.09177v1",
-          "title": "Rotational regimes of magnetic field relaxation in newborn neutron stars and their gravitational-wave signatures",
-          "url": "https://arxiv.org/abs/2612.09177v1",
-          "published": "2026-12-05T21:00:37.000Z"
+          "id": "arxiv:2612.11700v1",
+          "title": "de Sitter Quantum Gravity from Observer Bootstrap",
+          "url": "https://arxiv.org/abs/2612.11700v1",
+          "published": "2026-12-07T18:57:18.000Z"
         },
         {
-          "id": "arxiv:2612.09140v1",
-          "title": "Constraints on interacting viscous dark matter in $w_0w_a$CDM Universe using DESI DR2, Pantheon+, cosmic chronometer, and CMB measurements",
-          "url": "https://arxiv.org/abs/2612.09140v1",
-          "published": "2026-12-05T19:44:17.000Z"
+          "id": "arxiv:2612.11699v1",
+          "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
+          "url": "https://arxiv.org/abs/2612.11699v1",
+          "published": "2026-12-07T18:57:17.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-08T03:40:03.088Z",
+      "asOf": "2026-12-08T14:56:34.915Z",
       "items": [
         {
-          "title": "Kremlin: No Russia-US-Ukraine talks by year-end",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80ZWZKZWVfN3JwWkt2eF9FZXFxejc3eG5HU0p2Y3RubUxZaDZxVlNRSkxmWFVxVGQySjQtcExwUkk4MHd4aHZSQzVKeFRaMHhMNTZHTF9UUU8?oc=5",
-          "publishedAt": "2026-12-08T02:03:21.000Z"
+          "title": "China, Russia pledge closer strategic coordination at security talks in Beijing",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmVyQ3g1SWp1am1QYmVrdVhuSTU5QzFaeEtKOWdhQ1NtSXZCUlg2SmktZWlKOTI3M1cxQXJvTE5XaEFKMzlpMVE0aU10dmMzQ0tYNzlHOWZHaHhYczUzamhqa0lPc1RrTl9tVkdId1JnODhZVGM1dE5TQlJCYnZ5blllR2VRblk0QnEzeG1ET0MwMk1NR2N6S3Nja2ZCclNqTVlqWVllZmE2dE9ldkQ0Wl91WTR1bmloNHEzSQ?oc=5",
+          "publishedAt": "2026-12-08T14:09:03.000Z"
         },
         {
-          "title": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
-          "publishedAt": "2026-12-08T01:05:00.000Z"
+          "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
+          "publishedAt": "2026-12-08T13:43:34.000Z"
         },
         {
-          "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2I0QkNkZEZpRGpfaTdkMVFxXzBzLVJxT01QTFZFV1NHOXNCWk1VbkpCdFpmVG1NNTB3VlRRLW15U3E5c2U2aVduemxIeDFuUEl6eDY5RGZWMWhHdWFGZkVWbk9OeWdiQkNYQ1FwNVNLYUJsSXVRM2UwNGZ5NlprQnR5T0NJcEQ5MjNxbkpoc2FKc0ZsVWRUVzdxR1BTTUZ3elFyRG9ZY3FvS3Uzb0RNVFN5SdIBuAFBVV95cUxPLUZPYUNZQ1NENWtCeFhPYkI5OWF3dVZuOUdtdGNXVUtwZWQySElWbHYtVENYdHRVelpkNDNwUUgwd29jX3ltVmc3MEJhSk1YTDZmVHVkY2M0RUpGZHpuMGJGOE1JemxhREFyTXp1SkdEMndaXzZsR1RteTlLaVl6NURFNDlMYm5SVkYxMExjeHZ0bWtEVGY4aVhfM2ttd0tRbEFQQWJmeHlic3V5VUhKeVp6NmdxczdS?oc=5",
-          "publishedAt": "2026-12-07T23:43:54.000Z"
+          "title": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc24tRFJPaDVwY2dBLW5iWXR6bGFEdk9YOUxBUVRVNW9Ud3A5Z1ZMTFNXWnpSWTkwR0RwY1hJQlREd1c0UHRQMjF2dWJCdExUa25QbHJHTjNmQWdIYkpTU2hUdEF4ZXhWSWhvdmhRaWF5Nk53bDJoODl3MnZ5N2IzVlVOTjdlbVlmdlFJdXFTZGhHaHFfd0JQLUFUeDNXNk9XZURydHBJbENsTXRUb1BwTEhzeG5iemxKVUdRRW43SHQ3ZmRReUgxekJ4U3h1WGtOaXlDZDNB?oc=5",
+          "publishedAt": "2026-12-08T13:25:50.000Z"
         },
         {
-          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-          "publishedAt": "2026-12-07T22:59:50.000Z"
+          "title": "Europe Still Lets Russia and the US Frame the Ukraine Peace Process. Can It Grab the Initiative?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQW96ajVCT0NKQmNLMlVPRTFxRkE2U0VMbHBsNThOT2RhYk9La0NtNkE1Q2RiOUtMamRJR1J0SzJLcm5ZSjg4NkRDOU8tZThfSTBmQ0hlWVNQemprYWt3WlU2QTBEcDNSOGFvUXJJWTBmbEJEbDdLLTJLY2s5TTlQVlZGVWpmLUl4TUxuVWk1Z083RXNUMHJhNjVieHBSR1pZWndzOHh4UHQtaHhTT01uV3hIQ2U?oc=5",
+          "publishedAt": "2026-12-08T13:17:44.000Z"
         },
         {
-          "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFY4aW16elBMSUsxTUR5SHNvcnUyMi12M09CVXFwQ0hHTmVXWFJ6ZG9ibzZ5aV80V1duYlVfcVRqX2pNdnpNb2tMRFJNbm90Vmw0WU02V3JmVUhUd3dCdGFtajBxNmtNS1AyOHFxcS1PWDF6VlpCanlmTWlwSTQ5dGw2Ui1HNDFGU3hrV3l1YVg1THZlX3dFRl9HVjhjM3M2LWN5TkF30gGrAUFVX3lxTE1sS21sOW9ZNnhOQmpDTkVDWmFackx1YTc1dkxQODllR0tYczU3ZjhxUXZVTlRSX3p5VFdXOWh0bWdIaEpob29jOFlUa2FvaXVQOFFhZHZGMmZ2MkEwbXNQelF4OEg4eVBvVV9hd3VTUC03LXFxcDI5aV92Z2ZZa3g3eVh0WmZVTTNvV0VsMlUxT0R5TkZUaFhIXzU3WWZMWTNzVU4yektwTzY5OA?oc=5",
-          "publishedAt": "2026-12-07T22:07:47.000Z"
+          "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0VZVU14VUZuNkQzUk1ubDRzRk1WTjZPTzZqMXVGbmNwQTlQRUVBZ1JHcTRNU3JwVVUtWUV3SHpRd2FUdWd3c25EbkpRWF9DY3puandjWTJxME5Iazlwcm5SSW9fa2x2WmJTSUFNWHVSRDgxNDZVNUN5emYwclZKUl9pUTA2X2Rham9VVU54VlpudXRTTUdORFdTVVl0U1Z2b1hKWFFOUk8?oc=5",
+          "publishedAt": "2026-12-08T13:14:58.000Z"
         },
         {
-          "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORVJnNlh4NURva0FnZTBtSmFSSHg5RWUzcExSXzZFemNsQVRydEFlclkxN1dsT2hpMTk5dVZpOVpHdHY4WTczVWM5YUU1SERCWmc2UUZCY0hWZVFobGZaNENiWklCc3hXS29aSUJ0em8zcWJjNVI2UGljVmliZjNDTkxYWjgyTURhSzNPaVg0TGFoTHp2aEcwcmF3cE1aSWZ3djlaU1YxWkp3UDVYM3FCNUt2OE45d1MyV1pEV0IweWcxZw?oc=5",
-          "publishedAt": "2026-12-07T21:16:27.000Z"
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-08T12:18:11.000Z"
         },
         {
-          "title": "Zelenskiy urges US to be decisive in its backing for Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGlFUkNnQkxfcmNPVHJzYzVIMXVGN1ZVZlFxZ1pwZjBVRXVBYTd1cE11dDNvRngxYUJuRVYwaHZJVmJvS3ZHV2ZRRkh0cUJDem9nNDRHZkdlN1A1Z3pHbjJRTFA1UTFmcHpVWlRicFE4Z3lFYXlKelJwaHpUTm5pUWQ3QjU4VDBvUW94WW1Nb3NxcE1xc1Y1bnFmbEE1ZTRhU19Sc05OUjZPWDZYQWN0UTQ4UXdYRnM4NmNhblFqRQ?oc=5",
-          "publishedAt": "2026-12-07T21:15:50.000Z"
+          "title": "European coalition pledges €100mn for Ukraine civil protection, Finnish PM says",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1BeTNjX1ZHYlBWZDlBMTExV3BDQ21fdUpoOWlMX01YQjBxZFNUYW5mUHBJeVBQUFdPc2h2RzNSRXg0ejF1RFQwTXRPdkF3b1E3MVRuZ0xremdzdVotSUFqcnZ6dm9uOHVsdEtwN19rUUtnVF93bmQ1QWhPY2FhbzNFVExLQ0g3d2p3bC0yYTZrYmIxbVJ3ejBFbURxU1FueG1WOWpZSl9zNHhXaHhERzlmcw?oc=5",
+          "publishedAt": "2026-12-08T11:39:22.000Z"
         },
         {
-          "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONU51N2FXdko2T1UxN2E1MHY2amluRUU5ZU4ydUI0MkFMNWVlUG9hRkN5SS1mOWd0VGlPb1R6VWM2WHlYZnhyZ1YzZGdOMHRQS0tNNVYwS092NUp5c1VIM2lYWGFtbTUtd2gyOVp4WFI4TGFxVEF3bTZVOThsd1RJaE5UenJRMHRCajEwa0NCQ2FiMWdVOWJaa2IyMVU1cjhUMHBhVQ?oc=5",
-          "publishedAt": "2026-12-07T20:39:01.000Z"
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+          "publishedAt": "2026-12-08T11:38:49.000Z"
         },
         {
-          "title": "Opinion | One decision would help save Ukraine — and cost America nothing",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczdacFpPUU5USTFUMGIwVW5mZ2JfT2VqbjBCYzR5azBPWk5wNjliNFZqWnQteDZ4YjdHTXhBeDBRTlRaeHNpUElrNlpSYmRDRnY3eTVVRUc5bEtJYnBTRW0yNzV3MmRzWVNQS3JPUTBEZUlGOUwxZXNDNklkajJKNERYQUxDSWJGWHp1N1IxNk43NE84Umg4ZU1n?oc=5",
-          "publishedAt": "2026-12-07T19:30:00.000Z"
+          "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
+          "publishedAt": "2026-12-08T11:13:54.000Z"
         },
         {
-          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-          "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-          "publishedAt": "2026-12-07T19:16:38.000Z"
+          "title": "Trump says Zelenskyy will get G20 invitation 'if he ends the war'",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3FZeXM0QU90MGYtMzZPZFpVMlhuRVR4d0kxTG9VNXRWVDROYUlZLWFTUUFtZVQ3WHp4d0pUVHNhX3JvZnRJU2VlRnJSaF9UOHozY3JNZ2FQRUVQY3J0eXFQUWtMbHBSeThCR2JXa09rRzkyNlVpSkVZTHVkX3BPMGhLbUJ4Z3Z5b1hvVDRQME81c1k5U21KM1dFTHc5Z1BE?oc=5",
+          "publishedAt": "2026-12-08T10:07:01.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-08T03:40:03.437917+00:00",
+      "asOf": "2026-12-08T14:56:35.114203+00:00",
       "date": "2026-12-08",
       "entries": [
         {

@@ -10,6 +10,10 @@ Building interactive tools for a curious world.
 
 </div>
 
+## Featured
+
+[MONO Weather](https://monokairos.vercel.app/) · [NBA ATLAS](https://nba-atlas.vercel.app/) · [SYNAPSE](https://synapse-pi-one-50.vercel.app/) · [CORTEX](https://cortex-science-galaxy.vercel.app/) · [COSMOS LAB](https://cosmos-lab-v3.vercel.app/) · [AXON](#markets--finance) *(private)*
+
 ## What I’m into
 
 - **Music, film, and literature.** Greek songwriting, hip-hop, and the ideas that connect works across different art forms. [Art Lab](https://art-lab-gules.vercel.app/)

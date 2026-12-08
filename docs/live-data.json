@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-07T14:17:06.847611+00:00",
+  "generatedAt": "2026-12-08T03:40:05.388065+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-07T14:17:06.023Z",
+      "asOf": "2026-12-08T03:40:04.348Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.6,
+          "champion": 28.1,
           "wins": 59.6
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.1,
-          "wins": 55.7
+          "champion": 11.4,
+          "wins": 55.8
         },
         {
           "name": "Boston Celtics",
-          "champion": 9,
-          "wins": 51.6
+          "champion": 9.5,
+          "wins": 51.5
         },
         {
           "name": "Miami Heat",
-          "champion": 7.6,
-          "wins": 51.2
+          "champion": 6.8,
+          "wins": 50.1
         },
         {
           "name": "Los Angeles Lakers",
@@ -33,51 +33,51 @@
       ]
     },
     "geo": {
-      "asOf": "2026-12-07T14:17:03.495Z",
+      "asOf": "2026-12-08T03:40:01.976Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 44
+          "score": 40
         },
         {
           "name": "RUS / NATO",
-          "score": 64
+          "score": 58
         },
         {
           "name": "ISR / IRN",
-          "score": 84
+          "score": 86
         },
         {
           "name": "IND / PAK",
-          "score": 97
+          "score": 93
         },
         {
           "name": "CHN / TWN",
-          "score": 65
+          "score": 64
         },
         {
           "name": "CHN / JPN",
-          "score": 74
+          "score": 71
         },
         {
           "name": "KOR / PRK",
-          "score": 41
+          "score": 29
         },
         {
           "name": "USA / VEN",
-          "score": 52
+          "score": 63
         },
         {
           "name": "GRC / TUR",
-          "score": 50
+          "score": 39
         },
         {
           "name": "RUS / UKR",
-          "score": 76
+          "score": 75
         },
         {
           "name": "USA / IRN",
-          "score": 81
+          "score": 83
         },
         {
           "name": "CHN / PHL",
@@ -86,9 +86,9 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-07T14:17:03.732Z",
+      "asOf": "2026-12-08T03:40:02.554Z",
       "headline": {
-        "score": 18,
+        "score": 9,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,135 +96,135 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 18,
+          "score": 9,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-20 mHz",
-              "s": 18
+              "v": "-19 mHz",
+              "s": 9
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 77,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "78.7%",
-              "s": 77
+              "v": "20.3%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-07T14:17:06.838Z",
+      "asOf": "2026-12-08T03:40:05.383Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 17
+      "ongoing": 18
     },
     "science": {
-      "asOf": "2026-12-07T14:17:03.207Z",
+      "asOf": "2026-12-08T03:40:01.770Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.07982v1",
-          "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
-          "url": "https://arxiv.org/abs/2612.07982v1",
-          "published": "2026-12-04T18:59:47.000Z"
+          "id": "arxiv:2612.09225v1",
+          "title": "Effect of hydroxyl ligand deformation on P,T-odd parameters in LuOH$^+$",
+          "url": "https://arxiv.org/abs/2612.09225v1",
+          "published": "2026-12-05T22:46:40.000Z"
         },
         {
-          "id": "arxiv:2612.07973v1",
-          "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
-          "url": "https://arxiv.org/abs/2612.07973v1",
-          "published": "2026-12-04T18:57:26.000Z"
+          "id": "arxiv:2612.09215v1",
+          "title": "Residual Modular Anomalies and Formal Quantum Boundary Reduction in Affine and Contact Jacobi Sigma Models",
+          "url": "https://arxiv.org/abs/2612.09215v1",
+          "published": "2026-12-05T22:17:37.000Z"
         },
         {
-          "id": "arxiv:2612.07970v1",
-          "title": "Bubble hydrodynamics with a conserved particle number",
-          "url": "https://arxiv.org/abs/2612.07970v1",
-          "published": "2026-12-04T18:56:32.000Z"
+          "id": "arxiv:2612.09189v1",
+          "title": "Relativistic Spin--Orbit Dynamics of Highly Oblique Exoplanetary Systems I: Cassini Equilibria and Separatrix-Mediated Transitions with a Fixed External Axis",
+          "url": "https://arxiv.org/abs/2612.09189v1",
+          "published": "2026-12-05T21:35:18.000Z"
         },
         {
-          "id": "arxiv:2612.07967v1",
-          "title": "Backreacted domain-walls in scale-separated AdS vacua",
-          "url": "https://arxiv.org/abs/2612.07967v1",
-          "published": "2026-12-04T18:56:04.000Z"
+          "id": "arxiv:2612.09177v1",
+          "title": "Rotational regimes of magnetic field relaxation in newborn neutron stars and their gravitational-wave signatures",
+          "url": "https://arxiv.org/abs/2612.09177v1",
+          "published": "2026-12-05T21:00:37.000Z"
         },
         {
-          "id": "arxiv:2612.07961v1",
-          "title": "Tensor diagrams and Ward identities in unitary matrix models",
-          "url": "https://arxiv.org/abs/2612.07961v1",
-          "published": "2026-12-04T18:53:32.000Z"
+          "id": "arxiv:2612.09140v1",
+          "title": "Constraints on interacting viscous dark matter in $w_0w_a$CDM Universe using DESI DR2, Pantheon+, cosmic chronometer, and CMB measurements",
+          "url": "https://arxiv.org/abs/2612.09140v1",
+          "published": "2026-12-05T19:44:17.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-07T14:17:04.613Z",
+      "asOf": "2026-12-08T03:40:03.088Z",
       "items": [
         {
-          "title": "Zelenskyy says ‘monstrous’ Russia wants to ‘destroy’ Britain’s financial markets, as he meets with Burnham – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-          "publishedAt": "2026-12-07T13:39:09.000Z"
+          "title": "Kremlin: No Russia-US-Ukraine talks by year-end",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80ZWZKZWVfN3JwWkt2eF9FZXFxejc3eG5HU0p2Y3RubUxZaDZxVlNRSkxmWFVxVGQySjQtcExwUkk4MHd4aHZSQzVKeFRaMHhMNTZHTF9UUU8?oc=5",
+          "publishedAt": "2026-12-08T02:03:21.000Z"
         },
         {
-          "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-          "publishedAt": "2026-12-07T13:30:00.000Z"
+          "title": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
+          "publishedAt": "2026-12-08T01:05:00.000Z"
         },
         {
-          "title": "EU says it’s ready for Ukraine peace talks, next move must come from Russia",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSjFnUk5VeDRYWnFHa3lZTk50dVNqTTY5N1BqOXRKcVVKemdoNEt1MzJwdC1XSzJqRU9UQ2ZQYWRPZE1pVkFLUEhUc3Bob1ozOE5VN3VWWkN4RWQ1YjVYbGN5LUdXNVB2NlU3RnI5bkVNbnJjNVdtSzdVUWNQWW9kbzNjandEZ1pCSThmc0wwdmppSkVYNXVsbmlZandqUQ?oc=5",
-          "publishedAt": "2026-12-07T13:28:00.000Z"
+          "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2I0QkNkZEZpRGpfaTdkMVFxXzBzLVJxT01QTFZFV1NHOXNCWk1VbkpCdFpmVG1NNTB3VlRRLW15U3E5c2U2aVduemxIeDFuUEl6eDY5RGZWMWhHdWFGZkVWbk9OeWdiQkNYQ1FwNVNLYUJsSXVRM2UwNGZ5NlprQnR5T0NJcEQ5MjNxbkpoc2FKc0ZsVWRUVzdxR1BTTUZ3elFyRG9ZY3FvS3Uzb0RNVFN5SdIBuAFBVV95cUxPLUZPYUNZQ1NENWtCeFhPYkI5OWF3dVZuOUdtdGNXVUtwZWQySElWbHYtVENYdHRVelpkNDNwUUgwd29jX3ltVmc3MEJhSk1YTDZmVHVkY2M0RUpGZHpuMGJGOE1JemxhREFyTXp1SkdEMndaXzZsR1RteTlLaVl6NURFNDlMYm5SVkYxMExjeHZ0bWtEVGY4aVhfM2ttd0tRbEFQQWJmeHlic3V5VUhKeVp6NmdxczdS?oc=5",
+          "publishedAt": "2026-12-07T23:43:54.000Z"
         },
         {
-          "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
-          "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-07T13:09:00.000Z"
+          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+          "publishedAt": "2026-12-07T22:59:50.000Z"
         },
         {
-          "title": "No new round of trilateral Ukraine peace talks planned before end of 2026: Russia",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnF6d3VGeHZaMWo5TnBFM2p5VmZqOXNJcXpfOVEtV1FPWVdfalJscFNQZGExNnlrNFBpbDdBLTZJM3p6VU9jVS1VUm12cHVHclF0TlRVcU9GM0thUGNzUFZpaEtsX0I5S05TUHktaGhEeWx4MUZJbnVRZFRLYVJEakpJa1dnNl9ONFNuNGJ1S0UxblgxWko1LV9wUVBaQjZTZHdkd1JKTWJrYWdVeE40M1MwSm93N1c5V3hybVVB?oc=5",
-          "publishedAt": "2026-12-07T12:33:45.000Z"
+          "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFY4aW16elBMSUsxTUR5SHNvcnUyMi12M09CVXFwQ0hHTmVXWFJ6ZG9ibzZ5aV80V1duYlVfcVRqX2pNdnpNb2tMRFJNbm90Vmw0WU02V3JmVUhUd3dCdGFtajBxNmtNS1AyOHFxcS1PWDF6VlpCanlmTWlwSTQ5dGw2Ui1HNDFGU3hrV3l1YVg1THZlX3dFRl9HVjhjM3M2LWN5TkF30gGrAUFVX3lxTE1sS21sOW9ZNnhOQmpDTkVDWmFackx1YTc1dkxQODllR0tYczU3ZjhxUXZVTlRSX3p5VFdXOWh0bWdIaEpob29jOFlUa2FvaXVQOFFhZHZGMmZ2MkEwbXNQelF4OEg4eVBvVV9hd3VTUC03LXFxcDI5aV92Z2ZZa3g3eVh0WmZVTTNvV0VsMlUxT0R5TkZUaFhIXzU3WWZMWTNzVU4yektwTzY5OA?oc=5",
+          "publishedAt": "2026-12-07T22:07:47.000Z"
         },
         {
-          "title": "In London, Zelenskiy says Russia wants to destroy UK's financial centre",
+          "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORVJnNlh4NURva0FnZTBtSmFSSHg5RWUzcExSXzZFemNsQVRydEFlclkxN1dsT2hpMTk5dVZpOVpHdHY4WTczVWM5YUU1SERCWmc2UUZCY0hWZVFobGZaNENiWklCc3hXS29aSUJ0em8zcWJjNVI2UGljVmliZjNDTkxYWjgyTURhSzNPaVg0TGFoTHp2aEcwcmF3cE1aSWZ3djlaU1YxWkp3UDVYM3FCNUt2OE45d1MyV1pEV0IweWcxZw?oc=5",
+          "publishedAt": "2026-12-07T21:16:27.000Z"
+        },
+        {
+          "title": "Zelenskiy urges US to be decisive in its backing for Ukraine",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGlFUkNnQkxfcmNPVHJzYzVIMXVGN1ZVZlFxZ1pwZjBVRXVBYTd1cE11dDNvRngxYUJuRVYwaHZJVmJvS3ZHV2ZRRkh0cUJDem9nNDRHZkdlN1A1Z3pHbjJRTFA1UTFmcHpVWlRicFE4Z3lFYXlKelJwaHpUTm5pUWQ3QjU4VDBvUW94WW1Nb3NxcE1xc1Y1bnFmbEE1ZTRhU19Sc05OUjZPWDZYQWN0UTQ4UXdYRnM4NmNhblFqRQ?oc=5",
-          "publishedAt": "2026-12-07T12:29:48.000Z"
+          "publishedAt": "2026-12-07T21:15:50.000Z"
         },
         {
-          "title": "Zelenskyy: US 'can stop' war in Ukraine by putting pressure on Russia",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGJxd2FuelJOVC1tRG5ZZ0UteC1FbWRGRWhjb0hobVlOMmROQk1Zc3RNdVY3c0xlZ2JDbXJQOXBxbzg5WlFoTTR1em9ROWR5ek93NHpMTVI0ZGEyMnIxVzhtbV9xQ3FWN2w2ZHQzVXZRTEZOalducGEtY3RFOGV4cDhiZ01EVnRTY3QwOUhFb2ZmbTBiV0RZTkY2UnZFQkg3VzhEVw?oc=5",
-          "publishedAt": "2026-12-07T12:26:03.000Z"
+          "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONU51N2FXdko2T1UxN2E1MHY2amluRUU5ZU4ydUI0MkFMNWVlUG9hRkN5SS1mOWd0VGlPb1R6VWM2WHlYZnhyZ1YzZGdOMHRQS0tNNVYwS092NUp5c1VIM2lYWGFtbTUtd2gyOVp4WFI4TGFxVEF3bTZVOThsd1RJaE5UenJRMHRCajEwa0NCQ2FiMWdVOWJaa2IyMVU1cjhUMHBhVQ?oc=5",
+          "publishedAt": "2026-12-07T20:39:01.000Z"
         },
         {
-          "title": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFlTampWclB4TVlabUdPbzE2ZEtDTXQ4RHBNY0Nnc2hwQS15V1hEbEMwWGlvNnd0TFlUdy1fS3BITE5ERmNRT3VuWkFJams1aGd3MzFKaFAyUENYZXZTZktLWGNsN0lvVFREX2VSX0FmMHkzVHJLZkljREYyeUFfUVZnX2FEX1hNeGpMUnJrbnZyN0thRXRaX3Rqb2RITmx5VTN5R2N1Y1ZJZURjR3hPQXN3RW5NQ1p5aGh6TjRHUjVBWkNJZWhV?oc=5",
-          "publishedAt": "2026-12-07T12:01:55.000Z"
+          "title": "Opinion | One decision would help save Ukraine — and cost America nothing",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczdacFpPUU5USTFUMGIwVW5mZ2JfT2VqbjBCYzR5azBPWk5wNjliNFZqWnQteDZ4YjdHTXhBeDBRTlRaeHNpUElrNlpSYmRDRnY3eTVVRUc5bEtJYnBTRW0yNzV3MmRzWVNQS3JPUTBEZUlGOUwxZXNDNklkajJKNERYQUxDSWJGWHp1N1IxNk43NE84Umg4ZU1n?oc=5",
+          "publishedAt": "2026-12-07T19:30:00.000Z"
         },
         {
-          "title": "Russia strikes power plant in Ukraine after Trump announces energy ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTVKVU8tajFBRnZmQ2NNNldFMDZ0S1F5c2hKYjB1cEo3bkkwdjZodFFRU3c2V1ZPN3J5NzI1UzZRV2s3dndKSFF2UUxMQ3BTQnV0WkNUVGdQeGdnU25oM1lNUGRTREFsTUF6YUJFTU1lVlI3Q3U2bjQ0RG1vOHJCMC05eTJTNE9hdzNwMkNvMHBjNFAyb0ZUOExhaVFCN05EdWUwM3dlOXNkVTZyMWfSAbMBQVVfeXFMT0p1Wm5MMXNsSDQ4SUVzTjBlajdXUFBWM1EtNzF1MHJJYkJzTzhsSFZTMEx3eExROHhHQ2xBQmRUQU11OXFjMFFmR1RqZDl0NkxLdV81UHZqeExiQ3JSM3QyQkVST3dXeXU4OEM2ZU5tYWhJLWhKSTZtbXJFNURJRXNZTzRkclkxZ3ZZRzgzQjd3V2RIeEFXXzdXblNYVFNWaVJGZXhxcHp0VHlhZVZWeTJRNzA?oc=5",
-          "publishedAt": "2026-12-07T11:39:21.000Z"
-        },
-        {
-          "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-07T11:34:00.000Z"
+          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+          "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+          "publishedAt": "2026-12-07T19:16:38.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-07T14:17:04.931314+00:00",
-      "date": "2026-12-07",
+      "asOf": "2026-12-08T03:40:03.437917+00:00",
+      "date": "2026-12-08",
       "entries": [
         {
-          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
@@ -232,11 +232,7 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
+          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

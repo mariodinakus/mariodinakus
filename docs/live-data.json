@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-08T14:56:35.953456+00:00",
+  "generatedAt": "2026-12-09T01:20:18.155253+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-08T14:56:35.852Z",
+      "asOf": "2026-12-09T01:20:14.824Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.6,
+          "champion": 28.7,
           "wins": 59.6
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.5,
+          "champion": 11.8,
           "wins": 55.8
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.3,
-          "wins": 51.5
-        },
-        {
-          "name": "Miami Heat",
-          "champion": 6.7,
-          "wins": 50
+          "champion": 9.6,
+          "wins": 51.6
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6,
-          "wins": 53.4
+          "champion": 6.1,
+          "wins": 53.3
+        },
+        {
+          "name": "Miami Heat",
+          "champion": 5.8,
+          "wins": 50
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-08T14:56:33.442Z",
+      "asOf": "2026-12-09T01:20:12.421Z",
       "pairs": [
         {
           "name": "USA / CHN",
@@ -41,11 +41,11 @@
         },
         {
           "name": "RUS / NATO",
-          "score": 62
+          "score": 68
         },
         {
           "name": "ISR / IRN",
-          "score": 86
+          "score": 89
         },
         {
           "name": "IND / PAK",
@@ -53,42 +53,42 @@
         },
         {
           "name": "CHN / TWN",
-          "score": null
+          "score": 67
         },
         {
           "name": "CHN / JPN",
-          "score": 66
+          "score": 63
         },
         {
           "name": "KOR / PRK",
-          "score": 32
+          "score": 36
         },
         {
           "name": "USA / VEN",
-          "score": 59
+          "score": 67
         },
         {
           "name": "GRC / TUR",
-          "score": null
+          "score": 26
         },
         {
           "name": "RUS / UKR",
-          "score": 78
+          "score": 82
         },
         {
           "name": "USA / IRN",
-          "score": 89
+          "score": 87
         },
         {
           "name": "CHN / PHL",
-          "score": null
+          "score": 90
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-08T14:56:33.726Z",
+      "asOf": "2026-12-09T01:20:12.186Z",
       "headline": {
-        "score": 11,
+        "score": 13,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 11,
+          "score": 13,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-18 mHz",
-              "s": 11
+              "v": "32 mHz",
+              "s": 13
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 28,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "54.2%",
-              "s": 28
+              "v": "23.1%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-08T14:56:35.251Z",
+      "asOf": "2026-12-09T01:20:18.046Z",
       "down": 1,
-      "degraded": 3,
+      "degraded": 4,
       "ongoing": 16
     },
     "science": {
-      "asOf": "2026-12-08T14:56:33.166Z",
+      "asOf": "2026-12-09T01:20:12.758Z",
       "count": 45,
       "items": [
         {
@@ -161,64 +161,68 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-08T14:56:34.915Z",
+      "asOf": "2026-12-09T01:20:13.835Z",
       "items": [
         {
-          "title": "China, Russia pledge closer strategic coordination at security talks in Beijing",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmVyQ3g1SWp1am1QYmVrdVhuSTU5QzFaeEtKOWdhQ1NtSXZCUlg2SmktZWlKOTI3M1cxQXJvTE5XaEFKMzlpMVE0aU10dmMzQ0tYNzlHOWZHaHhYczUzamhqa0lPc1RrTl9tVkdId1JnODhZVGM1dE5TQlJCYnZ5blllR2VRblk0QnEzeG1ET0MwMk1NR2N6S3Nja2ZCclNqTVlqWVllZmE2dE9ldkQ0Wl91WTR1bmloNHEzSQ?oc=5",
-          "publishedAt": "2026-12-08T14:09:03.000Z"
+          "title": "Zelenskiy says he is worried about public morale through a tough winter",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVG1FYXc3YTJTYTBBbHMyaUcxNVNIRzZudS1UbkRyamRZYjRkUXlzREFZZ19kTmplbG15Z0NaTWdDdUcydFZsb3M3NTAydU03bWk0WGw0ckFEaUVJQmFram5RcEZSdWo3V3BiMVBEWGx5aWZ6WFgwQk9nY0YzbHg0WUpfbjFRTkhjcWFQNjIyZWlEYzRVcnlrcEl1UkM5eFZjTTZ5Z1FlQ1ZUMkNFOHFGeg?oc=5",
+          "publishedAt": "2026-12-08T23:05:21.000Z"
         },
         {
-          "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-          "publishedAt": "2026-12-08T13:43:34.000Z"
+          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+          "publishedAt": "2026-12-08T20:24:44.000Z"
         },
         {
-          "title": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc24tRFJPaDVwY2dBLW5iWXR6bGFEdk9YOUxBUVRVNW9Ud3A5Z1ZMTFNXWnpSWTkwR0RwY1hJQlREd1c0UHRQMjF2dWJCdExUa25QbHJHTjNmQWdIYkpTU2hUdEF4ZXhWSWhvdmhRaWF5Nk53bDJoODl3MnZ5N2IzVlVOTjdlbVlmdlFJdXFTZGhHaHFfd0JQLUFUeDNXNk9XZURydHBJbENsTXRUb1BwTEhzeG5iemxKVUdRRW43SHQ3ZmRReUgxekJ4U3h1WGtOaXlDZDNB?oc=5",
-          "publishedAt": "2026-12-08T13:25:50.000Z"
+          "title": "Trump’s Attempts to Coerce a Russia-Ukraine Energy Ceasefire Show Limits of Approach",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOXzEtQzdYU2g3bDRTa0NTQ0FzTk5EZkR2WjJkdklSb3NBUGttNVlObGdDSTYybG5CWVhfVngwMlpMaFBsSFBrb3lhTTYyYktfOFBBM2tyeGpNZmJ5VVhBT1M5LTV2YlA2c1kwVkQ3N3ctc2tXbDIzdWJab0FobHBlVUpvODBXLTV5VXVUQTZXWWlYRzJrczd2OGNUY29wUGhIUERLWHJsaWUxWkF0QkM2ZkZaWTVWVUhDMVZqWi1EcUU3NWYwWDZFU2lVYUZnWmph?oc=5",
+          "publishedAt": "2026-12-08T20:14:47.000Z"
         },
         {
-          "title": "Europe Still Lets Russia and the US Frame the Ukraine Peace Process. Can It Grab the Initiative?",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQW96ajVCT0NKQmNLMlVPRTFxRkE2U0VMbHBsNThOT2RhYk9La0NtNkE1Q2RiOUtMamRJR1J0SzJLcm5ZSjg4NkRDOU8tZThfSTBmQ0hlWVNQemprYWt3WlU2QTBEcDNSOGFvUXJJWTBmbEJEbDdLLTJLY2s5TTlQVlZGVWpmLUl4TUxuVWk1Z083RXNUMHJhNjVieHBSR1pZWndzOHh4UHQtaHhTT01uV3hIQ2U?oc=5",
-          "publishedAt": "2026-12-08T13:17:44.000Z"
+          "title": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
+          "publishedAt": "2026-12-08T19:01:00.000Z"
+        },
+        {
+          "title": "Ukraine’s new army chief helps stem the tide of Russia’s invasion",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZE1UcTZLSjBBcGRhTFQ1N0VHRmk0SjBiaXlYd3hKYmdJblZCY3A4S0xyOGhnaElWTWNGWjVIU3ZHOWJ4LXU5amZaVFFOU2R2TW1aZ2dYRENDWE14ZWVSLU9YMURkVUVIRnh5MktDTXB3QXAzV3hteWRFdVdjYU1Ecm05SmFmbTkxRlFWQ3Z2T3RjRlVqZjU3OUNBeTR4NFBTRUl1ZGItSUVTRFZacG0tYmgwTEZXZw?oc=5",
+          "publishedAt": "2026-12-08T18:55:00.000Z"
         },
         {
           "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0VZVU14VUZuNkQzUk1ubDRzRk1WTjZPTzZqMXVGbmNwQTlQRUVBZ1JHcTRNU3JwVVUtWUV3SHpRd2FUdWd3c25EbkpRWF9DY3puandjWTJxME5Iazlwcm5SSW9fa2x2WmJTSUFNWHVSRDgxNDZVNUN5emYwclZKUl9pUTA2X2Rham9VVU54VlpudXRTTUdORFdTVVl0U1Z2b1hKWFFOUk8?oc=5",
-          "publishedAt": "2026-12-08T13:14:58.000Z"
+          "publishedAt": "2026-12-08T18:20:37.000Z"
         },
         {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T12:18:11.000Z"
+          "title": "Europe ‘still divided’ on how to approach Russia, Norwegian foreign minister says",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0dWb3RKcWxncDhOeUU2Y2xGQUIzUzBmR2htRDdwZWxLdmZmWm9KaEZHVzg4T0g4Q2dYRGhOQmptWXl3MGJHY3BXSThrVS15SXVEZnJ2MlFveTdwSWRPUTJCN1hVXzc3T3VvLWptQ2pZMl9SUDIzMm5rX3MzNUJSb1RUN0M1Sl9YeFNuRkxtZ0xhRVRSSDZSeWtyOW40ajFTeXhxS2VxRkRzOVNvRzJuUA?oc=5",
+          "publishedAt": "2026-12-08T17:35:00.000Z"
         },
         {
-          "title": "European coalition pledges €100mn for Ukraine civil protection, Finnish PM says",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1BeTNjX1ZHYlBWZDlBMTExV3BDQ21fdUpoOWlMX01YQjBxZFNUYW5mUHBJeVBQUFdPc2h2RzNSRXg0ejF1RFQwTXRPdkF3b1E3MVRuZ0xremdzdVotSUFqcnZ6dm9uOHVsdEtwN19rUUtnVF93bmQ1QWhPY2FhbzNFVExLQ0g3d2p3bC0yYTZrYmIxbVJ3ejBFbURxU1FueG1WOWpZSl9zNHhXaHhERzlmcw?oc=5",
-          "publishedAt": "2026-12-08T11:39:22.000Z"
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-08T17:18:43.000Z"
         },
         {
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
-          "publishedAt": "2026-12-08T11:38:49.000Z"
+          "title": "Poland Urges China to Use Its Influence on Russia to Push for Ukraine Ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZWhORURlU3djQXdKUWg3eF9KenN4YWd3MGRNN0NJWEx6OXJieGE1bGRzcnBlV0Q3MUlHSWg5OHVGY2NBd2Jrc0YwbEtQbTJpelBNUWNUbjB5ekllVWlwa2xENF9Gd2J5dWpyNjRPT1ZQU0lhVHFOT1QxSFdVbW1YaURQaHlKZXpkVE9vTDdIc3FmdHlmdW9RWXJRaTVxYU0xY2dYdzdJQnRXOUpaMFZzS2xUTW1iZVlwSjM5cTkwcm5GemFJ?oc=5",
+          "publishedAt": "2026-12-08T17:05:05.000Z"
         },
         {
-          "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
-          "publishedAt": "2026-12-08T11:13:54.000Z"
-        },
-        {
-          "title": "Trump says Zelenskyy will get G20 invitation 'if he ends the war'",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3FZeXM0QU90MGYtMzZPZFpVMlhuRVR4d0kxTG9VNXRWVDROYUlZLWFTUUFtZVQ3WHp4d0pUVHNhX3JvZnRJU2VlRnJSaF9UOHozY3JNZ2FQRUVQY3J0eXFQUWtMbHBSeThCR2JXa09rRzkyNlVpSkVZTHVkX3BPMGhLbUJ4Z3Z5b1hvVDRQME81c1k5U21KM1dFTHc5Z1BE?oc=5",
-          "publishedAt": "2026-12-08T10:07:01.000Z"
+          "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc1ViY0w1eFFKMjhTdy1MTlpURFNjQTRKVXVqTFlFeGdaZVRDRGNpbUdXWGJmUmhRcUNza0V2RV9CVERnV1A2WFlpWW5GQTBYR0JlSkZ2ZjZqanZaUms3YnJHQURjenR4TmF5Um9IRWdWbl9aQU5aUy1BaWtncEZtYUxQYVplT0dTc2gxTjA2ZHRQV29vUzlwLW1jLUhuNUx4S2I1SjQ4N2RYajY0Y2RLZkhNTnByTkVw0gG-AUFVX3lxTE5tbVQ0NmZaRmZnZ2NrRGQxcjNZTURyb0EwV0NLN2tzRk43NDEwQzlfU25lWTZBa1NwN2JqUGZzcVFJWVIzOW16UEpLNlN2UWpMN25sNGxKc0sxUjU2ekZGRnpwWFkyYlhoeno5cTMyaWxYZklNYnNTSDJsVGdzaFdGVDZodXd0Q05nRlZOR3R1TkZ4NFlMY0Y5N0I0Tlp4NVdaUGF2aDV2TDNDQm02eHh0aGJxcEk1eXR2ek1xVEE?oc=5",
+          "publishedAt": "2026-12-08T16:32:14.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-08T14:56:35.114203+00:00",
-      "date": "2026-12-08",
+      "asOf": "2026-12-09T01:20:14.031502+00:00",
+      "date": "2026-12-09",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
@@ -228,11 +232,7 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Άγιος Δημήτριος",
+          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

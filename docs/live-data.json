@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:20:18.155253+00:00",
+  "generatedAt": "2026-12-09T13:42:57.106848+00:00",
   "data": {
     "nba": {
       "asOf": "2026-12-09T01:20:14.824Z",
@@ -30,30 +30,31 @@
           "champion": 5.8,
           "wins": 50
         }
-      ]
+      ],
+      "stale": true
     },
     "geo": {
-      "asOf": "2026-12-09T01:20:12.421Z",
+      "asOf": "2026-12-09T13:42:55.120Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 34
+          "score": 33
         },
         {
           "name": "RUS / NATO",
-          "score": 68
+          "score": 73
         },
         {
           "name": "ISR / IRN",
-          "score": 89
+          "score": 87
         },
         {
           "name": "IND / PAK",
-          "score": 95
+          "score": 98
         },
         {
           "name": "CHN / TWN",
-          "score": 67
+          "score": 56
         },
         {
           "name": "CHN / JPN",
@@ -61,34 +62,34 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 36
+          "score": 70
         },
         {
           "name": "USA / VEN",
-          "score": 67
+          "score": 63
         },
         {
           "name": "GRC / TUR",
-          "score": 26
+          "score": 30
         },
         {
           "name": "RUS / UKR",
-          "score": 82
+          "score": 83
         },
         {
           "name": "USA / IRN",
-          "score": 87
+          "score": 83
         },
         {
           "name": "CHN / PHL",
-          "score": 90
+          "score": 83
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-09T01:20:12.186Z",
+      "asOf": "2026-12-09T13:42:55.677Z",
       "headline": {
-        "score": 13,
+        "score": 10,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,127 +97,127 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 13,
+          "score": 10,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "32 mHz",
-              "s": 13
+              "v": "-21 mHz",
+              "s": 10
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 54,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "23.1%",
-              "s": 0
+              "v": "66.9%",
+              "s": 54
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-09T01:20:18.046Z",
+      "asOf": "2026-12-09T13:42:56.998Z",
       "down": 1,
-      "degraded": 4,
-      "ongoing": 16
+      "degraded": 3,
+      "ongoing": 12
     },
     "science": {
-      "asOf": "2026-12-09T01:20:12.758Z",
+      "asOf": "2026-12-09T13:42:55.130Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.11714v1",
-          "title": "Low-overhead quantum memories with higher-weight stabilizers",
-          "url": "https://arxiv.org/abs/2612.11714v1",
-          "published": "2026-12-07T18:59:47.000Z"
+          "id": "arxiv:2612.13696v1",
+          "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+          "url": "https://arxiv.org/abs/2612.13696v1",
+          "published": "2026-12-08T18:59:35.000Z"
         },
         {
-          "id": "arxiv:2612.11713v1",
-          "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
-          "url": "https://arxiv.org/abs/2612.11713v1",
-          "published": "2026-12-07T18:59:35.000Z"
+          "id": "arxiv:2612.13695v1",
+          "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
+          "url": "https://arxiv.org/abs/2612.13695v1",
+          "published": "2026-12-08T18:59:28.000Z"
         },
         {
-          "id": "arxiv:2612.11708v1",
-          "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
-          "url": "https://arxiv.org/abs/2612.11708v1",
-          "published": "2026-12-07T18:59:10.000Z"
+          "id": "arxiv:2612.13694v1",
+          "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+          "url": "https://arxiv.org/abs/2612.13694v1",
+          "published": "2026-12-08T18:59:23.000Z"
         },
         {
-          "id": "arxiv:2612.11700v1",
-          "title": "de Sitter Quantum Gravity from Observer Bootstrap",
-          "url": "https://arxiv.org/abs/2612.11700v1",
-          "published": "2026-12-07T18:57:18.000Z"
+          "id": "arxiv:2612.13693v1",
+          "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+          "url": "https://arxiv.org/abs/2612.13693v1",
+          "published": "2026-12-08T18:59:02.000Z"
         },
         {
-          "id": "arxiv:2612.11699v1",
-          "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
-          "url": "https://arxiv.org/abs/2612.11699v1",
-          "published": "2026-12-07T18:57:17.000Z"
+          "id": "arxiv:2612.13692v1",
+          "title": "N$^3$LO $0$-Jettiness soft function with NLO subtractions",
+          "url": "https://arxiv.org/abs/2612.13692v1",
+          "published": "2026-12-08T18:59:02.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-09T01:20:13.835Z",
+      "asOf": "2026-12-09T13:42:56.614Z",
       "items": [
         {
-          "title": "Zelenskiy says he is worried about public morale through a tough winter",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVG1FYXc3YTJTYTBBbHMyaUcxNVNIRzZudS1UbkRyamRZYjRkUXlzREFZZ19kTmplbG15Z0NaTWdDdUcydFZsb3M3NTAydU03bWk0WGw0ckFEaUVJQmFram5RcEZSdWo3V3BiMVBEWGx5aWZ6WFgwQk9nY0YzbHg0WUpfbjFRTkhjcWFQNjIyZWlEYzRVcnlrcEl1UkM5eFZjTTZ5Z1FlQ1ZUMkNFOHFGeg?oc=5",
-          "publishedAt": "2026-12-08T23:05:21.000Z"
+          "title": "White House does not want Ukraine to win war, suggests Zelenskyy",
+          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+          "publishedAt": "2026-12-09T13:13:30.000Z"
         },
         {
-          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-          "publishedAt": "2026-12-08T20:24:44.000Z"
+          "title": "Russia hits Ukraine despite likely prisoner swap, early 2027 talks",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDBJOEE1OUdvazZpLVZvUk9fNkktZW52SWZaYlhERDdzQ2w5WGo4SGxwMTNJWDNTUy1wdExqbkpfWVdwOUM4VDBHZVNqSnplNll2SWFRSDBfUUk1bVNVRmtwQTI5TEtEMllHNkFBdENxQ1o3YWJaaElwdUpUNi05NmEzNG1LWGZrWWQtclI5SlRNNVhhUWtNMWc0WGJQcEpqVERub1g3TnLSAa4BQVVfeXFMTXJ0QnRxZ25kWHRtQU9VSDJwclJrdmVpX3hLRnp6MzAzN2hkVHJ1dXp0ZG10YzFSVUs2VHZWVmxEWngyb1VQZ0huazNwN3FvZ3gxTXo3dG5Za0NBLUExQmM0eXpnQ2ZsemdSakN0Wnl6TFNYY0VlcDlac3ZZTkMyWFRnUVloOHRVMnRmSDJMbXRlclBLdDZRUXhlLWNTdDl5bmhCRmxPb2FWTlJ1SnNB?oc=5",
+          "publishedAt": "2026-12-09T13:06:15.000Z"
         },
         {
-          "title": "Trump’s Attempts to Coerce a Russia-Ukraine Energy Ceasefire Show Limits of Approach",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOXzEtQzdYU2g3bDRTa0NTQ0FzTk5EZkR2WjJkdklSb3NBUGttNVlObGdDSTYybG5CWVhfVngwMlpMaFBsSFBrb3lhTTYyYktfOFBBM2tyeGpNZmJ5VVhBT1M5LTV2YlA2c1kwVkQ3N3ctc2tXbDIzdWJab0FobHBlVUpvODBXLTV5VXVUQTZXWWlYRzJrczd2OGNUY29wUGhIUERLWHJsaWUxWkF0QkM2ZkZaWTVWVUhDMVZqWi1EcUU3NWYwWDZFU2lVYUZnWmph?oc=5",
-          "publishedAt": "2026-12-08T20:14:47.000Z"
+          "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFCM0tSU01xOUQ0cGRDcGxLdWF4Wm1OTHRuTzdPMWpCMFJCVG1FY0VSVnM2RVUwelc0T3FaREZsRVRRbXdwRHVWdDFiV2J1cGhqcG9taWdwdmZ4bDI2MExMMVlaOVhTZHJlRFdRTXpFbVJleUpHcHJDaF9ZN1BzWHI3SzU3bmtBeHJQYUJIaHpnWGRLSlRnSG5aeW8zdldXdEJJcVlsUVY3aEY0TWNSSFByZjRLdw?oc=5",
+          "publishedAt": "2026-12-09T12:54:32.000Z"
         },
         {
-          "title": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
-          "publishedAt": "2026-12-08T19:01:00.000Z"
+          "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
+          "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
+          "publishedAt": "2026-12-09T12:13:40.000Z"
         },
         {
-          "title": "Ukraine’s new army chief helps stem the tide of Russia’s invasion",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZE1UcTZLSjBBcGRhTFQ1N0VHRmk0SjBiaXlYd3hKYmdJblZCY3A4S0xyOGhnaElWTWNGWjVIU3ZHOWJ4LXU5amZaVFFOU2R2TW1aZ2dYRENDWE14ZWVSLU9YMURkVUVIRnh5MktDTXB3QXAzV3hteWRFdVdjYU1Ecm05SmFmbTkxRlFWQ3Z2T3RjRlVqZjU3OUNBeTR4NFBTRUl1ZGItSUVTRFZacG0tYmgwTEZXZw?oc=5",
-          "publishedAt": "2026-12-08T18:55:00.000Z"
+          "title": "Putin vows to take Donetsk, Zaporizhzhia ahead of US-Europe-Ukraine talks",
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
+          "publishedAt": "2026-12-09T11:33:10.000Z"
         },
         {
-          "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0VZVU14VUZuNkQzUk1ubDRzRk1WTjZPTzZqMXVGbmNwQTlQRUVBZ1JHcTRNU3JwVVUtWUV3SHpRd2FUdWd3c25EbkpRWF9DY3puandjWTJxME5Iazlwcm5SSW9fa2x2WmJTSUFNWHVSRDgxNDZVNUN5emYwclZKUl9pUTA2X2Rham9VVU54VlpudXRTTUdORFdTVVl0U1Z2b1hKWFFOUk8?oc=5",
-          "publishedAt": "2026-12-08T18:20:37.000Z"
+          "title": "OPINION - Why does Europe want a seat at the Ukraine peace talks now?",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVBnanNaZ1U0LWJrZUpLOEZlY2ZvUzhSa3VVcmVNT2VWT1VubnFyWl85OGRINDJscW1hakI0M0xfTTdKRjNycTN4WVg5UmFucUpmdDV5RGZEaW81LVp3WjVmNEllemJ5Vm5MWWxMU0g3N25zZVQwQXZPNmhIRnRhX0lWX19Bc2hvRFRaaWxqQV9RZTMyODNVSGhXQUFOdkpLNnF1eHBB?oc=5",
+          "publishedAt": "2026-12-09T11:31:56.000Z"
         },
         {
-          "title": "Europe ‘still divided’ on how to approach Russia, Norwegian foreign minister says",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0dWb3RKcWxncDhOeUU2Y2xGQUIzUzBmR2htRDdwZWxLdmZmWm9KaEZHVzg4T0g4Q2dYRGhOQmptWXl3MGJHY3BXSThrVS15SXVEZnJ2MlFveTdwSWRPUTJCN1hVXzc3T3VvLWptQ2pZMl9SUDIzMm5rX3MzNUJSb1RUN0M1Sl9YeFNuRkxtZ0xhRVRSSDZSeWtyOW40ajFTeXhxS2VxRkRzOVNvRzJuUA?oc=5",
-          "publishedAt": "2026-12-08T17:35:00.000Z"
+          "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NCbDhHSGUyUkRfOGNRcFVna2o5OWo4bFdaNjY4cEg5S0twTU9OVWl3bHRWYWJOWDlNQVg5eEZiZXBhbHc0VlNCUG5NdF9IRzFpdWhMY2lGMFl1ZjdtT2VyUzV6Qk5wWU1qV3NQMHdFQjdRbnhzMWgyTF9ualRrSXY2RmpLQTBmX1ZzZ0R0UTBpOU1veF81Yk5KN24zYjFvX3I1dGxtQ3UzX3FnNGlV?oc=5",
+          "publishedAt": "2026-12-09T10:43:00.000Z"
         },
         {
-          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T17:18:43.000Z"
+          "title": "India revives talks with Russia's Rosatom on lithium project in Mali, people say",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNei15VHpNcUlPU3JQM0EtWHZlQXJQWHNkbW5kQXJPU1d0Z3JpMXR6TkxXYWxGNVN0WFE5M1ZpZHVaNnQ0T3d0b2ZBT01WWDB0bXVtY2lMRUVuRFM3Vkp0S3RoaTN5Z3hSWFREekpaUVFLR0duRWU1X0Y3dmxvT0Nna21zdHJXWDBlOXh0NmlfVEx5cDhvU1ZLTlRFUGMtRUxrbW42NENJSWhtUC1sRXhlcDhnd25hM2tmckZ1cg?oc=5",
+          "publishedAt": "2026-12-09T10:23:16.000Z"
         },
         {
-          "title": "Poland Urges China to Use Its Influence on Russia to Push for Ukraine Ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZWhORURlU3djQXdKUWg3eF9KenN4YWd3MGRNN0NJWEx6OXJieGE1bGRzcnBlV0Q3MUlHSWg5OHVGY2NBd2Jrc0YwbEtQbTJpelBNUWNUbjB5ekllVWlwa2xENF9Gd2J5dWpyNjRPT1ZQU0lhVHFOT1QxSFdVbW1YaURQaHlKZXpkVE9vTDdIc3FmdHlmdW9RWXJRaTVxYU0xY2dYdzdJQnRXOUpaMFZzS2xUTW1iZVlwSjM5cTkwcm5GemFJ?oc=5",
-          "publishedAt": "2026-12-08T17:05:05.000Z"
+          "title": "Kremlin says Russia hopes trilateral Ukraine talks will resume by early 2027",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1BEdm5ZNlpyWS1iaEVWVHpoQ2U3d1BBRm9CY0h0aTZlbmhtR3lJOThXNFY4NURvUV9QUXl5MlhGRGJvN2Vyb2ZNeHNpeEFRSDBmek1fUk9PVm9CMXM2LWhORDhMT0tpdWZWRW5HY3dUX19NN3FCLV81ckszclQ2S1RaUWozaWhyTUlyeUdZaUFmaGpzdUEzREwxa3FMZ2hFRG83bzdkLVJ1TExCMmkzQXl5dmlOOEc0?oc=5",
+          "publishedAt": "2026-12-09T09:57:41.000Z"
         },
         {
-          "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc1ViY0w1eFFKMjhTdy1MTlpURFNjQTRKVXVqTFlFeGdaZVRDRGNpbUdXWGJmUmhRcUNza0V2RV9CVERnV1A2WFlpWW5GQTBYR0JlSkZ2ZjZqanZaUms3YnJHQURjenR4TmF5Um9IRWdWbl9aQU5aUy1BaWtncEZtYUxQYVplT0dTc2gxTjA2ZHRQV29vUzlwLW1jLUhuNUx4S2I1SjQ4N2RYajY0Y2RLZkhNTnByTkVw0gG-AUFVX3lxTE5tbVQ0NmZaRmZnZ2NrRGQxcjNZTURyb0EwV0NLN2tzRk43NDEwQzlfU25lWTZBa1NwN2JqUGZzcVFJWVIzOW16UEpLNlN2UWpMN25sNGxKc0sxUjU2ekZGRnpwWFkyYlhoeno5cTMyaWxYZklNYnNTSDJsVGdzaFdGVDZodXd0Q05nRlZOR3R1TkZ4NFlMY0Y5N0I0Tlp4NVdaUGF2aDV2TDNDQm02eHh0aGJxcEk1eXR2ek1xVEE?oc=5",
-          "publishedAt": "2026-12-08T16:32:14.000Z"
+          "title": "Kremlin says Russia hopes trilateral Ukraine talks will resume by early 2027",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM2c0YTdpOF9WaXhxeDVQNm8xU1poVE9PYWRpNXljWDZBTThBeGtHNl9sMDlCNTlHbDhQOUdvVmxWUllRckZ4TVhXaDZScFdDQ1ZnLUlabXV2QTFCTk1tR2VCTGNYSnUxS3FmcERXZVNObkk0SHZOZ1AydUpfMTd0QmZEQmFFN01lQmxYR2s3X2xHc2ZTTHFrUnRYS2x5c1ZFX0Q1WlJXOWdrdkZ6d3FsaWFXQVlYNm1nR1VpckllS05wVHJP0gHEAUFVX3lxTE8zZzRhN2k4X1ZpeHF4NVA2bzFTWmhUT09hZGk1eWNYNkFNOEF4a0c2X2wwOUI1OUdsOFA5R29WbFZSWVFyRnhNWFdoNlJwV0NDVmctSVptdXZBMUJOTW1HZUJMY1hKdTFLcWZwRFdlU05uSTRIdk5nUDJ1Sl8xN3RCZkRCYUU3TWVCbFhHazdfbEdzZlNMcWtSdFhLbHlzVkVfRDVaUlc5Z2t2Rnp3cWxpYVdBWVg2bWdHVWlySWVLTnBUck8?oc=5",
+          "publishedAt": "2026-12-09T09:51:09.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-09T01:20:14.031502+00:00",
+      "asOf": "2026-12-09T13:42:56.406976+00:00",
       "date": "2026-12-09",
       "entries": [
         {

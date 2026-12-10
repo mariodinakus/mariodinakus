@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:41:29.307528+00:00",
+  "generatedAt": "2026-12-10T20:19:14.283624+00:00",
   "data": {
     "nba": {
       "asOf": "2026-12-09T01:20:14.824Z",
@@ -34,75 +34,75 @@
       "stale": true
     },
     "geo": {
-      "asOf": "2026-12-10T04:41:26.964Z",
+      "asOf": "2026-12-10T20:19:12.723Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 41
+          "score": 12
         },
         {
           "name": "RUS / NATO",
-          "score": 69
+          "score": 79
         },
         {
           "name": "ISR / IRN",
-          "score": 84
+          "score": 81
         },
         {
           "name": "IND / PAK",
-          "score": 90
+          "score": 87
         },
         {
           "name": "CHN / TWN",
-          "score": 74
+          "score": 68
         },
         {
           "name": "CHN / JPN",
-          "score": 63
+          "score": 51
         },
         {
           "name": "KOR / PRK",
-          "score": 66
-        },
-        {
-          "name": "USA / VEN",
-          "score": 64
-        },
-        {
-          "name": "GRC / TUR",
-          "score": 30
-        },
-        {
-          "name": "RUS / UKR",
           "score": 80
         },
         {
+          "name": "USA / VEN",
+          "score": 65
+        },
+        {
+          "name": "GRC / TUR",
+          "score": 27
+        },
+        {
+          "name": "RUS / UKR",
+          "score": 83
+        },
+        {
           "name": "USA / IRN",
-          "score": 88
+          "score": 87
         },
         {
           "name": "CHN / PHL",
-          "score": 83
+          "score": 69
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-10T04:41:27.298Z",
+      "asOf": "2026-12-10T20:19:12.961Z",
       "headline": {
-        "score": 16,
-        "system": "Ηπειρωτική Ευρώπη",
+        "score": 6,
+        "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 16,
+          "score": 5,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-29 mHz",
-              "s": 16
+              "v": "-3 mHz",
+              "s": 5
             }
           ]
         },
@@ -112,7 +112,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "21%",
+              "v": "17.9%",
               "s": 0
             }
           ]
@@ -120,104 +120,104 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-10T04:41:28.313Z",
-      "down": 1,
-      "degraded": 4,
-      "ongoing": 11
+      "asOf": "2026-12-10T20:19:14.272Z",
+      "down": 2,
+      "degraded": 3,
+      "ongoing": 74
     },
     "science": {
-      "asOf": "2026-12-10T04:41:26.801Z",
+      "asOf": "2026-12-10T20:19:12.506Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.15348v1",
-          "title": "Freezing and thermalization of quantum membrane states in dipolar Rydberg arrays",
-          "url": "https://arxiv.org/abs/2612.15348v1",
-          "published": "2026-12-09T17:33:09.000Z"
+          "id": "arxiv:2612.15480v1",
+          "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
+          "url": "https://arxiv.org/abs/2612.15480v1",
+          "published": "2026-12-09T18:56:49.000Z"
         },
         {
-          "id": "arxiv:2612.15335v1",
-          "title": "Unbounded and collaboration-robust quantum advantage in many-to-one communication without shared entanglement",
-          "url": "https://arxiv.org/abs/2612.15335v1",
-          "published": "2026-12-09T17:21:39.000Z"
+          "id": "arxiv:2612.15478v1",
+          "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
+          "url": "https://arxiv.org/abs/2612.15478v1",
+          "published": "2026-12-09T18:55:13.000Z"
         },
         {
-          "id": "arxiv:2612.15327v1",
-          "title": "How a quantum repeller is built",
-          "url": "https://arxiv.org/abs/2612.15327v1",
-          "published": "2026-12-09T17:17:05.000Z"
+          "id": "arxiv:2612.15473v1",
+          "title": "Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin",
+          "url": "https://arxiv.org/abs/2612.15473v1",
+          "published": "2026-12-09T18:54:04.000Z"
         },
         {
-          "id": "arxiv:2612.15322v1",
-          "title": "Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach",
-          "url": "https://arxiv.org/abs/2612.15322v1",
-          "published": "2026-12-09T17:14:07.000Z"
+          "id": "arxiv:2612.15469v1",
+          "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
+          "url": "https://arxiv.org/abs/2612.15469v1",
+          "published": "2026-12-09T18:51:44.000Z"
         },
         {
-          "id": "arxiv:2612.15317v1",
-          "title": "The impact of detector design on inspiral tests of general relativity with Cosmic Explorer and Einstein Telescope",
-          "url": "https://arxiv.org/abs/2612.15317v1",
-          "published": "2026-12-09T17:10:41.000Z"
+          "id": "arxiv:2612.15457v1",
+          "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+          "url": "https://arxiv.org/abs/2612.15457v1",
+          "published": "2026-12-09T18:47:15.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-10T04:41:28.280Z",
+      "asOf": "2026-12-10T20:19:13.991Z",
       "items": [
         {
-          "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
-          "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-10T03:30:00.000Z"
+          "title": "Putin’s year-end news conference: What are the key takeaways?",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOF9zVkZxbm5BUW16d2lJZUhodUlPX01KTWgzZ0w0LVI5WkpTQWFMNG9tVmF5cXNXN29iSEtRSlpkNWw3NDJIOXVSUFp4eTB2aE80T1hRZW9EREl0czQ1NXZLYUp4RWo1X0EtZGNjTU9xTDVHYXJnYUhMclFFbC1OZFhad2hXbDN6TG9GTGFkbElZa21lb1Eya3JkQTB4emdxY3fSAacBQVVfeXFMTVowQkw1SDRQUnQwSk1zNENqS25ESzVHSWplazFEWEdmVk94M2kwLVExMmoyTzdpUWFGRUVKLW5iUTZPZHE3eHZGYnVKeE1TS1MyNG9JMlFBTnc4bFp5LUVSQlRXN04taEc0dHBxOGx3eV90dEpkWGNMbTVfajhTcUVzSjNQWnU2WEU4OHdQRktSTU9HOS1VYkpQTkI3ZW5UY1hUWHpuUDQ?oc=5",
+          "publishedAt": "2026-12-10T20:04:21.000Z"
         },
         {
-          "title": "Ukraine, US and Europe weigh peace talks with Russia",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5",
-          "publishedAt": "2026-12-10T02:09:51.000Z"
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T19:23:11.000Z"
         },
         {
-          "title": "DW News. . US Secretary of State Marco Rubio slams Ukraine's leader Volodymyr Zelenskyy for ‌saying President Donald Trump didn't want Ukraine to win the war against Russia. Instead, Rubio said, Zelenskyy should show \"appreciation and gratitude\" to the United States. Zelenskyy said ‌in an interview with Politico that Trump did not want Ukraine to win the war because that meant Russia would lose. The relationship between Kyiv and Washington has come under increasing strain. #dwnews",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcEVmd1pxQlp6bkFYQ2xUSHpTWGpzRWIzXzdTMlZHZF9Jb1RyZnMxQTE1YWY1RTFfMThzT3gxMDE1V0VwOFExcHA3TTNvWVdfUklRTEVsVkJhY0FKVXc4TlhJc2Y4b2NUelpGLWxVMU91c3JpNF90MGZ5Qk02aHZfQ0M0VWV0WkE3WEpCaGNKZEpYdFZ4UjZZVXFBanlQT18zRGU5LXJhWFB1NkV3bGdOSlM5enJZalRkMGtfejZ1MjVfYVE1dWFVcEJvWTZ4Y3hPTlF5SzN1cTR5SUNWVG03eg?oc=5",
-          "publishedAt": "2026-12-10T00:20:09.000Z"
+          "title": "France regrets Russia ‘continues to evade’ engaging in Ukraine talks: Macron",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWFLeG9DVVJZWDFaT0FNNVdDcUV4bVdhdjRlVjZ2MXB2dkFFWW5sb3huZW5JRk5Mb3EtM21nbm9OZWNhQnRubzd0RjNQVVJGUFhRcXBkczE1VW80YV90eThtelJ6RVRvUDNOTXFWYlBJTnRMYnpRaDlIbHhudHJBdC1yT25zd0ZOaGdudEl1QVdaVkd2eUptdS1vazYyRk9mQmVpM19BWG91ZHBpREYtakZR?oc=5",
+          "publishedAt": "2026-12-10T18:38:41.000Z"
         },
         {
-          "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers grim view on Russia-Ukraine peace talks",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeWNSYmRqNWZMaVlfQ2dGbGhmV2JMc1JGaVp5cVE5S0FiY3pwcGpaeG5rSzQwNVU4R2QtaFpLOV9hSDRleXUtanVfT2pKNk01T1FaUVMtTHMxcW4wOUE1OFdjekpOSHV4bnNRanVrTkFRN2pobmVIQUU3NTBSWmpzNmdEbm9tWjZzME15LXhLZlVVYWd0cHFBOFZvb19KRHBLVll4dTVNNVJDcFdGNlc0Z3owZy04Y2gzSEpCaVVERG5YSU5FMkZF?oc=5",
-          "publishedAt": "2026-12-09T23:05:13.000Z"
+          "title": "Why the US Should Scrap Russia-Ukraine Peace Talks",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOek1LRGlSWmtoTDFTLTFValBVWTFkSGFySmpyck43Qy14Sjlrc2FGN0IzblpNQ3czcUdTbWJ4ZHJRUXEzbzkyTmZtS0NRbnFwaEFITVFKWmZfR0hmZ0NIem5VLTRNX19ZMlpqR1FyOU1SbmU1MXc2TEFWbTYxNlVVNjRROHdMNE1XM3Zn?oc=5",
+          "publishedAt": "2026-12-10T18:24:37.000Z"
         },
         {
-          "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
-          "publishedAt": "2026-12-09T22:53:00.000Z"
+          "title": "Estonian FM says Russian, Iran wars are connected, red lines needed",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWZHY25PeE9ENy1JRFlOV0ZGOHpXUGZwT2xIOGVTRkltSHJab2wzMHJ4b25WX2ZwVzhNYUpkMHFvOTg0dE03LVhweUw0d2dBNW45MjNTVWQ2R2pmNlFGRlpkbWJDVl9qM3BhdVA5VmliQ0xXb0Y4VHVYZVpFZTFkbUdhUlNYazJBOThjNGpfcWpoaHdRYURjbHA5WFc3V0xxdmxSbWFhTy0zRnR0blZlc1lvQ1pqVURVdG1SNjh5LUpuUTg0?oc=5",
+          "publishedAt": "2026-12-10T17:58:39.000Z"
         },
         {
-          "title": "Trump insists Putin wants peace. Europe isn’t buying it.",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3N1czYtWXVybmNLTkRsRnBuMjMyUTc1UC1GWnk4U0NhZEhSdlNtQTdhQ3BvaVl4SXI3OXRORHhpOWM1SFFVV2F5eFMxZTRnSm14N0phOE8xYW8yaElKTXRtOGNzRTd5U2VPOHowblVZdDl1T0NGVDRmcW9oYXRWdWh4ckFtMmR0amh5b05pS0F0bkM2Tlc4NW9aTHI4Z0dubHdZUg?oc=5",
-          "publishedAt": "2026-12-09T21:53:40.000Z"
+          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5",
+          "publishedAt": "2026-12-10T17:48:00.000Z"
         },
         {
-          "title": "Rubio calls Zelensky ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN3dCRjBQRzJqbmt3dWJKaWdPQUM2VXNNZFpoTDVWUHpJYmJGelBrYUQyakttNElWRmxsTFVUME5nZjFsTkZaTkE0bHJVRTFXUmh1VUF3MktUWDVsdjlVRlF4RGxydElWUDlqVlBjeHVrUjRyYmxxdmI2QjNpOU90OHQ1OU9GS0ppQk9oeFZPNnh6MER2eFV0SGtsUmM0aG41OFJyZkw1YkF0blFEdTBOcUNOTzJtSllmWmgyenZLZENmM3FHaURsMDlfMlJObG5nRjMta05TVjYtQ1dCMkVr?oc=5",
-          "publishedAt": "2026-12-09T21:49:00.000Z"
+          "title": "Putin wants to convert Arctic coal mines into underground data centres with US",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHFSd2hyWVlNa202Z0M3clVQN1IySG5adVhiUmZCUWdKTWx6ak5nd0lTTE8yMzJua2ZPOFpGTTd4a1BqZjFlZWhwR25TLTBmWGpwV2loWkZYZjZkZmxFMnNfZjdmOGNzLTlQLXdyclRSLWpJdXg3NFNvUl96dmRfcFFFWkN1VXJ1S3VSeTIxcE1jNWJ5VG0ySFlpcU1LVGE0RVNoS3h5T205MF92V095andveFgxMm1z?oc=5",
+          "publishedAt": "2026-12-10T16:52:46.000Z"
         },
         {
-          "title": "Rubio calls Zelensky 'ungrateful', casting a grim view of talks on the Russia-Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN2VkT3dPVC1xa3BoaDd4ZE9Vb1l2dU83eTdHVE5kOXV2SEstRHFwUUh2b2Z3ZG4ycmlDNmNyOVhqMmdLNFJWaUNiWWVLQ2pWaGFrb0MxQWFvdmRTNGJWdHU2RUZRb3NMWE1PeWRVVUxta1BKdXd0bHRqajM4RzZuaUFWNVV3VkdlZlhpR1FiWHpRZng3anNFS0FwejRuLVUwMW5wUWtZTVZ3c1J4VWpuR09mQldfanIxQmQxMThRcGdUSHlYcHlXenJvd2ZFU2R0cFU5X2swbEVIeVVra0c3NTFqdFhiZmRpNVVVNjlWTkR5dw?oc=5",
-          "publishedAt": "2026-12-09T21:21:32.000Z"
+          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+          "publishedAt": "2026-12-10T16:23:31.000Z"
         },
         {
-          "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ00xYmdONnl3U21TZzd0YXN0R3dfRXdFQ251RjFxVGhGMUFIZGFuOFN2SXJMcEY3cVFOdXY3S0MxMTZPNnNuWUwxZVd1bzhyNmhSdk9ma1dYVm00cTIzOU5YUEVPejRKYjRuTGdtVUdrTDd3bEtJLWQyODUwMl9OQ2xja0VEZzNVSm1WdHRtbnNNYzJ0b3Z2c0FRazhJay1kcmc5Y3c1WDdxVnl4VE1Fb3kxWkNkcDdGdGtvNkMtTHZ4NElxVzZr?oc=5",
-          "publishedAt": "2026-12-09T20:13:43.000Z"
+          "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjNmal8yeEgwajNaU2dQNVhWNk1naFRQT1pFMHM0WWt5Q2tiMHJ5dDZibk92Wjh2dTVTUU9QTWJhUk9MRm1MdmxwUWY2Z2pHeXVJYXhZcGpGMEkwQzNGMzhBRXFRMGZtUjluTGtEam9yT0pTMDhHSGpCNXhJbHo1bFFrODBPcXdWWlp6MW9SN2xfV24yS3lyUTF3?oc=5",
+          "publishedAt": "2026-12-10T16:07:00.000Z"
         },
         {
-          "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUVUVG9Ob0ZjYmdtUVdpdEcyZjB1YWxrSmNaTHBkUW1qTnB5SW1ZWVZkenMwM2RFQlJpZmJ5aExXd0lGRG91RnhwdWFuTkwyZWlIVXdsQTBBdjBYSHFKRlF6R2tTcWxGb3dUX1J0dmY1Q0VBWDdEVmkyUmV4OTVHMUtFWTlLMkV3a2lNdzl5X216d1ppdi1RTHkzaTBJLUkwUXpsV3NaUmFkSGl6YzFfMXdzc0N2VUJ2?oc=5",
-          "publishedAt": "2026-12-09T20:12:17.000Z"
+          "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss",
+          "publishedAt": "2026-12-10T15:41:14.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-10T04:41:28.415089+00:00",
+      "asOf": "2026-12-10T20:19:14.237243+00:00",
       "date": "2026-12-10",
       "entries": [
         {

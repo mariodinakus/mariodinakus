@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:42:57.106848+00:00",
+  "generatedAt": "2026-12-10T04:41:29.307528+00:00",
   "data": {
     "nba": {
       "asOf": "2026-12-09T01:20:14.824Z",
@@ -34,27 +34,27 @@
       "stale": true
     },
     "geo": {
-      "asOf": "2026-12-09T13:42:55.120Z",
+      "asOf": "2026-12-10T04:41:26.964Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 33
+          "score": 41
         },
         {
           "name": "RUS / NATO",
-          "score": 73
+          "score": 69
         },
         {
           "name": "ISR / IRN",
-          "score": 87
+          "score": 84
         },
         {
           "name": "IND / PAK",
-          "score": 98
+          "score": 90
         },
         {
           "name": "CHN / TWN",
-          "score": 56
+          "score": 74
         },
         {
           "name": "CHN / JPN",
@@ -62,11 +62,11 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 70
+          "score": 66
         },
         {
           "name": "USA / VEN",
-          "score": 63
+          "score": 64
         },
         {
           "name": "GRC / TUR",
@@ -74,11 +74,11 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 83
+          "score": 80
         },
         {
           "name": "USA / IRN",
-          "score": 83
+          "score": 88
         },
         {
           "name": "CHN / PHL",
@@ -87,9 +87,9 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-09T13:42:55.677Z",
+      "asOf": "2026-12-10T04:41:27.298Z",
       "headline": {
-        "score": 10,
+        "score": 16,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -97,139 +97,143 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 10,
+          "score": 16,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-21 mHz",
-              "s": 10
+              "v": "-29 mHz",
+              "s": 16
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 54,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "66.9%",
-              "s": 54
+              "v": "21%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-09T13:42:56.998Z",
+      "asOf": "2026-12-10T04:41:28.313Z",
       "down": 1,
-      "degraded": 3,
-      "ongoing": 12
+      "degraded": 4,
+      "ongoing": 11
     },
     "science": {
-      "asOf": "2026-12-09T13:42:55.130Z",
+      "asOf": "2026-12-10T04:41:26.801Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.13696v1",
-          "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
-          "url": "https://arxiv.org/abs/2612.13696v1",
-          "published": "2026-12-08T18:59:35.000Z"
+          "id": "arxiv:2612.15348v1",
+          "title": "Freezing and thermalization of quantum membrane states in dipolar Rydberg arrays",
+          "url": "https://arxiv.org/abs/2612.15348v1",
+          "published": "2026-12-09T17:33:09.000Z"
         },
         {
-          "id": "arxiv:2612.13695v1",
-          "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
-          "url": "https://arxiv.org/abs/2612.13695v1",
-          "published": "2026-12-08T18:59:28.000Z"
+          "id": "arxiv:2612.15335v1",
+          "title": "Unbounded and collaboration-robust quantum advantage in many-to-one communication without shared entanglement",
+          "url": "https://arxiv.org/abs/2612.15335v1",
+          "published": "2026-12-09T17:21:39.000Z"
         },
         {
-          "id": "arxiv:2612.13694v1",
-          "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
-          "url": "https://arxiv.org/abs/2612.13694v1",
-          "published": "2026-12-08T18:59:23.000Z"
+          "id": "arxiv:2612.15327v1",
+          "title": "How a quantum repeller is built",
+          "url": "https://arxiv.org/abs/2612.15327v1",
+          "published": "2026-12-09T17:17:05.000Z"
         },
         {
-          "id": "arxiv:2612.13693v1",
-          "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
-          "url": "https://arxiv.org/abs/2612.13693v1",
-          "published": "2026-12-08T18:59:02.000Z"
+          "id": "arxiv:2612.15322v1",
+          "title": "Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach",
+          "url": "https://arxiv.org/abs/2612.15322v1",
+          "published": "2026-12-09T17:14:07.000Z"
         },
         {
-          "id": "arxiv:2612.13692v1",
-          "title": "N$^3$LO $0$-Jettiness soft function with NLO subtractions",
-          "url": "https://arxiv.org/abs/2612.13692v1",
-          "published": "2026-12-08T18:59:02.000Z"
+          "id": "arxiv:2612.15317v1",
+          "title": "The impact of detector design on inspiral tests of general relativity with Cosmic Explorer and Einstein Telescope",
+          "url": "https://arxiv.org/abs/2612.15317v1",
+          "published": "2026-12-09T17:10:41.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-09T13:42:56.614Z",
+      "asOf": "2026-12-10T04:41:28.280Z",
       "items": [
         {
-          "title": "White House does not want Ukraine to win war, suggests Zelenskyy",
-          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-          "publishedAt": "2026-12-09T13:13:30.000Z"
+          "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+          "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-10T03:30:00.000Z"
         },
         {
-          "title": "Russia hits Ukraine despite likely prisoner swap, early 2027 talks",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDBJOEE1OUdvazZpLVZvUk9fNkktZW52SWZaYlhERDdzQ2w5WGo4SGxwMTNJWDNTUy1wdExqbkpfWVdwOUM4VDBHZVNqSnplNll2SWFRSDBfUUk1bVNVRmtwQTI5TEtEMllHNkFBdENxQ1o3YWJaaElwdUpUNi05NmEzNG1LWGZrWWQtclI5SlRNNVhhUWtNMWc0WGJQcEpqVERub1g3TnLSAa4BQVVfeXFMTXJ0QnRxZ25kWHRtQU9VSDJwclJrdmVpX3hLRnp6MzAzN2hkVHJ1dXp0ZG10YzFSVUs2VHZWVmxEWngyb1VQZ0huazNwN3FvZ3gxTXo3dG5Za0NBLUExQmM0eXpnQ2ZsemdSakN0Wnl6TFNYY0VlcDlac3ZZTkMyWFRnUVloOHRVMnRmSDJMbXRlclBLdDZRUXhlLWNTdDl5bmhCRmxPb2FWTlJ1SnNB?oc=5",
-          "publishedAt": "2026-12-09T13:06:15.000Z"
+          "title": "Ukraine, US and Europe weigh peace talks with Russia",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5",
+          "publishedAt": "2026-12-10T02:09:51.000Z"
         },
         {
-          "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFCM0tSU01xOUQ0cGRDcGxLdWF4Wm1OTHRuTzdPMWpCMFJCVG1FY0VSVnM2RVUwelc0T3FaREZsRVRRbXdwRHVWdDFiV2J1cGhqcG9taWdwdmZ4bDI2MExMMVlaOVhTZHJlRFdRTXpFbVJleUpHcHJDaF9ZN1BzWHI3SzU3bmtBeHJQYUJIaHpnWGRLSlRnSG5aeW8zdldXdEJJcVlsUVY3aEY0TWNSSFByZjRLdw?oc=5",
-          "publishedAt": "2026-12-09T12:54:32.000Z"
+          "title": "DW News. . US Secretary of State Marco Rubio slams Ukraine's leader Volodymyr Zelenskyy for ‌saying President Donald Trump didn't want Ukraine to win the war against Russia. Instead, Rubio said, Zelenskyy should show \"appreciation and gratitude\" to the United States. Zelenskyy said ‌in an interview with Politico that Trump did not want Ukraine to win the war because that meant Russia would lose. The relationship between Kyiv and Washington has come under increasing strain. #dwnews",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcEVmd1pxQlp6bkFYQ2xUSHpTWGpzRWIzXzdTMlZHZF9Jb1RyZnMxQTE1YWY1RTFfMThzT3gxMDE1V0VwOFExcHA3TTNvWVdfUklRTEVsVkJhY0FKVXc4TlhJc2Y4b2NUelpGLWxVMU91c3JpNF90MGZ5Qk02aHZfQ0M0VWV0WkE3WEpCaGNKZEpYdFZ4UjZZVXFBanlQT18zRGU5LXJhWFB1NkV3bGdOSlM5enJZalRkMGtfejZ1MjVfYVE1dWFVcEJvWTZ4Y3hPTlF5SzN1cTR5SUNWVG03eg?oc=5",
+          "publishedAt": "2026-12-10T00:20:09.000Z"
         },
         {
-          "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
-          "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
-          "publishedAt": "2026-12-09T12:13:40.000Z"
+          "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers grim view on Russia-Ukraine peace talks",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeWNSYmRqNWZMaVlfQ2dGbGhmV2JMc1JGaVp5cVE5S0FiY3pwcGpaeG5rSzQwNVU4R2QtaFpLOV9hSDRleXUtanVfT2pKNk01T1FaUVMtTHMxcW4wOUE1OFdjekpOSHV4bnNRanVrTkFRN2pobmVIQUU3NTBSWmpzNmdEbm9tWjZzME15LXhLZlVVYWd0cHFBOFZvb19KRHBLVll4dTVNNVJDcFdGNlc0Z3owZy04Y2gzSEpCaVVERG5YSU5FMkZF?oc=5",
+          "publishedAt": "2026-12-09T23:05:13.000Z"
         },
         {
-          "title": "Putin vows to take Donetsk, Zaporizhzhia ahead of US-Europe-Ukraine talks",
-          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
-          "publishedAt": "2026-12-09T11:33:10.000Z"
+          "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
+          "publishedAt": "2026-12-09T22:53:00.000Z"
         },
         {
-          "title": "OPINION - Why does Europe want a seat at the Ukraine peace talks now?",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVBnanNaZ1U0LWJrZUpLOEZlY2ZvUzhSa3VVcmVNT2VWT1VubnFyWl85OGRINDJscW1hakI0M0xfTTdKRjNycTN4WVg5UmFucUpmdDV5RGZEaW81LVp3WjVmNEllemJ5Vm5MWWxMU0g3N25zZVQwQXZPNmhIRnRhX0lWX19Bc2hvRFRaaWxqQV9RZTMyODNVSGhXQUFOdkpLNnF1eHBB?oc=5",
-          "publishedAt": "2026-12-09T11:31:56.000Z"
+          "title": "Trump insists Putin wants peace. Europe isn’t buying it.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3N1czYtWXVybmNLTkRsRnBuMjMyUTc1UC1GWnk4U0NhZEhSdlNtQTdhQ3BvaVl4SXI3OXRORHhpOWM1SFFVV2F5eFMxZTRnSm14N0phOE8xYW8yaElKTXRtOGNzRTd5U2VPOHowblVZdDl1T0NGVDRmcW9oYXRWdWh4ckFtMmR0amh5b05pS0F0bkM2Tlc4NW9aTHI4Z0dubHdZUg?oc=5",
+          "publishedAt": "2026-12-09T21:53:40.000Z"
         },
         {
-          "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NCbDhHSGUyUkRfOGNRcFVna2o5OWo4bFdaNjY4cEg5S0twTU9OVWl3bHRWYWJOWDlNQVg5eEZiZXBhbHc0VlNCUG5NdF9IRzFpdWhMY2lGMFl1ZjdtT2VyUzV6Qk5wWU1qV3NQMHdFQjdRbnhzMWgyTF9ualRrSXY2RmpLQTBmX1ZzZ0R0UTBpOU1veF81Yk5KN24zYjFvX3I1dGxtQ3UzX3FnNGlV?oc=5",
-          "publishedAt": "2026-12-09T10:43:00.000Z"
+          "title": "Rubio calls Zelensky ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN3dCRjBQRzJqbmt3dWJKaWdPQUM2VXNNZFpoTDVWUHpJYmJGelBrYUQyakttNElWRmxsTFVUME5nZjFsTkZaTkE0bHJVRTFXUmh1VUF3MktUWDVsdjlVRlF4RGxydElWUDlqVlBjeHVrUjRyYmxxdmI2QjNpOU90OHQ1OU9GS0ppQk9oeFZPNnh6MER2eFV0SGtsUmM0aG41OFJyZkw1YkF0blFEdTBOcUNOTzJtSllmWmgyenZLZENmM3FHaURsMDlfMlJObG5nRjMta05TVjYtQ1dCMkVr?oc=5",
+          "publishedAt": "2026-12-09T21:49:00.000Z"
         },
         {
-          "title": "India revives talks with Russia's Rosatom on lithium project in Mali, people say",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNei15VHpNcUlPU3JQM0EtWHZlQXJQWHNkbW5kQXJPU1d0Z3JpMXR6TkxXYWxGNVN0WFE5M1ZpZHVaNnQ0T3d0b2ZBT01WWDB0bXVtY2lMRUVuRFM3Vkp0S3RoaTN5Z3hSWFREekpaUVFLR0duRWU1X0Y3dmxvT0Nna21zdHJXWDBlOXh0NmlfVEx5cDhvU1ZLTlRFUGMtRUxrbW42NENJSWhtUC1sRXhlcDhnd25hM2tmckZ1cg?oc=5",
-          "publishedAt": "2026-12-09T10:23:16.000Z"
+          "title": "Rubio calls Zelensky 'ungrateful', casting a grim view of talks on the Russia-Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN2VkT3dPVC1xa3BoaDd4ZE9Vb1l2dU83eTdHVE5kOXV2SEstRHFwUUh2b2Z3ZG4ycmlDNmNyOVhqMmdLNFJWaUNiWWVLQ2pWaGFrb0MxQWFvdmRTNGJWdHU2RUZRb3NMWE1PeWRVVUxta1BKdXd0bHRqajM4RzZuaUFWNVV3VkdlZlhpR1FiWHpRZng3anNFS0FwejRuLVUwMW5wUWtZTVZ3c1J4VWpuR09mQldfanIxQmQxMThRcGdUSHlYcHlXenJvd2ZFU2R0cFU5X2swbEVIeVVra0c3NTFqdFhiZmRpNVVVNjlWTkR5dw?oc=5",
+          "publishedAt": "2026-12-09T21:21:32.000Z"
         },
         {
-          "title": "Kremlin says Russia hopes trilateral Ukraine talks will resume by early 2027",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1BEdm5ZNlpyWS1iaEVWVHpoQ2U3d1BBRm9CY0h0aTZlbmhtR3lJOThXNFY4NURvUV9QUXl5MlhGRGJvN2Vyb2ZNeHNpeEFRSDBmek1fUk9PVm9CMXM2LWhORDhMT0tpdWZWRW5HY3dUX19NN3FCLV81ckszclQ2S1RaUWozaWhyTUlyeUdZaUFmaGpzdUEzREwxa3FMZ2hFRG83bzdkLVJ1TExCMmkzQXl5dmlOOEc0?oc=5",
-          "publishedAt": "2026-12-09T09:57:41.000Z"
+          "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ00xYmdONnl3U21TZzd0YXN0R3dfRXdFQ251RjFxVGhGMUFIZGFuOFN2SXJMcEY3cVFOdXY3S0MxMTZPNnNuWUwxZVd1bzhyNmhSdk9ma1dYVm00cTIzOU5YUEVPejRKYjRuTGdtVUdrTDd3bEtJLWQyODUwMl9OQ2xja0VEZzNVSm1WdHRtbnNNYzJ0b3Z2c0FRazhJay1kcmc5Y3c1WDdxVnl4VE1Fb3kxWkNkcDdGdGtvNkMtTHZ4NElxVzZr?oc=5",
+          "publishedAt": "2026-12-09T20:13:43.000Z"
         },
         {
-          "title": "Kremlin says Russia hopes trilateral Ukraine talks will resume by early 2027",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM2c0YTdpOF9WaXhxeDVQNm8xU1poVE9PYWRpNXljWDZBTThBeGtHNl9sMDlCNTlHbDhQOUdvVmxWUllRckZ4TVhXaDZScFdDQ1ZnLUlabXV2QTFCTk1tR2VCTGNYSnUxS3FmcERXZVNObkk0SHZOZ1AydUpfMTd0QmZEQmFFN01lQmxYR2s3X2xHc2ZTTHFrUnRYS2x5c1ZFX0Q1WlJXOWdrdkZ6d3FsaWFXQVlYNm1nR1VpckllS05wVHJP0gHEAUFVX3lxTE8zZzRhN2k4X1ZpeHF4NVA2bzFTWmhUT09hZGk1eWNYNkFNOEF4a0c2X2wwOUI1OUdsOFA5R29WbFZSWVFyRnhNWFdoNlJwV0NDVmctSVptdXZBMUJOTW1HZUJMY1hKdTFLcWZwRFdlU05uSTRIdk5nUDJ1Sl8xN3RCZkRCYUU3TWVCbFhHazdfbEdzZlNMcWtSdFhLbHlzVkVfRDVaUlc5Z2t2Rnp3cWxpYVdBWVg2bWdHVWlySWVLTnBUck8?oc=5",
-          "publishedAt": "2026-12-09T09:51:09.000Z"
+          "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUVUVG9Ob0ZjYmdtUVdpdEcyZjB1YWxrSmNaTHBkUW1qTnB5SW1ZWVZkenMwM2RFQlJpZmJ5aExXd0lGRG91RnhwdWFuTkwyZWlIVXdsQTBBdjBYSHFKRlF6R2tTcWxGb3dUX1J0dmY1Q0VBWDdEVmkyUmV4OTVHMUtFWTlLMkV3a2lNdzl5X216d1ppdi1RTHkzaTBJLUkwUXpsV3NaUmFkSGl6YzFfMXdzc0N2VUJ2?oc=5",
+          "publishedAt": "2026-12-09T20:12:17.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-09T13:42:56.406976+00:00",
-      "date": "2026-12-09",
+      "asOf": "2026-12-10T04:41:28.415089+00:00",
+      "date": "2026-12-10",
       "entries": [
         {
-          "name": "ΑΧΕΠΑ",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:19:14.283624+00:00",
+  "generatedAt": "2026-12-11T10:39:13.432006+00:00",
   "data": {
     "nba": {
       "asOf": "2026-12-09T01:20:14.824Z",
@@ -34,62 +34,62 @@
       "stale": true
     },
     "geo": {
-      "asOf": "2026-12-10T20:19:12.723Z",
+      "asOf": "2026-12-11T10:39:11.669Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 12
+          "score": 7
         },
         {
           "name": "RUS / NATO",
-          "score": 79
-        },
-        {
-          "name": "ISR / IRN",
           "score": 81
         },
         {
+          "name": "ISR / IRN",
+          "score": 90
+        },
+        {
           "name": "IND / PAK",
-          "score": 87
+          "score": 78
         },
         {
           "name": "CHN / TWN",
-          "score": 68
+          "score": 61
         },
         {
           "name": "CHN / JPN",
-          "score": 51
+          "score": 63
         },
         {
           "name": "KOR / PRK",
-          "score": 80
+          "score": 71
         },
         {
           "name": "USA / VEN",
-          "score": 65
+          "score": 73
         },
         {
           "name": "GRC / TUR",
-          "score": 27
+          "score": 35
         },
         {
           "name": "RUS / UKR",
-          "score": 83
+          "score": 85
         },
         {
           "name": "USA / IRN",
-          "score": 87
+          "score": 89
         },
         {
           "name": "CHN / PHL",
-          "score": 69
+          "score": 54
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-10T20:19:12.961Z",
+      "asOf": "2026-12-11T10:39:12.578Z",
       "headline": {
-        "score": 6,
+        "score": 7,
         "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -97,129 +97,127 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 5,
-          "components": [
-            {
-              "k": "Απόκλιση συχνότητας",
-              "v": "-3 mHz",
-              "s": 5
-            }
-          ]
+          "score": null,
+          "components": []
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 11,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "17.9%",
-              "s": 0
+              "v": "45.3%",
+              "s": 11
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-10T20:19:14.272Z",
-      "down": 2,
+      "asOf": "2026-12-11T10:39:13.416Z",
+      "down": 1,
       "degraded": 3,
-      "ongoing": 74
+      "ongoing": 72
     },
     "science": {
-      "asOf": "2026-12-10T20:19:12.506Z",
+      "asOf": "2026-12-11T10:39:11.434Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.15480v1",
-          "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
-          "url": "https://arxiv.org/abs/2612.15480v1",
-          "published": "2026-12-09T18:56:49.000Z"
+          "id": "arxiv:2612.17341v1",
+          "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+          "url": "https://arxiv.org/abs/2612.17341v1",
+          "published": "2026-12-10T18:59:51.000Z"
         },
         {
-          "id": "arxiv:2612.15478v1",
-          "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
-          "url": "https://arxiv.org/abs/2612.15478v1",
-          "published": "2026-12-09T18:55:13.000Z"
+          "id": "arxiv:2612.17337v1",
+          "title": "Quantum dynamics of repeated Gutzwiller projection",
+          "url": "https://arxiv.org/abs/2612.17337v1",
+          "published": "2026-12-10T18:59:38.000Z"
         },
         {
-          "id": "arxiv:2612.15473v1",
-          "title": "Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin",
-          "url": "https://arxiv.org/abs/2612.15473v1",
-          "published": "2026-12-09T18:54:04.000Z"
+          "id": "arxiv:2612.17330v1",
+          "title": "Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory",
+          "url": "https://arxiv.org/abs/2612.17330v1",
+          "published": "2026-12-10T18:59:02.000Z"
         },
         {
-          "id": "arxiv:2612.15469v1",
-          "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
-          "url": "https://arxiv.org/abs/2612.15469v1",
-          "published": "2026-12-09T18:51:44.000Z"
+          "id": "arxiv:2612.17328v1",
+          "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+          "url": "https://arxiv.org/abs/2612.17328v1",
+          "published": "2026-12-10T18:58:52.000Z"
         },
         {
-          "id": "arxiv:2612.15457v1",
-          "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
-          "url": "https://arxiv.org/abs/2612.15457v1",
-          "published": "2026-12-09T18:47:15.000Z"
+          "id": "arxiv:2612.17327v1",
+          "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+          "url": "https://arxiv.org/abs/2612.17327v1",
+          "published": "2026-12-10T18:58:48.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-10T20:19:13.991Z",
+      "asOf": "2026-12-11T10:39:12.675Z",
       "items": [
         {
-          "title": "Putin’s year-end news conference: What are the key takeaways?",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOF9zVkZxbm5BUW16d2lJZUhodUlPX01KTWgzZ0w0LVI5WkpTQWFMNG9tVmF5cXNXN29iSEtRSlpkNWw3NDJIOXVSUFp4eTB2aE80T1hRZW9EREl0czQ1NXZLYUp4RWo1X0EtZGNjTU9xTDVHYXJnYUhMclFFbC1OZFhad2hXbDN6TG9GTGFkbElZa21lb1Eya3JkQTB4emdxY3fSAacBQVVfeXFMTVowQkw1SDRQUnQwSk1zNENqS25ESzVHSWplazFEWEdmVk94M2kwLVExMmoyTzdpUWFGRUVKLW5iUTZPZHE3eHZGYnVKeE1TS1MyNG9JMlFBTnc4bFp5LUVSQlRXN04taEc0dHBxOGx3eV90dEpkWGNMbTVfajhTcUVzSjNQWnU2WEU4OHdQRktSTU9HOS1VYkpQTkI3ZW5UY1hUWHpuUDQ?oc=5",
-          "publishedAt": "2026-12-10T20:04:21.000Z"
+          "title": "Russian strikes kill six, target key infrastructure across Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+          "publishedAt": "2026-12-11T10:26:24.000Z"
         },
         {
-          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-10T19:23:11.000Z"
+          "title": "Russian general's Ukraine war claims raise eyebrows at home and abroad",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
+          "publishedAt": "2026-12-11T09:20:33.000Z"
         },
         {
-          "title": "France regrets Russia ‘continues to evade’ engaging in Ukraine talks: Macron",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWFLeG9DVVJZWDFaT0FNNVdDcUV4bVdhdjRlVjZ2MXB2dkFFWW5sb3huZW5JRk5Mb3EtM21nbm9OZWNhQnRubzd0RjNQVVJGUFhRcXBkczE1VW80YV90eThtelJ6RVRvUDNOTXFWYlBJTnRMYnpRaDlIbHhudHJBdC1yT25zd0ZOaGdudEl1QVdaVkd2eUptdS1vazYyRk9mQmVpM19BWG91ZHBpREYtakZR?oc=5",
-          "publishedAt": "2026-12-10T18:38:41.000Z"
+          "title": "Ukraine War, Day 1,751: Russia’s Missiles on Kyiv and Dnipro Overnight",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lWDJ1TWl5bG1PWm5LbXprSE9EOUF5Y2ZfNmpDY082dWZRaU9wa0djTG9WNzNHZXlTSFNoNmczeDBmMlFQaVhqR2o0UTN5NEg4cGx0NUNrRnh5ZkdVaW9pcnNxVnlvUlNBRTZ0enVyRGl0bWRfejZnQUNqZF8?oc=5",
+          "publishedAt": "2026-12-11T07:55:51.000Z"
         },
         {
-          "title": "Why the US Should Scrap Russia-Ukraine Peace Talks",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOek1LRGlSWmtoTDFTLTFValBVWTFkSGFySmpyck43Qy14Sjlrc2FGN0IzblpNQ3czcUdTbWJ4ZHJRUXEzbzkyTmZtS0NRbnFwaEFITVFKWmZfR0hmZ0NIem5VLTRNX19ZMlpqR1FyOU1SbmU1MXc2TEFWbTYxNlVVNjRROHdMNE1XM3Zn?oc=5",
-          "publishedAt": "2026-12-10T18:24:37.000Z"
+          "title": "At Putin’s Q&A, questions ranged from issues of war and peace to the last time he danced",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnVBQ1A3RTlhVERWRHdFbjhQZ0dDYUV5NjlDU293NGx3VldyUm5FZVFFWElOdVJONXpDaXZQNUo2a0tacW1rX1JpYTRic3FmendjSi1IcEFfMXd6LUgyeGVBcXlDZzdYWTBtM0JuZWE2azYySlRTdDVjNFhOcjl6aXprdElWeXJacnpSNXQ4WjYtcHBTRFhwOE1R?oc=5",
+          "publishedAt": "2026-12-11T07:14:00.000Z"
         },
         {
-          "title": "Estonian FM says Russian, Iran wars are connected, red lines needed",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWZHY25PeE9ENy1JRFlOV0ZGOHpXUGZwT2xIOGVTRkltSHJab2wzMHJ4b25WX2ZwVzhNYUpkMHFvOTg0dE03LVhweUw0d2dBNW45MjNTVWQ2R2pmNlFGRlpkbWJDVl9qM3BhdVA5VmliQ0xXb0Y4VHVYZVpFZTFkbUdhUlNYazJBOThjNGpfcWpoaHdRYURjbHA5WFc3V0xxdmxSbWFhTy0zRnR0blZlc1lvQ1pqVURVdG1SNjh5LUpuUTg0?oc=5",
-          "publishedAt": "2026-12-10T17:58:39.000Z"
+          "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+          "publishedAt": "2026-12-11T07:10:09.000Z"
         },
         {
-          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5",
-          "publishedAt": "2026-12-10T17:48:00.000Z"
+          "title": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR?oc=5",
+          "publishedAt": "2026-12-11T05:29:00.000Z"
         },
         {
-          "title": "Putin wants to convert Arctic coal mines into underground data centres with US",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHFSd2hyWVlNa202Z0M3clVQN1IySG5adVhiUmZCUWdKTWx6ak5nd0lTTE8yMzJua2ZPOFpGTTd4a1BqZjFlZWhwR25TLTBmWGpwV2loWkZYZjZkZmxFMnNfZjdmOGNzLTlQLXdyclRSLWpJdXg3NFNvUl96dmRfcFFFWkN1VXJ1S3VSeTIxcE1jNWJ5VG0ySFlpcU1LVGE0RVNoS3h5T205MF92V095andveFgxMm1z?oc=5",
-          "publishedAt": "2026-12-10T16:52:46.000Z"
+          "title": "Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjlmT0NnckhDU0V3dVRCRmJVV2twQi1nV0RzbmotWDBpc0Ywa1BiMVpackh6S0pTdjhLZVI5cVlTa0QzNU5fbnBveXEyVjNlRXAwSE5TSkIxQXRlWngxZTdmaEM4MFI5LTZJbG9OS0Z6VGFENHREWDhfODk?oc=5",
+          "publishedAt": "2026-12-11T04:38:25.000Z"
         },
         {
-          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-          "publishedAt": "2026-12-10T16:23:31.000Z"
+          "title": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORl9IdWhfSlpUdndLdmRmZU43eUtid3hvSjhLdjNSZ0MyN3k3VFhzTDZFU29NVjZfMGdmRGpfNkR2VVp5ZjNDRDB1bnZObk9HdFpfc0hpajlfbkdDV09DakpqYm02dktNRHdNUUpvR0lBS184WG9yN2pscEVzQzNrS0hrbkxCS3JaaDVSaFA2bkotU0M0ZEVoODdmdV9pVDQ1LXRLUlBDdFIzM0dsbG43MWVUaUVfT2lo?oc=5",
+          "publishedAt": "2026-12-11T01:08:26.000Z"
         },
         {
-          "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjNmal8yeEgwajNaU2dQNVhWNk1naFRQT1pFMHM0WWt5Q2tiMHJ5dDZibk92Wjh2dTVTUU9QTWJhUk9MRm1MdmxwUWY2Z2pHeXVJYXhZcGpGMEkwQzNGMzhBRXFRMGZtUjluTGtEam9yT0pTMDhHSGpCNXhJbHo1bFFrODBPcXdWWlp6MW9SN2xfV24yS3lyUTF3?oc=5",
-          "publishedAt": "2026-12-10T16:07:00.000Z"
+          "title": "Ukraine is now openly mocking Putin as Russia boasts of imaginary victories",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSFIyZG8zUmR5OGJZNXpYU2ItZzJmdmE5UzhaTEpmdVJrUl9xQ1BuaXVRSEtKWXFIQVM5cnZmUEthbVgtMUhLM2FxcGdxUkViUDJJcWJ3ZUN0NnBYcUlqQVp0cVNxUEFUTlZvM1h4NVJBeEd2ZnhQWHhYWnlINDJFTElrS3ZoeGZmT21MSTY2RWRMeV9HX1NBV3d4MVVnMVYzR0hiUVRvWmtFeUVONjNNZzd5Tkh0YzNIZWN0TkxrQ2hZVnFkLWcw?oc=5",
+          "publishedAt": "2026-12-10T21:59:00.000Z"
         },
         {
-          "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss",
-          "publishedAt": "2026-12-10T15:41:14.000Z"
+          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLS1BuckttdFY3alFEdEFhYXdCUV9GVHRRcWxqYzZ1UmtKb04tN2RzQ3l0OTNVbnhJWjBWYVFNMGpZZ3dCWlBWcWVRNVZJbVd1VzF0UkxKZ21waHM?oc=5",
+          "publishedAt": "2026-12-10T21:37:53.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-10T20:19:14.237243+00:00",
-      "date": "2026-12-10",
+      "asOf": "2026-12-11T10:39:13.169437+00:00",
+      "date": "2026-12-11",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
@@ -229,15 +227,11 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Γεώργιος Παπανικολάου",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
           "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

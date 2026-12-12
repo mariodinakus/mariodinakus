@@ -1,80 +1,79 @@
 {
-  "generatedAt": "2026-12-11T10:39:13.432006+00:00",
+  "generatedAt": "2026-12-12T03:47:19.615689+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-09T01:20:14.824Z",
+      "asOf": "2026-12-12T03:47:19.498Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.7,
-          "wins": 59.6
+          "champion": 30.3,
+          "wins": 60.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.8,
-          "wins": 55.8
+          "champion": 12,
+          "wins": 56.5
         },
         {
           "name": "Boston Celtics",
           "champion": 9.6,
-          "wins": 51.6
+          "wins": 52.4
+        },
+        {
+          "name": "Miami Heat",
+          "champion": 8.4,
+          "wins": 51.5
         },
         {
           "name": "Los Angeles Lakers",
           "champion": 6.1,
-          "wins": 53.3
-        },
-        {
-          "name": "Miami Heat",
-          "champion": 5.8,
-          "wins": 50
+          "wins": 52.4
         }
-      ],
-      "stale": true
+      ]
     },
     "geo": {
-      "asOf": "2026-12-11T10:39:11.669Z",
+      "asOf": "2026-12-12T03:47:16.932Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 7
+          "score": 11
         },
         {
           "name": "RUS / NATO",
-          "score": 81
+          "score": 70
         },
         {
           "name": "ISR / IRN",
-          "score": 90
-        },
-        {
-          "name": "IND / PAK",
           "score": 78
         },
         {
+          "name": "IND / PAK",
+          "score": 74
+        },
+        {
           "name": "CHN / TWN",
-          "score": 61
+          "score": 60
         },
         {
           "name": "CHN / JPN",
-          "score": 63
+          "score": 70
         },
         {
           "name": "KOR / PRK",
-          "score": 71
-        },
-        {
-          "name": "USA / VEN",
           "score": 73
         },
         {
+          "name": "USA / VEN",
+          "score": 65
+        },
+        {
           "name": "GRC / TUR",
-          "score": 35
+          "score": 38
         },
         {
           "name": "RUS / UKR",
-          "score": 85
+          "score": 71
         },
         {
           "name": "USA / IRN",
@@ -82,23 +81,29 @@
         },
         {
           "name": "CHN / PHL",
-          "score": 54
+          "score": 53
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-11T10:39:12.578Z",
+      "asOf": "2026-12-12T03:47:17.333Z",
       "headline": {
-        "score": 7,
-        "system": "Μεγάλη Βρετανία",
+        "score": 17,
+        "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": null,
-          "components": []
+          "score": 17,
+          "components": [
+            {
+              "k": "Απόκλιση συχνότητας",
+              "v": "-43 mHz",
+              "s": 17
+            }
+          ]
         },
         {
           "name": "Ελλάδα",
@@ -106,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "45.3%",
+              "v": "45.6%",
               "s": 11
             }
           ]
@@ -114,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-11T10:39:13.416Z",
+      "asOf": "2026-12-12T03:47:19.001Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 72
+      "ongoing": 71
     },
     "science": {
-      "asOf": "2026-12-11T10:39:11.434Z",
+      "asOf": "2026-12-12T03:47:16.541Z",
       "count": 45,
       "items": [
         {
@@ -156,66 +161,66 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-11T10:39:12.675Z",
+      "asOf": "2026-12-12T03:47:17.868Z",
       "items": [
         {
-          "title": "Russian strikes kill six, target key infrastructure across Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-          "publishedAt": "2026-12-11T10:26:24.000Z"
+          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQThnWmF0aEFKSnlVQXQtSU9zQXAxZ3NUcWlJRGxWd0wtQ2tRTEozU1oyQVhsczNDTmpyVzVMYVhMQ2FfSDd3WkxsV0FFejl3MmFmYUNOU0Z3NENUcWRjdTI4OHIzVWdtaDFPWXFwNGJJTmtVd0NZYnVwTUZyMThXelhzR0FRbnBnZ3NXdmZPdUE3a3M?oc=5",
+          "publishedAt": "2026-12-12T03:38:42.000Z"
         },
         {
-          "title": "Russian general's Ukraine war claims raise eyebrows at home and abroad",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
-          "publishedAt": "2026-12-11T09:20:33.000Z"
+          "title": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBnT1F6NlF5Nko1QnZqSkxEd1RGZFBBcWJLVFpXbG5oNUE3R1c2M0laZ3R3UkNBNHpLZ2N2S1BSQS1pZGVEM0FJbmlDMTM0QmZ6VC1IdXNjbVdrZDgtMjJTU0ZKWm00WEYtLWV6WUEwVDFRNUthZVB1WUd6c3VXZjhiTm9ELV81d1VKamtXalRLSk4yNHB0WERyaUh1dkhCb2VzZ3B6TVIzNWJNVXdGWQ?oc=5",
+          "publishedAt": "2026-12-12T03:09:24.000Z"
         },
         {
-          "title": "Ukraine War, Day 1,751: Russia’s Missiles on Kyiv and Dnipro Overnight",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lWDJ1TWl5bG1PWm5LbXprSE9EOUF5Y2ZfNmpDY082dWZRaU9wa0djTG9WNzNHZXlTSFNoNmczeDBmMlFQaVhqR2o0UTN5NEg4cGx0NUNrRnh5ZkdVaW9pcnNxVnlvUlNBRTZ0enVyRGl0bWRfejZnQUNqZF8?oc=5",
-          "publishedAt": "2026-12-11T07:55:51.000Z"
+          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+          "publishedAt": "2026-12-12T02:56:00.000Z"
         },
         {
-          "title": "At Putin’s Q&A, questions ranged from issues of war and peace to the last time he danced",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnVBQ1A3RTlhVERWRHdFbjhQZ0dDYUV5NjlDU293NGx3VldyUm5FZVFFWElOdVJONXpDaXZQNUo2a0tacW1rX1JpYTRic3FmendjSi1IcEFfMXd6LUgyeGVBcXlDZzdYWTBtM0JuZWE2azYySlRTdDVjNFhOcjl6aXprdElWeXJacnpSNXQ4WjYtcHBTRFhwOE1R?oc=5",
-          "publishedAt": "2026-12-11T07:14:00.000Z"
+          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFBhbTNUS3RlNXo1UTZST3hVU0NGa3h1SnFrNmotRkVaeWtJcENPLU5SV09QRXU5eVVyMS1jUFBOWlNINmJJM0JIMktzWkNmR1d0a2lkYnZMS210SFZ1OFEwclpBUm5yNGczUzIyOU4yeWxUSk1FMDR3bEZ1eV9EazN4WUZMUy12czdUYnVWUlNwb2hm?oc=5",
+          "publishedAt": "2026-12-11T23:44:00.000Z"
         },
         {
-          "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-          "publishedAt": "2026-12-11T07:10:09.000Z"
+          "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
+          "publishedAt": "2026-12-11T23:29:40.000Z"
         },
         {
-          "title": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR?oc=5",
-          "publishedAt": "2026-12-11T05:29:00.000Z"
+          "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+          "publishedAt": "2026-12-11T22:30:06.000Z"
         },
         {
-          "title": "Ukraine-Russia war latest: Kyiv and Dnipro hammered with ballistic missiles as Putin warns of wider conflict",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjlmT0NnckhDU0V3dVRCRmJVV2twQi1nV0RzbmotWDBpc0Ywa1BiMVpackh6S0pTdjhLZVI5cVlTa0QzNU5fbnBveXEyVjNlRXAwSE5TSkIxQXRlWngxZTdmaEM4MFI5LTZJbG9OS0Z6VGFENHREWDhfODk?oc=5",
-          "publishedAt": "2026-12-11T04:38:25.000Z"
+          "title": "Russia-Ukraine war: Is Trump’s “Holiday Ceasefire” for real?",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmJGd25ETHBGZ1NIWjhadUhkRnZLb3pYdFROclBvaVo4Z3hvRUliS3lGV1YzQnpScjQ5alcxY2VlX0gzckgzZ1BjdDd5OVRmQ3hQSEpDWmRMM0VaYlVZRHQ5dkpFajJLeHhxSzNDcmNfZTNzTjVqM1o1cGF5SXJSYkxhNzdoWFhrOHFYNTZvajRfOEIxMlE?oc=5",
+          "publishedAt": "2026-12-11T22:30:00.000Z"
         },
         {
-          "title": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORl9IdWhfSlpUdndLdmRmZU43eUtid3hvSjhLdjNSZ0MyN3k3VFhzTDZFU29NVjZfMGdmRGpfNkR2VVp5ZjNDRDB1bnZObk9HdFpfc0hpajlfbkdDV09DakpqYm02dktNRHdNUUpvR0lBS184WG9yN2pscEVzQzNrS0hrbkxCS3JaaDVSaFA2bkotU0M0ZEVoODdmdV9pVDQ1LXRLUlBDdFIzM0dsbG43MWVUaUVfT2lo?oc=5",
-          "publishedAt": "2026-12-11T01:08:26.000Z"
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T22:21:56.000Z"
         },
         {
-          "title": "Ukraine is now openly mocking Putin as Russia boasts of imaginary victories",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSFIyZG8zUmR5OGJZNXpYU2ItZzJmdmE5UzhaTEpmdVJrUl9xQ1BuaXVRSEtKWXFIQVM5cnZmUEthbVgtMUhLM2FxcGdxUkViUDJJcWJ3ZUN0NnBYcUlqQVp0cVNxUEFUTlZvM1h4NVJBeEd2ZnhQWHhYWnlINDJFTElrS3ZoeGZmT21MSTY2RWRMeV9HX1NBV3d4MVVnMVYzR0hiUVRvWmtFeUVONjNNZzd5Tkh0YzNIZWN0TkxrQ2hZVnFkLWcw?oc=5",
-          "publishedAt": "2026-12-10T21:59:00.000Z"
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5",
+          "publishedAt": "2026-12-11T22:08:16.000Z"
         },
         {
-          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLS1BuckttdFY3alFEdEFhYXdCUV9GVHRRcWxqYzZ1UmtKb04tN2RzQ3l0OTNVbnhJWjBWYVFNMGpZZ3dCWlBWcWVRNVZJbVd1VzF0UkxKZ21waHM?oc=5",
-          "publishedAt": "2026-12-10T21:37:53.000Z"
+          "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjQtNG5UaW9SMFRteHNYVWhxalR6NVhJajhJanh3WF9mRV9sQ0pOSXZJSnpTaWZueU8wMWpYYWRoRFVxZlNXTE45eXBiUzJWa20zNWhIUkNkQlJiVHlVMlFWY2ktM0tVcWpsRmtMZGxZMkMxaEl4aHNyaE43VWxqdE8wWEFPRWMzdGp5cGZ1dW1iR1ZySG5HUEkybVJxVWE3WXQ4b3dENXpUUG13?oc=5",
+          "publishedAt": "2026-12-11T21:56:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-11T10:39:13.169437+00:00",
-      "date": "2026-12-11",
+      "asOf": "2026-12-12T03:47:18.425985+00:00",
+      "date": "2026-12-12",
       "entries": [
         {
-          "name": "ΑΧΕΠΑ",
+          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
@@ -223,7 +228,7 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {
@@ -231,7 +236,7 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
+          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

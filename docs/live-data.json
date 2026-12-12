@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-12T03:47:19.615689+00:00",
+  "generatedAt": "2026-12-12T18:59:59.905701+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-12T03:47:19.498Z",
+      "asOf": "2026-12-12T18:59:59.796Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 30.3,
-          "wins": 60.2
+          "champion": 30.4,
+          "wins": 60.3
         },
         {
           "name": "Houston Rockets",
-          "champion": 12,
-          "wins": 56.5
+          "champion": 12.2,
+          "wins": 56.6
         },
         {
           "name": "Boston Celtics",
-          "champion": 9.6,
-          "wins": 52.4
+          "champion": 10.1,
+          "wins": 52.6
         },
         {
           "name": "Miami Heat",
-          "champion": 8.4,
+          "champion": 8.2,
           "wins": 51.5
         },
         {
-          "name": "Los Angeles Lakers",
-          "champion": 6.1,
-          "wins": 52.4
+          "name": "Oklahoma City Thunder",
+          "champion": 5.6,
+          "wins": 47.6
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-12T03:47:16.932Z",
+      "asOf": "2026-12-12T18:59:57.113Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 11
+          "score": 10
         },
         {
           "name": "RUS / NATO",
-          "score": 70
+          "score": 72
         },
         {
           "name": "ISR / IRN",
-          "score": 78
+          "score": 72
         },
         {
           "name": "IND / PAK",
-          "score": 74
+          "score": 66
         },
         {
           "name": "CHN / TWN",
-          "score": 60
+          "score": 55
         },
         {
           "name": "CHN / JPN",
-          "score": 70
+          "score": 63
         },
         {
           "name": "KOR / PRK",
@@ -69,11 +69,11 @@
         },
         {
           "name": "GRC / TUR",
-          "score": 38
+          "score": 32
         },
         {
           "name": "RUS / UKR",
-          "score": 71
+          "score": 65
         },
         {
           "name": "USA / IRN",
@@ -81,14 +81,14 @@
         },
         {
           "name": "CHN / PHL",
-          "score": 53
+          "score": 46
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-12T03:47:17.333Z",
+      "asOf": "2026-12-12T18:59:58.610Z",
       "headline": {
-        "score": 17,
+        "score": 7,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 17,
+          "score": 7,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-43 mHz",
-              "s": 17
+              "v": "8 mHz",
+              "s": 7
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 11,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "45.6%",
-              "s": 11
+              "v": "33.3%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-12T03:47:19.001Z",
+      "asOf": "2026-12-12T18:59:59.725Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 71
+      "ongoing": 70
     },
     "science": {
-      "asOf": "2026-12-12T03:47:16.541Z",
+      "asOf": "2026-12-12T18:59:57.034Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-12T03:47:17.868Z",
+      "asOf": "2026-12-12T18:59:58.590Z",
       "items": [
         {
-          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQThnWmF0aEFKSnlVQXQtSU9zQXAxZ3NUcWlJRGxWd0wtQ2tRTEozU1oyQVhsczNDTmpyVzVMYVhMQ2FfSDd3WkxsV0FFejl3MmFmYUNOU0Z3NENUcWRjdTI4OHIzVWdtaDFPWXFwNGJJTmtVd0NZYnVwTUZyMThXelhzR0FRbnBnZ3NXdmZPdUE3a3M?oc=5",
-          "publishedAt": "2026-12-12T03:38:42.000Z"
+          "title": "Trump urges Zelenskiy to go to Moscow for peace negotiations, FT reports",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+          "publishedAt": "2026-12-12T17:59:51.000Z"
         },
         {
-          "title": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBnT1F6NlF5Nko1QnZqSkxEd1RGZFBBcWJLVFpXbG5oNUE3R1c2M0laZ3R3UkNBNHpLZ2N2S1BSQS1pZGVEM0FJbmlDMTM0QmZ6VC1IdXNjbVdrZDgtMjJTU0ZKWm00WEYtLWV6WUEwVDFRNUthZVB1WUd6c3VXZjhiTm9ELV81d1VKamtXalRLSk4yNHB0WERyaUh1dkhCb2VzZ3B6TVIzNWJNVXdGWQ?oc=5",
-          "publishedAt": "2026-12-12T03:09:24.000Z"
+          "title": "Costa welcomes prospect of Christmas, New Year, Ukraine war ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUG5zOUdNeG94VkNfdWFleDdseUF4bzVPZkctYV9adE02azlBLUlCVmh3cnU2eDB4WVEyZnhtR09PUEw5ajFiRVJkN2dIdEtKRVh2QWs1Y3BCU1lhX2paaTl3SnhhUlBEMFBmRXpnUDVld0hhRk9tWUhVc01YWFhJSV9VaFpLeHBNNXJSMTM4d2hJQUE2RXpXaFFmWFBUMmpGWm14SXpB?oc=5",
+          "publishedAt": "2026-12-12T15:16:23.000Z"
         },
         {
-          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
-          "publishedAt": "2026-12-12T02:56:00.000Z"
+          "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+          "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
+          "publishedAt": "2026-12-12T14:39:43.000Z"
         },
         {
-          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFBhbTNUS3RlNXo1UTZST3hVU0NGa3h1SnFrNmotRkVaeWtJcENPLU5SV09QRXU5eVVyMS1jUFBOWlNINmJJM0JIMktzWkNmR1d0a2lkYnZMS210SFZ1OFEwclpBUm5yNGczUzIyOU4yeWxUSk1FMDR3bEZ1eV9EazN4WUZMUy12czdUYnVWUlNwb2hm?oc=5",
-          "publishedAt": "2026-12-11T23:44:00.000Z"
+          "title": "A pause, not peace: Why Putin’s holiday ceasefire is unlikely to end the war in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdEJwbWR0SHgtREMxakQtTWF2eUhJLTkxVlBPNGRPYXI2bTMyYXI4b3FxU3JKa0Vvd09ORjdPYk91anRpcTBIVEJGc3NWaXp6VmhyVE1NSGxadkxGWmNPQlhScG1aR2N4VEVxOUFNZGV6em04c2doSU44VER0R0Vtamh1THIyNjV6cW5lRjdmbE96dGRtWS1BMFdoaG1JdWM0Vk1HWUZ5Qk5zbThicEJSSTVWN0Y?oc=5",
+          "publishedAt": "2026-12-12T14:27:49.000Z"
         },
         {
           "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
-          "publishedAt": "2026-12-11T23:29:40.000Z"
+          "publishedAt": "2026-12-12T13:55:21.000Z"
         },
         {
           "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
-          "publishedAt": "2026-12-11T22:30:06.000Z"
+          "publishedAt": "2026-12-12T13:54:24.000Z"
         },
         {
-          "title": "Russia-Ukraine war: Is Trump’s “Holiday Ceasefire” for real?",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmJGd25ETHBGZ1NIWjhadUhkRnZLb3pYdFROclBvaVo4Z3hvRUliS3lGV1YzQnpScjQ5alcxY2VlX0gzckgzZ1BjdDd5OVRmQ3hQSEpDWmRMM0VaYlVZRHQ5dkpFajJLeHhxSzNDcmNfZTNzTjVqM1o1cGF5SXJSYkxhNzdoWFhrOHFYNTZvajRfOEIxMlE?oc=5",
-          "publishedAt": "2026-12-11T22:30:00.000Z"
+          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
+          "publishedAt": "2026-12-12T12:17:15.000Z"
         },
         {
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-11T22:21:56.000Z"
+          "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGFaT1ZHVzdlSjFsZWU1LTZMNUl3NFYtS3dnUFVjcHJQcDk2MkxNa2t2bG92SDl3Q2FDVDBrQVc0YnlxSFFyazBGeEw4VFFER1dlNlR0OEQwTHpZaTZwV1g0QTZzZUQ1d3pPbFBLaWp6VmRZZDlaYnVpdm9RYWFfck9KeWQ5WGFfOHJCUEVleGFhMXh1QlhuQm1EZWRSbWEtam1xY1JiSndUNVdQUUl0RVJNUHVzMjjSAbwBQVVfeXFMTjhnMnlILURhNzdXeVRTME9OMTRyXzdyeE5jd0R1aXpSYlNpbnRPOTg1c3hJYjFMQ0pBUnVzcnEtSzdiUjNpN2ZvX0FTQTllN0s5WEVTQ2xKaFFTZDZ4cDFXT2EzbDJyeV9qdzB5VDRsUndwTUtOM2h0UXljWG00UUF0WlF3SXFnTjBmMjdMS2FFU3FHc0lsVU93eUdpQmlMcVRQRm11SHhramdSY1FHMzVkT084U2c2N2xKR3Y?oc=5",
+          "publishedAt": "2026-12-12T11:00:48.000Z"
         },
         {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5",
-          "publishedAt": "2026-12-11T22:08:16.000Z"
+          "title": "Russia-Ukraine War Persists Despite Nearly Two Years Of U.S.-Led Talks",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcFB0a3dNaHp6eU55aTg3bGVmY08zb0FvdUR5YXdEU19Jam9hQk1iQU41OEc4TnMzd1REZDNVcHdYVnRvc2JaeUNjNV96S1hzQ3FTcTJnRG5wdDZQQnNoTl9yc3FGalFGd0FLelU1Q0FvWXZrTEwtZVR0allHSFhXOWx2TXZxUU9VbDRLcXBfbl9xQm5QbE5WdTZTTXNUN2xfeG1SVEs1TEdaZW1ZLUpHWFY1OFczMUE1UjR5YzVMSQ?oc=5",
+          "publishedAt": "2026-12-12T11:00:00.000Z"
         },
         {
-          "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjQtNG5UaW9SMFRteHNYVWhxalR6NVhJajhJanh3WF9mRV9sQ0pOSXZJSnpTaWZueU8wMWpYYWRoRFVxZlNXTE45eXBiUzJWa20zNWhIUkNkQlJiVHlVMlFWY2ktM0tVcWpsRmtMZGxZMkMxaEl4aHNyaE43VWxqdE8wWEFPRWMzdGp5cGZ1dW1iR1ZySG5HUEkybVJxVWE3WXQ4b3dENXpUUG13?oc=5",
-          "publishedAt": "2026-12-11T21:56:00.000Z"
+          "title": "Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55RFNlZkZ3WFljNTh2WTM4X1RmVlh0bktwY3lMUkFjWUQ3cE8wa1lwVjNYc3R2SGo2ZkZsaHVZY2Vzemp4R2dfZWI0R1ZHWk1pbWZnbGRB?oc=5",
+          "publishedAt": "2026-12-12T10:38:07.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-12T03:47:18.425985+00:00",
+      "asOf": "2026-12-12T18:59:58.562610+00:00",
       "date": "2026-12-12",
       "entries": [
         {

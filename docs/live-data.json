@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-13T07:59:19.207856+00:00",
+  "generatedAt": "2026-12-13T23:51:24.971489+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-13T07:59:18.288Z",
+      "asOf": "2026-12-13T23:51:16.819Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.9,
-          "wins": 59.8
+          "champion": 28.9,
+          "wins": 59.9
         },
         {
           "name": "Houston Rockets",
-          "champion": 12.1,
-          "wins": 56.6
+          "champion": 11.3,
+          "wins": 56.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 11.2,
-          "wins": 52.5
+          "champion": 11.1,
+          "wins": 53.2
         },
         {
           "name": "Miami Heat",
-          "champion": 8.5,
-          "wins": 52
+          "champion": 8.4,
+          "wins": 51.7
         },
         {
-          "name": "Detroit Pistons",
-          "champion": 5.1,
-          "wins": 49.1
+          "name": "Oklahoma City Thunder",
+          "champion": 5.4,
+          "wins": 48.2
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-13T07:59:15.843Z",
+      "asOf": "2026-12-13T23:51:14.629Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 13
+          "score": 10
         },
         {
           "name": "RUS / NATO",
-          "score": 77
+          "score": 76
         },
         {
           "name": "ISR / IRN",
-          "score": 69
+          "score": 59
         },
         {
           "name": "IND / PAK",
-          "score": 68
+          "score": 75
         },
         {
           "name": "CHN / TWN",
-          "score": 46
+          "score": 50
         },
         {
           "name": "CHN / JPN",
@@ -61,15 +61,15 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 74
+          "score": 62
         },
         {
           "name": "USA / VEN",
-          "score": 59
+          "score": 57
         },
         {
           "name": "GRC / TUR",
-          "score": 39
+          "score": 36
         },
         {
           "name": "RUS / UKR",
@@ -77,18 +77,18 @@
         },
         {
           "name": "USA / IRN",
-          "score": 81
+          "score": 68
         },
         {
           "name": "CHN / PHL",
-          "score": 39
+          "score": 47
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-13T07:59:16.766Z",
+      "asOf": "2026-12-13T23:51:14.821Z",
       "headline": {
-        "score": 6,
+        "score": 9,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 6,
+          "score": 9,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "2 mHz",
-              "s": 6
+              "v": "20 mHz",
+              "s": 9
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 35,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "57.3%",
-              "s": 35
+              "v": "8.7%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-13T07:59:19.191Z",
-      "down": 1,
-      "degraded": 2,
-      "ongoing": 71
+      "asOf": "2026-12-13T23:51:24.871Z",
+      "down": 2,
+      "degraded": 4,
+      "ongoing": 0
     },
     "science": {
-      "asOf": "2026-12-13T07:59:15.729Z",
+      "asOf": "2026-12-13T23:51:16.131Z",
       "count": 45,
       "items": [
         {
@@ -161,74 +161,66 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-13T07:59:16.853Z",
+      "asOf": "2026-12-13T23:51:16.134Z",
       "items": [
         {
-          "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-          "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-13T06:48:00.000Z"
+          "title": "Burnham will stay and call out Putin if he joins G20 via video",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xcXdXaU8tY1JfMVM0LW5qNXRKVUg0a1B0aWE4eU92LXZvWmx5ejFia3B2NXFaaGJENks1MW83V2xvU1g0QXZkcGxHb1FBWGREZkdqRU05TUVzQ00?oc=5",
+          "publishedAt": "2026-12-13T21:36:18.000Z"
         },
         {
-          "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
-          "publishedAt": "2026-12-13T04:19:00.000Z"
+          "title": "CEO of Russia's sanctioned sovereign wealth fund positive on Ukraine talks and Trump plan",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlJzY0xEcVpyTVl6YUdHSFNrbjRDWWZQekxoRDZOLXhra1JKTjB1aWxpVkRlRlRZV2VzbUFxc2hvUzdaVWlBQ3JxUVZsWFhzYWpsZkhvQTh2aVF3cXNqZFpJeVU3RFA4OE44OFRvVEpXTlZBYjBqTDY0bnJxVDdBYWNXTHJkYThCcmduc2ttdw?oc=5",
+          "publishedAt": "2026-12-13T21:00:50.000Z"
         },
         {
-          "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
-          "publishedAt": "2026-12-13T03:10:58.000Z"
+          "title": "Russia and Ukraine to Observe Holiday Ceasefire, Undertake Prisoner Exchange",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2dYTHhIbi1mcGcxZG5NbVl6cnJSb3kxakJTRXZZakNwYUlKR3ZLdVFwaTBpMEhxREhTNndHVkxxdkthZm1pZVVLcVotbXFOQnEwWThkUWY5S1VDaUw4LUp3OTJqaXNIMXNldmZGeFEyZzdvbExyazdnaE9ILWVzdW9hdHFWaVFfSUgzb1dtaw?oc=5",
+          "publishedAt": "2026-12-13T20:15:00.000Z"
         },
         {
-          "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wxY1BnN093ZURtSGhqY2RKZEFMRVlyWFhmS3JOa3VJcXZLU3hTRE0tOXpPbnZERWNONnk0d01CLVVzaFpZYW5pN29PRE9Zczc1NTQ0a3VqOElpeWp4NGlDZi1VVDBHSkVKdFhiODBWcGN4TG1YTGFnRXItNklwbzV5MUt3RVduYlIxNkxnZnAyNlYxVi1zME4zZ3IzZ2RUUHc?oc=5",
-          "publishedAt": "2026-12-13T02:20:00.000Z"
+          "title": "UK's Burnham vows to call out Putin over Ukraine at G20",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
+          "publishedAt": "2026-12-13T20:01:55.000Z"
         },
         {
-          "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQzFZQ0RmTGNlTTRHTWQzaEVYcGl2a0ZCZW5RcWdKeHVvdjFuMDhmbTF4MjNxbVdrdDRoYm01YUVRZVVGTXNfQ29oZDFaTDdKVUpicDFfdER2S2kxRkoxUFZCdWxDNm1vOVNQNFViRVZPVHp5UWhNNGVHcW1NVzFfcWk2MnIzYXFLYkRNbjFNUk1ZSVRDai1COW5QNlRMc201SHVSR0lwMjFhMTdlVkxlUHIzY1dMRk1jYjY1SjRiWFF3VlJ5YkFpLUs2WDcteUVCZHc?oc=5",
-          "publishedAt": "2026-12-12T20:45:50.000Z"
+          "title": "Burnham says he will try to confront Putin over video call at G20",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJzcm5LM2I1cWNsdm1FaF9uSTZvZVFPYmkzaXBPZ0UzNHhRU1VTanQyMU5CWlNFdjJtWHB4ZEs1cVk5ZjRzMEVCdVZ5Y2xLSGZ6bTZ3UzVzOThXek9ac2VUR09rNHJ5SVlFbDV0dXQ0T2gzYVlSelNITmh4T1RJRHRqVENvR3ZJb3R6Q1ZnVS1sV2hOUjVucjczR3B4SXFMck1saGhR?oc=5",
+          "publishedAt": "2026-12-13T20:01:00.000Z"
         },
         {
-          "title": "Trump says war in Ukraine needs to end, confident Putin will stop escalations",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
-          "publishedAt": "2026-12-12T20:18:37.000Z"
+          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+          "publishedAt": "2026-12-13T20:00:12.000Z"
         },
         {
-          "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXJkYUUxUVVkZFFIaHYtck9aQURHWmN3a0FMZnZNODA4REY5NTVVNzZJbTdsYUhFVjg0bEdZQ0dnbk51bVRQTklCcXdjWURpMDhlaTFYN3FSS0pTVEg0SDBQaHozMkU0enRVRWNjMmFzaVZMWFNDVTVzck5FdTZjeTFjZTBVZGc5bVRXS0dYakE0X28?oc=5",
-          "publishedAt": "2026-12-12T20:15:00.000Z"
+          "title": "Are altered allegiances affecting the Ukraine war?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+          "publishedAt": "2026-12-13T19:50:40.000Z"
         },
         {
-          "title": "Costa welcomes prospect of Christmas, New Year, Ukraine war ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUG5zOUdNeG94VkNfdWFleDdseUF4bzVPZkctYV9adE02azlBLUlCVmh3cnU2eDB4WVEyZnhtR09PUEw5ajFiRVJkN2dIdEtKRVh2QWs1Y3BCU1lhX2paaTl3SnhhUlBEMFBmRXpnUDVld0hhRk9tWUhVc01YWFhJSV9VaFpLeHBNNXJSMTM4d2hJQUE2RXpXaFFmWFBUMmpGWm14SXpB?oc=5",
-          "publishedAt": "2026-12-12T15:16:23.000Z"
+          "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
+          "publishedAt": "2026-12-13T17:21:53.000Z"
         },
         {
-          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
-          "publishedAt": "2026-12-12T12:17:15.000Z"
+          "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+          "publishedAt": "2026-12-13T17:18:34.000Z"
         },
         {
-          "title": "Trump wants Poland in the G20. Russia is standing in the way.",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjRSTmRHbFhLOEk3VWo1V1duRjhuUzIzNXRDRVlvUFpSNllZcTVUc2NzaXZRTFF2U1pkTmRlYmxZR2RWcE9Vd2tneTJ0TDN0Q05MZ3lEd3N5VUtxZmN3TGVvdE9wamE4SUpfZ0tUM242YkRpVUpMTF9USzNnczNBSDRpVWo1VUxPbVZIVlhkVDY0NXlqVlBj?oc=5",
-          "publishedAt": "2026-12-12T11:44:00.000Z"
+          "title": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXRpbGNyOTN0Y1VfYTdXa0JTMzFRdE92UXJDcS1lclFrZFhXekxyaExyUnE0MVBwZmJyRC12eVUyazlIQVItVDBmTDVWdjlnTHlQeDJsNF8zSWcyN0drblFGOFI5N3hnaGFkTnU0eHZYWWFndUlOeDVNRjdXN3lMUDg0Rjh3T3FCUTI4azBqY2I2Q05tVDhfN0NLVzVYUzBON2I1TWNDZlh3WWFCeUpuLTZqRzJjd3FhV3lz?oc=5",
+          "publishedAt": "2026-12-13T16:37:46.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-13T07:59:17.050921+00:00",
-      "date": "2026-12-13",
+      "asOf": "2026-12-13T23:51:16.316096+00:00",
+      "date": "2026-12-14",
       "entries": [
         {
-          "name": "ΑΧΕΠΑ",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
@@ -236,7 +228,7 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         }
       ],

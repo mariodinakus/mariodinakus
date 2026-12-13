@@ -4,11 +4,40 @@
 
 **ART · SCIENCE · DATA · TECHNOLOGY**
 
-Building interactive tools for a curious world.
+Independent research projects, formal mathematics and interactive tools for exploring science, culture and complex systems.
 
-[![Explore projects](https://img.shields.io/badge/EXPLORE-PROJECTS-2563eb?style=for-the-badge)](#featured-projects) [![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORIES-24292e?style=for-the-badge&logo=github)](https://github.com/mariodinakus?tab=repositories)
+[![Research](https://img.shields.io/badge/RESEARCH-AXIOM%20%26%20GENESIS-0f766e?style=for-the-badge)](#research--formal-verification) [![Explore projects](https://img.shields.io/badge/EXPLORE-PROJECTS-2563eb?style=for-the-badge)](#featured-projects) [![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORIES-24292e?style=for-the-badge&logo=github)](https://github.com/mariodinakus?tab=repositories)
 
 </div>
+
+## Research & formal verification
+
+Two flagship research projects exploring open problems through mathematical modelling, formal proofs and reproducible experiments.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/mariodinakus/AXIOM">AXIOM</a></h3>
+<p><strong>Formal mathematics · Physics · Economics · Life sciences</strong></p>
+<p><img src="https://img.shields.io/badge/Lean-4-2563eb?style=flat-square" alt="Lean 4" /> <img src="https://img.shields.io/badge/Mathlib-Formal%20proofs-475569?style=flat-square" alt="Mathlib" /> <img src="https://img.shields.io/badge/Research-Open-0f766e?style=flat-square" alt="Public research" /></p>
+<p>An AI-assisted research programme on open conjectures, mathematical physics and applied models in economics, biology and medicine.</p>
+<p><a href="https://github.com/mariodinakus/AXIOM">Repository</a> · <a href="https://github.com/mariodinakus/AXIOM/blob/main/RESEARCH.md">Research ledger</a> · <a href="https://github.com/mariodinakus/AXIOM/actions">Verification runs</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>QUANTUM GENESIS</h3>
+<p><strong>Foundations of physics · Emergent spacetime · Quantum gravity</strong></p>
+<p><img src="https://img.shields.io/badge/Lean-4-2563eb?style=flat-square" alt="Lean 4" /> <img src="https://img.shields.io/badge/Status-Research%20in%20progress-475569?style=flat-square" alt="Research in progress" /></p>
+<p>A theoretical research programme exploring the emergence of spatial dimensions and the mathematical foundations of physical reality.</p>
+<p><a href="https://github.com/mariodinakus/cortex-science-galaxy/tree/quantum-genesis-chatgpt-research">Research repository</a> · <em>Private access</em></p>
+
+</td>
+</tr>
+</table>
+
+**Research standard:** distinguish hypotheses, conditional results, draft proofs and independently checkable formal results. No open problem is presented as solved without adequate verification.
 
 ## Featured projects
 
@@ -113,7 +142,7 @@ Building interactive tools for a curious world.
 </tr>
 </table>
 
-## What I’m into
+## Interests & research areas
 
 - **Music, film, and literature.** Greek songwriting, hip-hop, and the ideas that connect works across different art forms. [Art Lab](https://art-lab-gules.vercel.app/)
 - **Physics and philosophy.** Black holes, cosmology, open questions in mathematics, consciousness, and thought experiments about free will. [LIMINAL](https://liminal-roan.vercel.app/) · [Cosmos Lab](https://cosmos-lab-v3.vercel.app/) · [CORTEX](https://cortex-science-galaxy.vercel.app/) · [SYNAPSE](https://synapse-pi-one-50.vercel.app/) · [Paradox](https://github.com/mariodinakus/paradox)

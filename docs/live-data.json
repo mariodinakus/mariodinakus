@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-12-13T23:51:24.971489+00:00",
+  "generatedAt": "2026-12-14T14:19:41.321008+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-13T23:51:16.819Z",
+      "asOf": "2026-12-14T14:19:33.486Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.9,
-          "wins": 59.9
+          "champion": 29.2,
+          "wins": 60.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.3,
-          "wins": 56.3
+          "champion": 11.1,
+          "wins": 55.5
         },
         {
           "name": "Boston Celtics",
-          "champion": 11.1,
-          "wins": 53.2
+          "champion": 11,
+          "wins": 52.9
         },
         {
           "name": "Miami Heat",
-          "champion": 8.4,
-          "wins": 51.7
+          "champion": 8.6,
+          "wins": 51.6
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 5.4,
+          "champion": 5.7,
           "wins": 48.2
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-13T23:51:14.629Z",
+      "asOf": "2026-12-14T14:19:31.105Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 10
+          "score": 12
         },
         {
           "name": "RUS / NATO",
-          "score": 76
+          "score": 83
         },
         {
           "name": "ISR / IRN",
-          "score": 59
+          "score": 60
         },
         {
           "name": "IND / PAK",
-          "score": 75
+          "score": 65
         },
         {
           "name": "CHN / TWN",
-          "score": 50
+          "score": 52
         },
         {
           "name": "CHN / JPN",
-          "score": 71
+          "score": 59
         },
         {
           "name": "KOR / PRK",
-          "score": 62
+          "score": 52
         },
         {
           "name": "USA / VEN",
-          "score": 57
+          "score": 41
         },
         {
           "name": "GRC / TUR",
-          "score": 36
+          "score": 23
         },
         {
           "name": "RUS / UKR",
-          "score": 70
-        },
-        {
-          "name": "USA / IRN",
           "score": 68
         },
         {
+          "name": "USA / IRN",
+          "score": 79
+        },
+        {
           "name": "CHN / PHL",
-          "score": 47
+          "score": 33
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-13T23:51:14.821Z",
+      "asOf": "2026-12-14T14:19:31.349Z",
       "headline": {
-        "score": 9,
+        "score": 8,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,127 +96,127 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 9,
+          "score": 8,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "20 mHz",
-              "s": 9
+              "v": "15 mHz",
+              "s": 8
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 34,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "8.7%",
-              "s": 0
+              "v": "56.9%",
+              "s": 34
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-13T23:51:24.871Z",
-      "down": 2,
-      "degraded": 4,
+      "asOf": "2026-12-14T14:19:41.284Z",
+      "down": 1,
+      "degraded": 5,
       "ongoing": 0
     },
     "science": {
-      "asOf": "2026-12-13T23:51:16.131Z",
+      "asOf": "2026-12-14T14:19:32.888Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.17341v1",
-          "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
-          "url": "https://arxiv.org/abs/2612.17341v1",
-          "published": "2026-12-10T18:59:51.000Z"
+          "id": "arxiv:2612.19036v1",
+          "title": "The Three Fates of the Proton in Minimal Unified Theories",
+          "url": "https://arxiv.org/abs/2612.19036v1",
+          "published": "2026-12-11T18:59:51.000Z"
         },
         {
-          "id": "arxiv:2612.17337v1",
-          "title": "Quantum dynamics of repeated Gutzwiller projection",
-          "url": "https://arxiv.org/abs/2612.17337v1",
-          "published": "2026-12-10T18:59:38.000Z"
+          "id": "arxiv:2612.19035v1",
+          "title": "Isolated $\\mathcal{N}=1$, $D=4$ Minkowski Vacua",
+          "url": "https://arxiv.org/abs/2612.19035v1",
+          "published": "2026-12-11T18:59:44.000Z"
         },
         {
-          "id": "arxiv:2612.17330v1",
-          "title": "Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory",
-          "url": "https://arxiv.org/abs/2612.17330v1",
-          "published": "2026-12-10T18:59:02.000Z"
+          "id": "arxiv:2612.19025v1",
+          "title": "Multifractality meets Quantum Designs",
+          "url": "https://arxiv.org/abs/2612.19025v1",
+          "published": "2026-12-11T18:58:08.000Z"
         },
         {
-          "id": "arxiv:2612.17328v1",
-          "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
-          "url": "https://arxiv.org/abs/2612.17328v1",
-          "published": "2026-12-10T18:58:52.000Z"
+          "id": "arxiv:2612.19024v1",
+          "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
+          "url": "https://arxiv.org/abs/2612.19024v1",
+          "published": "2026-12-11T18:57:56.000Z"
         },
         {
-          "id": "arxiv:2612.17327v1",
-          "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
-          "url": "https://arxiv.org/abs/2612.17327v1",
-          "published": "2026-12-10T18:58:48.000Z"
+          "id": "arxiv:2612.19020v1",
+          "title": "Landau model of the electroweak phase transition",
+          "url": "https://arxiv.org/abs/2612.19020v1",
+          "published": "2026-12-11T18:57:08.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-13T23:51:16.134Z",
+      "asOf": "2026-12-14T14:19:32.608Z",
       "items": [
         {
-          "title": "Burnham will stay and call out Putin if he joins G20 via video",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xcXdXaU8tY1JfMVM0LW5qNXRKVUg0a1B0aWE4eU92LXZvWmx5ejFia3B2NXFaaGJENks1MW83V2xvU1g0QXZkcGxHb1FBWGREZkdqRU05TUVzQ00?oc=5",
-          "publishedAt": "2026-12-13T21:36:18.000Z"
+          "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5",
+          "publishedAt": "2026-12-14T14:13:00.000Z"
         },
         {
-          "title": "CEO of Russia's sanctioned sovereign wealth fund positive on Ukraine talks and Trump plan",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlJzY0xEcVpyTVl6YUdHSFNrbjRDWWZQekxoRDZOLXhra1JKTjB1aWxpVkRlRlRZV2VzbUFxc2hvUzdaVWlBQ3JxUVZsWFhzYWpsZkhvQTh2aVF3cXNqZFpJeVU3RFA4OE44OFRvVEpXTlZBYjBqTDY0bnJxVDdBYWNXTHJkYThCcmduc2ttdw?oc=5",
-          "publishedAt": "2026-12-13T21:00:50.000Z"
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T14:11:36.000Z"
         },
         {
-          "title": "Russia and Ukraine to Observe Holiday Ceasefire, Undertake Prisoner Exchange",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2dYTHhIbi1mcGcxZG5NbVl6cnJSb3kxakJTRXZZakNwYUlKR3ZLdVFwaTBpMEhxREhTNndHVkxxdkthZm1pZVVLcVotbXFOQnEwWThkUWY5S1VDaUw4LUp3OTJqaXNIMXNldmZGeFEyZzdvbExyazdnaE9ILWVzdW9hdHFWaVFfSUgzb1dtaw?oc=5",
-          "publishedAt": "2026-12-13T20:15:00.000Z"
+          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
+          "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
+          "publishedAt": "2026-12-14T14:00:56.000Z"
         },
         {
-          "title": "UK's Burnham vows to call out Putin over Ukraine at G20",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
-          "publishedAt": "2026-12-13T20:01:55.000Z"
+          "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+          "publishedAt": "2026-12-14T13:57:56.000Z"
         },
         {
-          "title": "Burnham says he will try to confront Putin over video call at G20",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJzcm5LM2I1cWNsdm1FaF9uSTZvZVFPYmkzaXBPZ0UzNHhRU1VTanQyMU5CWlNFdjJtWHB4ZEs1cVk5ZjRzMEVCdVZ5Y2xLSGZ6bTZ3UzVzOThXek9ac2VUR09rNHJ5SVlFbDV0dXQ0T2gzYVlSelNITmh4T1RJRHRqVENvR3ZJb3R6Q1ZnVS1sV2hOUjVucjczR3B4SXFMck1saGhR?oc=5",
-          "publishedAt": "2026-12-13T20:01:00.000Z"
+          "title": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQblRaSmhZdjlJT1pZU2JpZ1pPMkM1b3ltZzhRNTE5V21Kdkgwa3VHSkk4eHpYaE1QWk5WbmhfY0lCOGtBVjBjRTBQUUpTSmpBYzVPb0ViYld2MGltZjJ1bE9OWHFNNlR5TWFKWDZMSFZjb3M5QlpxOFctQUZEQkFOc0YwNXY3ZUl4dzJmZTdydjZwMXd5a1Jmd19tai03QlFKS0FaMld1VDMzVHFHZkxVQXJBVi11QQ?oc=5",
+          "publishedAt": "2026-12-14T13:57:09.000Z"
         },
         {
-          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-          "publishedAt": "2026-12-13T20:00:12.000Z"
+          "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+          "publishedAt": "2026-12-14T13:56:19.000Z"
         },
         {
-          "title": "Are altered allegiances affecting the Ukraine war?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
-          "publishedAt": "2026-12-13T19:50:40.000Z"
+          "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUl5TGZRTmZkaDFDb3p3aXNmYjZPWC10TnRmR25vanQwVldrQTdnb0x4Wk5fYk8yLVFPLTEwN3J0dWNza0VDMWtTVjNFNFEyeTBPRy1USGltXzAtdmRpSzJoSHRILTBSaWpvTld1WVlVRzd4bFo5MFpMVmVoSG90eVFmTjhYZGZZSFh5RnIzUEljazY4Tm1hS2ktWEFoblNIRVo4RUkzR2ktMDYwZ1dOa1d1c0xKRUtqTnVz?oc=5",
+          "publishedAt": "2026-12-14T13:52:12.000Z"
         },
         {
-          "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-          "publishedAt": "2026-12-13T17:21:53.000Z"
+          "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+          "publishedAt": "2026-12-14T13:51:42.000Z"
         },
         {
-          "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-          "publishedAt": "2026-12-13T17:18:34.000Z"
+          "title": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnItSEVBaFJaOV9nZW1FazVPT2pic2RlT29vSlhsdGFsaUJhSUxidk10a1c2ZHFwV3FGSWdnU081aENlN1c2NzEyUHNKMU5URDBEb2RRY1V0OWZpb3hCM3dKS3M0TzFFRndQMVFMaHJCM2dJNHdtSTF2bUYzbXRLTHhzMzdjeEZsM2JkT3BxSzZrY3JEOEc5czhOTUlvYU5kbTRYbjlB0gGrAUFVX3lxTE05bFdSdDFMOVAzVTZ1MXR3aGI2NllXNTdib1N4RWN3QVN2NXhQNnZMb3cxQlU3amVkdS1OZTRsZ0Y2MnR3UjVYajUwTWRJVXl4TlpoY2l2cXJzTmtTWjFTdENIOVRkM1k4NnpEVFVTVExaamFhWjNZdHNXUDVWTW54VFJPbFdPSnJKSWwyaUJlaVp3c3pmN1NFRnNmZlBfaG1id0dXNDdkRUxLbw?oc=5",
+          "publishedAt": "2026-12-14T13:15:02.000Z"
         },
         {
-          "title": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXRpbGNyOTN0Y1VfYTdXa0JTMzFRdE92UXJDcS1lclFrZFhXekxyaExyUnE0MVBwZmJyRC12eVUyazlIQVItVDBmTDVWdjlnTHlQeDJsNF8zSWcyN0drblFGOFI5N3hnaGFkTnU0eHZYWWFndUlOeDVNRjdXN3lMUDg0Rjh3T3FCUTI4azBqY2I2Q05tVDhfN0NLVzVYUzBON2I1TWNDZlh3WWFCeUpuLTZqRzJjd3FhV3lz?oc=5",
-          "publishedAt": "2026-12-13T16:37:46.000Z"
+          "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
+          "publishedAt": "2026-12-14T13:05:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-13T23:51:16.316096+00:00",
+      "asOf": "2026-12-14T14:19:32.829222+00:00",
       "date": "2026-12-14",
       "entries": [
         {

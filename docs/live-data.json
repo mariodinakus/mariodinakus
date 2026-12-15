@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-12-14T14:19:41.321008+00:00",
+  "generatedAt": "2026-12-15T11:44:12.320231+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-14T14:19:33.486Z",
+      "asOf": "2026-12-15T11:44:10.882Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.2,
-          "wins": 60.2
-        },
-        {
-          "name": "Houston Rockets",
-          "champion": 11.1,
-          "wins": 55.5
+          "champion": 29.4,
+          "wins": 59.5
         },
         {
           "name": "Boston Celtics",
-          "champion": 11,
-          "wins": 52.9
+          "champion": 13.6,
+          "wins": 54.3
+        },
+        {
+          "name": "Houston Rockets",
+          "champion": 9.1,
+          "wins": 53.9
         },
         {
           "name": "Miami Heat",
-          "champion": 8.6,
-          "wins": 51.6
+          "champion": 8.2,
+          "wins": 51.9
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 5.7,
-          "wins": 48.2
+          "champion": 5.6,
+          "wins": 48
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-14T14:19:31.105Z",
+      "asOf": "2026-12-15T11:44:07.996Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 12
+          "score": null
         },
         {
           "name": "RUS / NATO",
-          "score": 83
+          "score": 67
         },
         {
           "name": "ISR / IRN",
-          "score": 60
+          "score": 66
         },
         {
           "name": "IND / PAK",
-          "score": 65
+          "score": 52
         },
         {
           "name": "CHN / TWN",
-          "score": 52
+          "score": 48
         },
         {
           "name": "CHN / JPN",
-          "score": 59
+          "score": 43
         },
         {
           "name": "KOR / PRK",
-          "score": 52
+          "score": 56
         },
         {
           "name": "USA / VEN",
-          "score": 41
+          "score": 37
         },
         {
           "name": "GRC / TUR",
-          "score": 23
+          "score": 39
         },
         {
           "name": "RUS / UKR",
-          "score": 68
+          "score": 52
         },
         {
           "name": "USA / IRN",
-          "score": 79
+          "score": 66
         },
         {
           "name": "CHN / PHL",
-          "score": 33
+          "score": 13
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-14T14:19:31.349Z",
+      "asOf": "2026-12-15T11:44:08.881Z",
       "headline": {
-        "score": 8,
+        "score": 11,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,139 +96,147 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 8,
+          "score": 11,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "15 mHz",
-              "s": 8
+              "v": "16 mHz",
+              "s": 11
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 34,
+          "score": 97,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "56.9%",
-              "s": 34
+              "v": "88.4%",
+              "s": 97
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-14T14:19:41.284Z",
+      "asOf": "2026-12-15T11:44:12.217Z",
       "down": 1,
-      "degraded": 5,
-      "ongoing": 0
+      "degraded": 4,
+      "ongoing": 6
     },
     "science": {
-      "asOf": "2026-12-14T14:19:32.888Z",
+      "asOf": "2026-12-15T11:44:07.839Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.19036v1",
-          "title": "The Three Fates of the Proton in Minimal Unified Theories",
-          "url": "https://arxiv.org/abs/2612.19036v1",
-          "published": "2026-12-11T18:59:51.000Z"
+          "id": "arxiv:2612.22961v1",
+          "title": "A composite worldsheet axion in holographic QCD",
+          "url": "https://arxiv.org/abs/2612.22961v1",
+          "published": "2026-12-14T18:59:43.000Z"
         },
         {
-          "id": "arxiv:2612.19035v1",
-          "title": "Isolated $\\mathcal{N}=1$, $D=4$ Minkowski Vacua",
-          "url": "https://arxiv.org/abs/2612.19035v1",
-          "published": "2026-12-11T18:59:44.000Z"
+          "id": "arxiv:2612.22958v1",
+          "title": "Hilbert space staggering for model non-Hermitian operators",
+          "url": "https://arxiv.org/abs/2612.22958v1",
+          "published": "2026-12-14T18:59:32.000Z"
         },
         {
-          "id": "arxiv:2612.19025v1",
-          "title": "Multifractality meets Quantum Designs",
-          "url": "https://arxiv.org/abs/2612.19025v1",
-          "published": "2026-12-11T18:58:08.000Z"
+          "id": "arxiv:2612.22957v1",
+          "title": "Giant three-point functions from supersymmetric D3-branes",
+          "url": "https://arxiv.org/abs/2612.22957v1",
+          "published": "2026-12-14T18:59:31.000Z"
         },
         {
-          "id": "arxiv:2612.19024v1",
-          "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
-          "url": "https://arxiv.org/abs/2612.19024v1",
-          "published": "2026-12-11T18:57:56.000Z"
+          "id": "arxiv:2612.22955v1",
+          "title": "How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols",
+          "url": "https://arxiv.org/abs/2612.22955v1",
+          "published": "2026-12-14T18:59:25.000Z"
         },
         {
-          "id": "arxiv:2612.19020v1",
-          "title": "Landau model of the electroweak phase transition",
-          "url": "https://arxiv.org/abs/2612.19020v1",
-          "published": "2026-12-11T18:57:08.000Z"
+          "id": "arxiv:2612.22950v1",
+          "title": "Non-Hermitian Percolation",
+          "url": "https://arxiv.org/abs/2612.22950v1",
+          "published": "2026-12-14T18:59:00.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-14T14:19:32.608Z",
+      "asOf": "2026-12-15T11:44:09.350Z",
       "items": [
         {
-          "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5",
-          "publishedAt": "2026-12-14T14:13:00.000Z"
+          "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T11:43:25.000Z"
         },
         {
-          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T14:11:36.000Z"
+          "title": "Burnham rejects Johnson’s claim of ‘catastrophic U-turn’ over Russia – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+          "publishedAt": "2026-12-15T11:38:32.000Z"
         },
         {
-          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
-          "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
-          "publishedAt": "2026-12-14T14:00:56.000Z"
+          "title": "EU sanctions bar Russia's flag and anthem at sports events",
+          "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-15T10:52:00.000Z"
         },
         {
-          "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
-          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-          "publishedAt": "2026-12-14T13:57:56.000Z"
+          "title": "Trump Tells European Leaders at G20 That Zelensky’s Radical Demands Are Blocking a Ukraine Peace Deal",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16UXJHMy1rQml2VG9ZMjl2MWxLWGhVSXAtUldDU2xpeEhGaUdSY25yVmhaOEdWUHFyZ3p1OGtJdEpjdTRnQXBzWDBlVQ?oc=5",
+          "publishedAt": "2026-12-15T10:51:23.000Z"
         },
         {
-          "title": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQblRaSmhZdjlJT1pZU2JpZ1pPMkM1b3ltZzhRNTE5V21Kdkgwa3VHSkk4eHpYaE1QWk5WbmhfY0lCOGtBVjBjRTBQUUpTSmpBYzVPb0ViYld2MGltZjJ1bE9OWHFNNlR5TWFKWDZMSFZjb3M5QlpxOFctQUZEQkFOc0YwNXY3ZUl4dzJmZTdydjZwMXd5a1Jmd19tai03QlFKS0FaMld1VDMzVHFHZkxVQXJBVi11QQ?oc=5",
-          "publishedAt": "2026-12-14T13:57:09.000Z"
-        },
-        {
-          "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions",
-          "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-          "publishedAt": "2026-12-14T13:56:19.000Z"
-        },
-        {
-          "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUl5TGZRTmZkaDFDb3p3aXNmYjZPWC10TnRmR25vanQwVldrQTdnb0x4Wk5fYk8yLVFPLTEwN3J0dWNza0VDMWtTVjNFNFEyeTBPRy1USGltXzAtdmRpSzJoSHRILTBSaWpvTld1WVlVRzd4bFo5MFpMVmVoSG90eVFmTjhYZGZZSFh5RnIzUEljazY4Tm1hS2ktWEFoblNIRVo4RUkzR2ktMDYwZ1dOa1d1c0xKRUtqTnVz?oc=5",
-          "publishedAt": "2026-12-14T13:52:12.000Z"
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
+          "publishedAt": "2026-12-15T10:24:52.000Z"
         },
         {
           "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-          "publishedAt": "2026-12-14T13:51:42.000Z"
+          "publishedAt": "2026-12-15T10:01:51.000Z"
         },
         {
-          "title": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnItSEVBaFJaOV9nZW1FazVPT2pic2RlT29vSlhsdGFsaUJhSUxidk10a1c2ZHFwV3FGSWdnU081aENlN1c2NzEyUHNKMU5URDBEb2RRY1V0OWZpb3hCM3dKS3M0TzFFRndQMVFMaHJCM2dJNHdtSTF2bUYzbXRLTHhzMzdjeEZsM2JkT3BxSzZrY3JEOEc5czhOTUlvYU5kbTRYbjlB0gGrAUFVX3lxTE05bFdSdDFMOVAzVTZ1MXR3aGI2NllXNTdib1N4RWN3QVN2NXhQNnZMb3cxQlU3amVkdS1OZTRsZ0Y2MnR3UjVYajUwTWRJVXl4TlpoY2l2cXJzTmtTWjFTdENIOVRkM1k4NnpEVFVTVExaamFhWjNZdHNXUDVWTW54VFJPbFdPSnJKSWwyaUJlaVp3c3pmN1NFRnNmZlBfaG1id0dXNDdkRUxLbw?oc=5",
-          "publishedAt": "2026-12-14T13:15:02.000Z"
+          "title": "Russia and Ukraine are set to exchange more than 3,400 prisoners of war",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUndNRGZRQzJkdGFqR00wMFZjMjhiRXVkZ2Z3c1RQV1FUbXhyZW1VYWswUkhiOU04N0J0RklzM0RRVzJWa3NYbWE3bzJZeXNMbDJOQXVkRDlGYVBYVmRnUnVlUVZnNUFqLXZwbUVvQThmMDNtZkhETlZ6anFzS3JBXzRjYk1kX0NPNEVSUDlrR19jdw?oc=5",
+          "publishedAt": "2026-12-15T09:53:53.000Z"
         },
         {
-          "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
-          "publishedAt": "2026-12-14T13:05:00.000Z"
+          "title": "Ukraine, Russia to hold largest-ever prisoner swap over next two days",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
+          "publishedAt": "2026-12-15T09:52:51.000Z"
+        },
+        {
+          "title": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+          "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
+          "publishedAt": "2026-12-15T09:38:50.000Z"
+        },
+        {
+          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjd1UXB6ZHVGMk54c0FXN0tFY1RyaWdaSHlfQVZSUlU4ODJ3NWVlbG1tLXFnWWNhWnNLQTRicmlnOGpYMlphU1M4d0FmNEEtY3lQUzJoTk42NjJWT19SVTNxYW1rUzFRY2Fzb3Q5MFBNSGNkSnNmN21LNnFUb20xNDFRel_SAYoBQVVfeXFMTkRzdHNGeEp5dEYwN0pvR0ZGSktMZUx1dFFTOWV3SkJSOE0yUnJvTnVRZFo4UVVmbHQ4ak1RbnJzLW96UnRBTlhRRGs0aDJ2V095c0JORmdLZW9ObHMtOHQyeTIxU2VFT29LLVY5QmVOXzBHMkdiYzdnazRKY2VkVEF5UllMcDVyRGV3?oc=5",
+          "publishedAt": "2026-12-15T09:33:45.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-14T14:19:32.829222+00:00",
-      "date": "2026-12-14",
+      "asOf": "2026-12-15T11:44:09.763229+00:00",
+      "date": "2026-12-15",
       "entries": [
+        {
+          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
+          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

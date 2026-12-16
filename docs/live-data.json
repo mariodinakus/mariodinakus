@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-16T16:08:04.299860+00:00",
+  "generatedAt": "2026-12-16T23:06:03.218703+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-16T16:07:56.578Z",
+      "asOf": "2026-12-16T23:06:03.193Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.7,
-          "wins": 60
+          "champion": 29.3,
+          "wins": 59.8
         },
         {
           "name": "Boston Celtics",
-          "champion": 14.3,
-          "wins": 54.4
+          "champion": 14.1,
+          "wins": 54.5
         },
         {
           "name": "Miami Heat",
-          "champion": 8.4,
-          "wins": 52.1
+          "champion": 8.5,
+          "wins": 51.9
         },
         {
           "name": "Houston Rockets",
@@ -27,105 +27,105 @@
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 5.9,
-          "wins": 48
+          "champion": 5.8,
+          "wins": 47.8
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-16T16:07:54.354Z",
+      "asOf": "2026-12-16T23:06:01.028Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 22
+          "score": 23
         },
         {
           "name": "RUS / NATO",
-          "score": 63
+          "score": 64
         },
         {
           "name": "ISR / IRN",
-          "score": 75
+          "score": 83
         },
         {
           "name": "IND / PAK",
-          "score": 71
+          "score": 68
         },
         {
           "name": "CHN / TWN",
-          "score": 42
+          "score": 40
         },
         {
           "name": "CHN / JPN",
-          "score": 33
+          "score": 35
         },
         {
           "name": "KOR / PRK",
-          "score": 72
+          "score": 71
         },
         {
           "name": "USA / VEN",
-          "score": 42
+          "score": 35
         },
         {
           "name": "GRC / TUR",
-          "score": 42
+          "score": 38
         },
         {
           "name": "RUS / UKR",
-          "score": 81
+          "score": 77
         },
         {
           "name": "USA / IRN",
-          "score": 69
+          "score": 68
         },
         {
           "name": "CHN / PHL",
-          "score": 17
+          "score": 14
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-16T16:07:54.447Z",
+      "asOf": "2026-12-16T23:06:02.123Z",
       "headline": {
-        "score": 10,
-        "system": "Μεγάλη Βρετανία",
+        "score": 13,
+        "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 9,
+          "score": 13,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-14 mHz",
-              "s": 9
+              "v": "-27 mHz",
+              "s": 13
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 67,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "73.3%",
-              "s": 67
+              "v": "14.5%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-16T16:08:04.290Z",
+      "asOf": "2026-12-16T23:06:00.987Z",
       "down": 1,
       "degraded": 4,
       "ongoing": 0
     },
     "science": {
-      "asOf": "2026-12-16T16:07:53.816Z",
+      "asOf": "2026-12-16T23:06:00.595Z",
       "count": 45,
       "items": [
         {
@@ -161,74 +161,78 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-16T16:07:55.090Z",
+      "asOf": "2026-12-16T23:06:02.020Z",
       "items": [
         {
-          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump",
-          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-          "publishedAt": "2026-12-16T15:43:40.000Z"
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEpXWmRpa01mdkdZS2VDNjFpU2RpamVCVjNSTXBYcEczS3BnaTdUdDdvN2FLTzFFeGxmaURkeVB2c0JDckJXTHhvcUhIREhSekM2Wjhjc3M3Mzg5a2RQQWtTOWdyMm8tQjNlLUEwNlNoOC1oRmRUVGV3bnc0VW5WMktpTEx4N05xTUJ5bHNPMndLSEFQMnF2ZFIxaWtIM3J1SzNSOENOQkFybnJkY1ZnX1BleUxQM2xEVTI0?oc=5",
+          "publishedAt": "2026-12-16T22:19:44.000Z"
         },
         {
-          "title": "US eyes immediate follow-up Russia-Ukraine peace talks",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3g5Zy1PQUJyNERDVHZ4VVkyTHotOE15M2F3YlY4NlFybFdBTVgyUU1idkZxN3BCSjBjV0tNdkhjYV9EeEJERzNVdkRNRWhOSFZaZ09UQUdIZUlJY01iVk9mNEhPdG9CdEc4MVFHLWpWN0pKLWlYNjA4VzhXU3QzcjhLYkdiWGtlREZDWC02NTl0aHdJMEdZV20zelZXS1Q4NVhXbQ?oc=5",
-          "publishedAt": "2026-12-16T15:37:41.000Z"
+          "title": "Latvian security guard jailed for spying for Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T22:15:30.000Z"
         },
         {
-          "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
-          "publishedAt": "2026-12-16T15:31:41.000Z"
+          "title": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5aYlJCZzJoWDhVQ2lhQmUxOWEyOUZiSHRObTZpUG1Mb0pmMm9mTWZZbjhpUGl6M0ljNS1LeDN2SDQ2anNZLXFaNm1ITzBZa1owUlJUS0hXdUN0NVB4UU9hUlVObXcwcVJlUmtlTVRPb2NPMjdYd0Jibnkyd2FmYlRBNnQ1SDRkRHJTd0kyR09vYzVfOEkzczRsWQ?oc=5",
+          "publishedAt": "2026-12-16T22:01:47.000Z"
         },
         {
-          "title": "Erdogan says Turkey in talks with Indonesia, Russia over defences that it aims to offload",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
-          "publishedAt": "2026-12-16T15:29:55.000Z"
+          "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUFUYm90bVR1bldSRmRTazJfSXhsUEhrX3ZvZVg2dExHMVZtOVBEZ0pYemJDcHdyR0UwYnY3R0pzSkk5bUE0Vll1Sm1zUmZNWnVLUE1tRFhJRUx1d09UQzYyc3VsdWRNbXctM1I4X0NnS2hfLUJfcS01T3NsWWNWV0d0V09vQmFDMU45U3pwR2otN0E3V2pYLXR2Y2xROUxFOVZ2anowdVA?oc=5",
+          "publishedAt": "2026-12-16T21:23:32.000Z"
         },
         {
-          "title": "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYm9zdTFzXzZudWNHc2loQnVWbk05enVWOUtCRWpmcmVzUDZUYjNGcUlRMncwUFFJdktHWkFNemJlZ1FZc0VVR3o1U0J2U0tjMWpkaVplVFdvT1NTRWF5WVNLQ1lhUVJ5YnVMR1I1LWNQZk1QNWg4SVg2b0dMTEN5SzJBMXh3LW9vMjFON1c2OFVuWW1yeVBqZHYyNW9GcXZvZzgw?oc=5",
-          "publishedAt": "2026-12-16T15:00:57.000Z"
+          "title": "Ukraine wants to boost mobilization despite war fatigue",
+          "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-16T20:36:00.000Z"
         },
         {
-          "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-          "publishedAt": "2026-12-16T14:57:55.000Z"
+          "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+          "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+          "publishedAt": "2026-12-16T20:21:28.000Z"
         },
         {
-          "title": "Russia and Ukraine swap hundreds more prisoners in biggest release overseen by US envoys",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
-          "publishedAt": "2026-12-16T14:49:00.000Z"
+          "title": "Excluded from G20, Zelenskyy turns to European allies in Brussels",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEN6X3d4YzlVb2JkdGVLTHltSmhWLVZwQm9vYjdxeS13SThuZVJqejlwRUFoNjNsNGQ3eFBIdkdQWG9RMWZoQ1FuVmNMMmNIMHViZHktZ3dwR0hjdEZzY0JfTXJ2WXA5X1JWLTJJR1pLcDBHdGUydVlhSE91N25wU3RaZ1hNbDRBY2lSSmhMZjBGRnItY1pZUHA3QngtVjJTT0E?oc=5",
+          "publishedAt": "2026-12-16T19:42:28.000Z"
         },
         {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-16T14:22:58.000Z"
+          "title": "Ukraine's Zelenskiy calls for efforts to support holiday ceasefires as step to peace",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGRzUU41clpGampQdGRYeU5PeXNpTzk5ZTd6WlFuOXJaUHhNakFpVDY0TDczb2E3SmNMVnlFX05SZjJpU2VKc2podXVqSnE1ZURUVkxYbFVSMU11QzZVN05pT3drbFRCWFZ1LWplN1NGRGJmZS13MmtQZTBwMTl5ZTRvSFNldG5ObzVNQkpfUmZ4dVQ5eld1MTh4UmEtTEtmSk9LNkFjWHVSWTN2a2J5MXJ3?oc=5",
+          "publishedAt": "2026-12-16T19:40:25.000Z"
         },
         {
-          "title": "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDFtbGRtUUdYbWQ0dld6aWpCRDVWRnUzVzJIaVd5ZjQtNTd0Ym9aemRkZFB5Z3JPTkozc2RBWExmdUdjLUpEaWlJdjJERGx6V2Y3WjJaWGhuOTZvbjZqMzRWY0wzOGdMNHd3c0NlVkRMS01IRnd2VUIybFE1WmtyVm1UeFdWTUk4Z094amRtZ3o0QWl2dVJZQ3JYbUVyLXJxVlljemFxd1lMTjhCNEtuMFk2cWcyVk0?oc=5",
-          "publishedAt": "2026-12-16T14:20:33.000Z"
+          "title": "Russia, Ukraine exchange more than 1,000 prisoners as US envoys observe",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSF9mSm9penBMUldyN2pYSVFReXVQbHdjUUx3Qml6cEVpa0RCYW44NlhiMmVGTlFveEhBSmk4YXZkVFRsZDF2UndScnRTbVI5dGdDNEg3Y3lCV29VYTdHTTI4Qkd0MUxpUjd4ejNoVlZ4eTNxNEZYWVV0QVphVUNqNTFlZ1FmeXVzS3d1eTVWQjA1c2laSGNXdTVrbmtvQU5fbHdtZ1o0T29RM0llZVpHUQ?oc=5",
+          "publishedAt": "2026-12-16T18:46:22.000Z"
         },
         {
-          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmlKTlUxVk5TY1VxY29kcnZrdDhocnc1NTFZcU90MVZxU3VPSVdiMXJxQ3FnU0hNTTJJcHV2ZzdKU1BGUk1FOF9HNWVYaW81dGMxeWxNN3NoblJZckNGTUZZV01HWGlqeE9OMlptTHNva25KOHUyUFN4QjRkOC0yd2poTUVuRVZfMTRDcHhqVVdUYUdFWUJQVUhjSFRjRHZJRWtEVWgwNUdCbkJKa3RFSjEzRXN2QdIBuwFBVV95cUxPVS1CSXYzUGpVbkhfZFhDU2M3WEJ4ZlNLLVVqVEp2eFV1a1ZweUwyRURDcUJrUWlUemJpSjRhZ0dRdVZWdkQ5NkZiVzNmR2dfLWNhSGNwR1EtcGNrVW1PNlh1U0l1V0lPaEQ5dGU1VTFHUHZ3dlUzY25IazZ0X3N0S1lScGQyRW1rN29qa3JWaWszZjU3d0JUU1packpjT1h4WnVnck03cVZ2VDhDemFvY1R0MjNiWlNnanA4?oc=5",
-          "publishedAt": "2026-12-16T14:09:07.000Z"
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSG9lMnpEeUxSb1NSVTJVbFdFMDRQb1FTWkQ5T0xNUDMyTWI1R2hWR2dkOGFsZnpiRFFwMnhKcFBJVjg0QVFUOFR3b0h1Wl91bVd0WEt2NVNpLVBWbG1wN1lXQWlIdmdkYzlVRDV1Z0x5V21RVTQ2V293Z3BUeXdZNXpTTmZCdnBTNlZ1T1VNdzUwN3JxcHFyZnl1TUtpRDJLdmZmREFpNWg1WXMtNk5YMDhCYmM5MFnSAbwBQVVfeXFMUEJnb1lWdW5pZXRheUVVTlVTNkx6Nzl5ZTJjUVhycjRLS28wMzdMdUxMbjhEZU05MFk2c0hTNWJOcU9zQ2owWXdrdmc2dHRQQWE1cjcwMHNFekp4bFFXVF9rWmJHQllJcVg2Ny1IczZKb0ZrS3VnczlNSmRVZlFHZUY2eXF3N3hUeFdzWGdfS3NoR1FoaUM3LTV2c2sxRmFRdkpQLVhlRTlwNU5DZS0xTld6Q3ZsbG1YLUJlOUc?oc=5",
+          "publishedAt": "2026-12-16T18:29:50.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-16T16:07:55.601297+00:00",
-      "date": "2026-12-16",
+      "asOf": "2026-12-16T23:06:02.207149+00:00",
+      "date": "2026-12-17",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Άγιος Δημήτριος",
+          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

@@ -1,131 +1,131 @@
 {
-  "generatedAt": "2026-12-16T05:16:49.033427+00:00",
+  "generatedAt": "2026-12-16T16:08:04.299860+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-16T05:16:42.538Z",
+      "asOf": "2026-12-16T16:07:56.578Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29,
-          "wins": 59.9
+          "champion": 28.7,
+          "wins": 60
         },
         {
           "name": "Boston Celtics",
-          "champion": 14.1,
-          "wins": 54.5
-        },
-        {
-          "name": "Houston Rockets",
-          "champion": 8.9,
-          "wins": 53.9
+          "champion": 14.3,
+          "wins": 54.4
         },
         {
           "name": "Miami Heat",
-          "champion": 8.3,
-          "wins": 51.9
+          "champion": 8.4,
+          "wins": 52.1
+        },
+        {
+          "name": "Houston Rockets",
+          "champion": 8.4,
+          "wins": 53.8
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 5.7,
+          "champion": 5.9,
           "wins": 48
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-16T05:16:39.204Z",
+      "asOf": "2026-12-16T16:07:54.354Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 18
+          "score": 22
         },
         {
           "name": "RUS / NATO",
-          "score": 62
-        },
-        {
-          "name": "ISR / IRN",
-          "score": 66
-        },
-        {
-          "name": "IND / PAK",
           "score": 63
         },
         {
-          "name": "CHN / TWN",
-          "score": 43
-        },
-        {
-          "name": "CHN / JPN",
-          "score": 44
-        },
-        {
-          "name": "KOR / PRK",
-          "score": 59
-        },
-        {
-          "name": "USA / VEN",
-          "score": 43
-        },
-        {
-          "name": "GRC / TUR",
-          "score": 39
-        },
-        {
-          "name": "RUS / UKR",
+          "name": "ISR / IRN",
           "score": 75
         },
         {
+          "name": "IND / PAK",
+          "score": 71
+        },
+        {
+          "name": "CHN / TWN",
+          "score": 42
+        },
+        {
+          "name": "CHN / JPN",
+          "score": 33
+        },
+        {
+          "name": "KOR / PRK",
+          "score": 72
+        },
+        {
+          "name": "USA / VEN",
+          "score": 42
+        },
+        {
+          "name": "GRC / TUR",
+          "score": 42
+        },
+        {
+          "name": "RUS / UKR",
+          "score": 81
+        },
+        {
           "name": "USA / IRN",
-          "score": 66
+          "score": 69
         },
         {
           "name": "CHN / PHL",
-          "score": 13
+          "score": 17
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-16T05:16:39.924Z",
+      "asOf": "2026-12-16T16:07:54.447Z",
       "headline": {
-        "score": 12,
-        "system": "Ηπειρωτική Ευρώπη",
+        "score": 10,
+        "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 12,
+          "score": 9,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "9 mHz",
-              "s": 12
+              "v": "-14 mHz",
+              "s": 9
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 20,
+          "score": 67,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "50%",
-              "s": 20
+              "v": "73.3%",
+              "s": 67
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-16T05:16:48.998Z",
+      "asOf": "2026-12-16T16:08:04.290Z",
       "down": 1,
-      "degraded": 5,
-      "ongoing": 43
+      "degraded": 4,
+      "ongoing": 0
     },
     "science": {
-      "asOf": "2026-12-16T05:16:38.836Z",
+      "asOf": "2026-12-16T16:07:53.816Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-16T05:16:40.377Z",
+      "asOf": "2026-12-16T16:07:55.090Z",
       "items": [
         {
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-16T04:49:00.000Z"
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump",
+          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+          "publishedAt": "2026-12-16T15:43:40.000Z"
         },
         {
-          "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
-          "publishedAt": "2026-12-16T04:30:58.000Z"
+          "title": "US eyes immediate follow-up Russia-Ukraine peace talks",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3g5Zy1PQUJyNERDVHZ4VVkyTHotOE15M2F3YlY4NlFybFdBTVgyUU1idkZxN3BCSjBjV0tNdkhjYV9EeEJERzNVdkRNRWhOSFZaZ09UQUdIZUlJY01iVk9mNEhPdG9CdEc4MVFHLWpWN0pKLWlYNjA4VzhXU3QzcjhLYkdiWGtlREZDWC02NTl0aHdJMEdZV20zelZXS1Q4NVhXbQ?oc=5",
+          "publishedAt": "2026-12-16T15:37:41.000Z"
         },
         {
-          "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-          "publishedAt": "2026-12-16T04:21:37.000Z"
+          "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
+          "publishedAt": "2026-12-16T15:31:41.000Z"
         },
         {
-          "title": "Rubio defends Russia engagement after photos show chat with Lavrov",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhMeGpsWXdCdkNUSFdzZnBITkRfeVFUbWpUeF9lb0tLQ2huMmVGOUZtQ2xGRWRiZ2FleUNhTTNpNVBIWlJsdTFkV3BqeEY0TlVJZmltOEhrZHV0Qld4d3NXSmlMaUMwaV9FcTN1UzZwN1FHelFfb3VvdWR3bG5UR3lfNjlDd0JRck1lQ05vUkVqZjdwMURXcVIyNHBDWTlhOXljNkw3eTVZNlVu?oc=5",
-          "publishedAt": "2026-12-16T03:43:30.000Z"
+          "title": "Erdogan says Turkey in talks with Indonesia, Russia over defences that it aims to offload",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+          "publishedAt": "2026-12-16T15:29:55.000Z"
         },
         {
-          "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
-          "publishedAt": "2026-12-16T03:29:19.000Z"
+          "title": "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYm9zdTFzXzZudWNHc2loQnVWbk05enVWOUtCRWpmcmVzUDZUYjNGcUlRMncwUFFJdktHWkFNemJlZ1FZc0VVR3o1U0J2U0tjMWpkaVplVFdvT1NTRWF5WVNLQ1lhUVJ5YnVMR1I1LWNQZk1QNWg4SVg2b0dMTEN5SzJBMXh3LW9vMjFON1c2OFVuWW1yeVBqZHYyNW9GcXZvZzgw?oc=5",
+          "publishedAt": "2026-12-16T15:00:57.000Z"
         },
         {
-          "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "publishedAt": "2026-12-16T02:59:30.000Z"
+          "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+          "publishedAt": "2026-12-16T14:57:55.000Z"
         },
         {
-          "title": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-          "publishedAt": "2026-12-16T02:35:52.000Z"
+          "title": "Russia and Ukraine swap hundreds more prisoners in biggest release overseen by US envoys",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
+          "publishedAt": "2026-12-16T14:49:00.000Z"
         },
         {
-          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-          "publishedAt": "2026-12-16T02:09:22.000Z"
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T14:22:58.000Z"
         },
         {
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-16T01:44:27.000Z"
+          "title": "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDFtbGRtUUdYbWQ0dld6aWpCRDVWRnUzVzJIaVd5ZjQtNTd0Ym9aemRkZFB5Z3JPTkozc2RBWExmdUdjLUpEaWlJdjJERGx6V2Y3WjJaWGhuOTZvbjZqMzRWY0wzOGdMNHd3c0NlVkRMS01IRnd2VUIybFE1WmtyVm1UeFdWTUk4Z094amRtZ3o0QWl2dVJZQ3JYbUVyLXJxVlljemFxd1lMTjhCNEtuMFk2cWcyVk0?oc=5",
+          "publishedAt": "2026-12-16T14:20:33.000Z"
         },
         {
-          "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
-          "publishedAt": "2026-12-16T01:37:00.000Z"
+          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmlKTlUxVk5TY1VxY29kcnZrdDhocnc1NTFZcU90MVZxU3VPSVdiMXJxQ3FnU0hNTTJJcHV2ZzdKU1BGUk1FOF9HNWVYaW81dGMxeWxNN3NoblJZckNGTUZZV01HWGlqeE9OMlptTHNva25KOHUyUFN4QjRkOC0yd2poTUVuRVZfMTRDcHhqVVdUYUdFWUJQVUhjSFRjRHZJRWtEVWgwNUdCbkJKa3RFSjEzRXN2QdIBuwFBVV95cUxPVS1CSXYzUGpVbkhfZFhDU2M3WEJ4ZlNLLVVqVEp2eFV1a1ZweUwyRURDcUJrUWlUemJpSjRhZ0dRdVZWdkQ5NkZiVzNmR2dfLWNhSGNwR1EtcGNrVW1PNlh1U0l1V0lPaEQ5dGU1VTFHUHZ3dlUzY25IazZ0X3N0S1lScGQyRW1rN29qa3JWaWszZjU3d0JUU1packpjT1h4WnVnck03cVZ2VDhDemFvY1R0MjNiWlNnanA4?oc=5",
+          "publishedAt": "2026-12-16T14:09:07.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-16T05:16:40.645525+00:00",
+      "asOf": "2026-12-16T16:07:55.601297+00:00",
       "date": "2026-12-16",
       "entries": [
         {

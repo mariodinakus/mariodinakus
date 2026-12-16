@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-15T11:44:12.320231+00:00",
+  "generatedAt": "2026-12-16T05:16:49.033427+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-15T11:44:10.882Z",
+      "asOf": "2026-12-16T05:16:42.538Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.4,
-          "wins": 59.5
+          "champion": 29,
+          "wins": 59.9
         },
         {
           "name": "Boston Celtics",
-          "champion": 13.6,
-          "wins": 54.3
+          "champion": 14.1,
+          "wins": 54.5
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.1,
+          "champion": 8.9,
           "wins": 53.9
         },
         {
           "name": "Miami Heat",
-          "champion": 8.2,
+          "champion": 8.3,
           "wins": 51.9
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 5.6,
+          "champion": 5.7,
           "wins": 48
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-15T11:44:07.996Z",
+      "asOf": "2026-12-16T05:16:39.204Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": null
+          "score": 18
         },
         {
           "name": "RUS / NATO",
-          "score": 67
+          "score": 62
         },
         {
           "name": "ISR / IRN",
@@ -49,23 +49,23 @@
         },
         {
           "name": "IND / PAK",
-          "score": 52
+          "score": 63
         },
         {
           "name": "CHN / TWN",
-          "score": 48
-        },
-        {
-          "name": "CHN / JPN",
           "score": 43
         },
         {
+          "name": "CHN / JPN",
+          "score": 44
+        },
+        {
           "name": "KOR / PRK",
-          "score": 56
+          "score": 59
         },
         {
           "name": "USA / VEN",
-          "score": 37
+          "score": 43
         },
         {
           "name": "GRC / TUR",
@@ -73,7 +73,7 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 52
+          "score": 75
         },
         {
           "name": "USA / IRN",
@@ -86,9 +86,9 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-15T11:44:08.881Z",
+      "asOf": "2026-12-16T05:16:39.924Z",
       "headline": {
-        "score": 11,
+        "score": 12,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,135 +96,131 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 11,
+          "score": 12,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "16 mHz",
-              "s": 11
+              "v": "9 mHz",
+              "s": 12
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 97,
+          "score": 20,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "88.4%",
-              "s": 97
+              "v": "50%",
+              "s": 20
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-15T11:44:12.217Z",
+      "asOf": "2026-12-16T05:16:48.998Z",
       "down": 1,
-      "degraded": 4,
-      "ongoing": 6
+      "degraded": 5,
+      "ongoing": 43
     },
     "science": {
-      "asOf": "2026-12-15T11:44:07.839Z",
+      "asOf": "2026-12-16T05:16:38.836Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.22961v1",
-          "title": "A composite worldsheet axion in holographic QCD",
-          "url": "https://arxiv.org/abs/2612.22961v1",
-          "published": "2026-12-14T18:59:43.000Z"
+          "id": "arxiv:2612.25150v1",
+          "title": "Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit",
+          "url": "https://arxiv.org/abs/2612.25150v1",
+          "published": "2026-12-15T18:59:58.000Z"
         },
         {
-          "id": "arxiv:2612.22958v1",
-          "title": "Hilbert space staggering for model non-Hermitian operators",
-          "url": "https://arxiv.org/abs/2612.22958v1",
-          "published": "2026-12-14T18:59:32.000Z"
+          "id": "arxiv:2612.25146v1",
+          "title": "Shockwaves in type IIB warped compactifications and graviton mediated amplitudes",
+          "url": "https://arxiv.org/abs/2612.25146v1",
+          "published": "2026-12-15T18:59:22.000Z"
         },
         {
-          "id": "arxiv:2612.22957v1",
-          "title": "Giant three-point functions from supersymmetric D3-branes",
-          "url": "https://arxiv.org/abs/2612.22957v1",
-          "published": "2026-12-14T18:59:31.000Z"
+          "id": "arxiv:2612.25143v1",
+          "title": "A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy",
+          "url": "https://arxiv.org/abs/2612.25143v1",
+          "published": "2026-12-15T18:58:56.000Z"
         },
         {
-          "id": "arxiv:2612.22955v1",
-          "title": "How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols",
-          "url": "https://arxiv.org/abs/2612.22955v1",
-          "published": "2026-12-14T18:59:25.000Z"
+          "id": "arxiv:2612.25138v1",
+          "title": "Classical Verification of Quantum Computation without Structure",
+          "url": "https://arxiv.org/abs/2612.25138v1",
+          "published": "2026-12-15T18:58:09.000Z"
         },
         {
-          "id": "arxiv:2612.22950v1",
-          "title": "Non-Hermitian Percolation",
-          "url": "https://arxiv.org/abs/2612.22950v1",
-          "published": "2026-12-14T18:59:00.000Z"
+          "id": "arxiv:2612.25129v1",
+          "title": "Single-valued iterated K3 integrals and double-copy of spectra in lower-dimensional Fishnet Theories",
+          "url": "https://arxiv.org/abs/2612.25129v1",
+          "published": "2026-12-15T18:56:24.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-15T11:44:09.350Z",
+      "asOf": "2026-12-16T05:16:40.377Z",
       "items": [
         {
-          "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T11:43:25.000Z"
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T04:49:00.000Z"
         },
         {
-          "title": "Burnham rejects Johnson’s claim of ‘catastrophic U-turn’ over Russia – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "publishedAt": "2026-12-15T11:38:32.000Z"
+          "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
+          "publishedAt": "2026-12-16T04:30:58.000Z"
         },
         {
-          "title": "EU sanctions bar Russia's flag and anthem at sports events",
-          "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-15T10:52:00.000Z"
+          "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+          "publishedAt": "2026-12-16T04:21:37.000Z"
         },
         {
-          "title": "Trump Tells European Leaders at G20 That Zelensky’s Radical Demands Are Blocking a Ukraine Peace Deal",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16UXJHMy1rQml2VG9ZMjl2MWxLWGhVSXAtUldDU2xpeEhGaUdSY25yVmhaOEdWUHFyZ3p1OGtJdEpjdTRnQXBzWDBlVQ?oc=5",
-          "publishedAt": "2026-12-15T10:51:23.000Z"
+          "title": "Rubio defends Russia engagement after photos show chat with Lavrov",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhMeGpsWXdCdkNUSFdzZnBITkRfeVFUbWpUeF9lb0tLQ2huMmVGOUZtQ2xGRWRiZ2FleUNhTTNpNVBIWlJsdTFkV3BqeEY0TlVJZmltOEhrZHV0Qld4d3NXSmlMaUMwaV9FcTN1UzZwN1FHelFfb3VvdWR3bG5UR3lfNjlDd0JRck1lQ05vUkVqZjdwMURXcVIyNHBDWTlhOXljNkw3eTVZNlVu?oc=5",
+          "publishedAt": "2026-12-16T03:43:30.000Z"
         },
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
-          "publishedAt": "2026-12-15T10:24:52.000Z"
+          "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
+          "publishedAt": "2026-12-16T03:29:19.000Z"
         },
         {
-          "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-          "publishedAt": "2026-12-15T10:01:51.000Z"
+          "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "publishedAt": "2026-12-16T02:59:30.000Z"
         },
         {
-          "title": "Russia and Ukraine are set to exchange more than 3,400 prisoners of war",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUndNRGZRQzJkdGFqR00wMFZjMjhiRXVkZ2Z3c1RQV1FUbXhyZW1VYWswUkhiOU04N0J0RklzM0RRVzJWa3NYbWE3bzJZeXNMbDJOQXVkRDlGYVBYVmRnUnVlUVZnNUFqLXZwbUVvQThmMDNtZkhETlZ6anFzS3JBXzRjYk1kX0NPNEVSUDlrR19jdw?oc=5",
-          "publishedAt": "2026-12-15T09:53:53.000Z"
+          "title": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+          "publishedAt": "2026-12-16T02:35:52.000Z"
         },
         {
-          "title": "Ukraine, Russia to hold largest-ever prisoner swap over next two days",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
-          "publishedAt": "2026-12-15T09:52:51.000Z"
+          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+          "publishedAt": "2026-12-16T02:09:22.000Z"
         },
         {
-          "title": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
-          "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
-          "publishedAt": "2026-12-15T09:38:50.000Z"
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-16T01:44:27.000Z"
         },
         {
-          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjd1UXB6ZHVGMk54c0FXN0tFY1RyaWdaSHlfQVZSUlU4ODJ3NWVlbG1tLXFnWWNhWnNLQTRicmlnOGpYMlphU1M4d0FmNEEtY3lQUzJoTk42NjJWT19SVTNxYW1rUzFRY2Fzb3Q5MFBNSGNkSnNmN21LNnFUb20xNDFRel_SAYoBQVVfeXFMTkRzdHNGeEp5dEYwN0pvR0ZGSktMZUx1dFFTOWV3SkJSOE0yUnJvTnVRZFo4UVVmbHQ4ak1RbnJzLW96UnRBTlhRRGs0aDJ2V095c0JORmdLZW9ObHMtOHQyeTIxU2VFT29LLVY5QmVOXzBHMkdiYzdnazRKY2VkVEF5UllMcDVyRGV3?oc=5",
-          "publishedAt": "2026-12-15T09:33:45.000Z"
+          "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
+          "publishedAt": "2026-12-16T01:37:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-15T11:44:09.763229+00:00",
-      "date": "2026-12-15",
+      "asOf": "2026-12-16T05:16:40.645525+00:00",
+      "date": "2026-12-16",
       "entries": [
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
@@ -232,11 +228,7 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
+          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

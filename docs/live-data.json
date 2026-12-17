@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-17T10:36:48.158859+00:00",
+  "generatedAt": "2026-12-17T16:57:40.344668+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-17T10:36:48.115Z",
+      "asOf": "2026-12-17T16:57:40.325Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.4,
-          "wins": 60.6
+          "champion": 28.3,
+          "wins": 60.5
         },
         {
           "name": "Boston Celtics",
-          "champion": 15.4,
-          "wins": 55
+          "champion": 17.5,
+          "wins": 55.3
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.6,
-          "wins": 54.4
+          "champion": 9.8,
+          "wins": 54.9
         },
         {
           "name": "Miami Heat",
           "champion": 7.2,
-          "wins": 51.1
+          "wins": 51
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 5.9,
-          "wins": 48.3
+          "champion": 6.1,
+          "wins": 48.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-17T10:36:45.786Z",
+      "asOf": "2026-12-17T16:57:37.932Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 22
+          "score": 28
         },
         {
           "name": "RUS / NATO",
-          "score": 66
+          "score": 68
         },
         {
           "name": "ISR / IRN",
-          "score": 80
+          "score": 73
         },
         {
           "name": "IND / PAK",
-          "score": 62
+          "score": 71
         },
         {
           "name": "CHN / TWN",
-          "score": 33
+          "score": 35
         },
         {
           "name": "CHN / JPN",
-          "score": 30
+          "score": 29
         },
         {
           "name": "KOR / PRK",
-          "score": 72
+          "score": 74
         },
         {
           "name": "USA / VEN",
-          "score": 36
+          "score": 33
         },
         {
           "name": "GRC / TUR",
@@ -73,11 +73,11 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 73
+          "score": 70
         },
         {
           "name": "USA / IRN",
-          "score": 70
+          "score": 68
         },
         {
           "name": "CHN / PHL",
@@ -86,46 +86,29 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-17T10:36:47.406Z",
+      "asOf": "2026-12-17T16:57:37.873Z",
       "headline": {
-        "score": 6,
-        "system": "Ηπειρωτική Ευρώπη",
+        "score": 10,
+        "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 6,
-          "components": [
-            {
-              "k": "Απόκλιση συχνότητας",
-              "v": "2 mHz",
-              "s": 6
-            }
-          ]
-        },
-        {
-          "name": "Ελλάδα",
-          "score": 50,
-          "components": [
-            {
-              "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "65.2%",
-              "s": 50
-            }
-          ]
+          "score": null,
+          "components": []
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-17T10:36:45.745Z",
+      "asOf": "2026-12-17T16:57:37.796Z",
       "down": 1,
       "degraded": 4,
       "ongoing": 10
     },
     "science": {
-      "asOf": "2026-12-17T10:36:45.372Z",
+      "asOf": "2026-12-17T16:57:37.545Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +144,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-17T10:36:46.666Z",
+      "asOf": "2026-12-17T16:57:38.826Z",
       "items": [
         {
-          "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels",
+          "title": "Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzgwQmtqZDNXazNHOVNBZERrYnNxWkt2cmh6cVBpSHhaZWdxZjN3TXNUSVBwZWtJLUs0YklMQ0pkUTVpSUotODNrNE9PRHVualZlVTBwOVptazJ6a0QweGs0ZTktcnotTWtxRnpiQ1Z3RWR6Ri1IbDBKNUZUWER2d2NRVlFvSk04a2JBTExiaEk4NkFoLVNDag?oc=5",
+          "publishedAt": "2026-12-17T16:29:39.000Z"
+        },
+        {
+          "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+          "publishedAt": "2026-12-17T15:45:01.000Z"
+        },
+        {
+          "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
+          "url": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-17T15:24:00.000Z"
+        },
+        {
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17T14:55:05.000Z"
+        },
+        {
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "publishedAt": "2026-12-17T10:34:18.000Z"
+          "publishedAt": "2026-12-17T14:54:44.000Z"
         },
         {
-          "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-          "publishedAt": "2026-12-17T08:50:43.000Z"
+          "title": "Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-17T14:00:00.000Z"
         },
         {
-          "title": "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2xJWE1VZk05SzBpTERXVHRDbVM1MXJPdHR4VGFKWHlvT2VfV0tKRGFJaG5tdWMtb01mSjgza1RFdDNDVVd1czJqZGhHOUtXY3VBaWxad2U2emUzOV9LeUlMM0d5MTFQeEh6cENJV3NzYjVqVWszNF94bVV3T1ZpTFpNYWhZUmNGX3dHc2xEQjhXR2M5VDRSOTlYcENpWHo4RldGX1c2UQ?oc=5",
-          "publishedAt": "2026-12-17T07:01:48.000Z"
+          "title": "Another Russian Demand to Stymie the Peace Process?",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMUo2S2JlQ2s3V0E5YTY0aFdLY25pVjBXSm5DelZFM1ZtYXVBV1E5dkNkRXF3UHpoT0ZyMUZ3UExkTDUxaGxsMUlPRUloWnJJeTNubzE5Szc2U2JnZ1R6R3JkSkowaHBQeW5LdGRxMTFMTlY5TXBEOFNLcGs?oc=5",
+          "publishedAt": "2026-12-17T13:54:47.000Z"
         },
         {
-          "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-          "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-          "publishedAt": "2026-12-17T07:00:07.000Z"
+          "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2ZpWlA1cDVRUENiZEczcjZDUU9BaTM2eHRCMzlLbFlPLW1qQUljTlRMdjBCb2xFck95ODkzcmppaThPV2lXd2hsV05mVHRYOVhYbFJ4OWlud3g1bFpfZVplTUdueXh0a09uZ0s0bnE5cFBKSU82V1R4ZnA5X2QtSXdpWWlvVWxoaERUeG1fVWJ3TU94aHRqaW1Dc1RRcXcwSTd5d0JR?oc=5",
+          "publishedAt": "2026-12-17T13:47:00.000Z"
         },
         {
-          "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
-          "publishedAt": "2026-12-17T05:13:55.000Z"
+          "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDdlY2RNRS0zcUFWT29XR0h4eFRuOHNFNDkwbTJKQTJlaktONFJ6b29nU3lZT0l1NXRhekF6Nms1OWxKWTA2bDlBTW5yV0d4b3FpdTlyYjV1VDlrMFZpbVdnRnp2dUdPX0xIV095LXBkS2NuODg3S2dteXFud2V0anZwVWI5ZXE3SFlfVVRiN0pSU3ZtRzVFRTlubmNLdHl3VWM5czR4SlJEWGk4OEHSAbMBQVVfeXFMTzZoQmhucEJVbXkzZ0lmZDBrRnkxaUs1Y3ZkWVYxR0lsRU00OGc2Y3l6SjlaaDZUV1RvWHExY0R1bzBKWkVaZTRxbjJ5SkY1ejR2S2pac1ZONHFpUFk3M1dmNEhPUTc2THVlX2xKUTNDQzhkaW1Na1h6NDZBTW8tem9RNm9hYnVHaU5JN2ZpZHg1LWoxZ2Nra001NEZ2emhqa2FwY0t1NDVJWnVCeFJLSFExcG8?oc=5",
+          "publishedAt": "2026-12-17T12:33:53.000Z"
         },
         {
-          "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXJkTUctLUpDZzN1VEo0eDRNVTVFSkh3SjItRHpFS1lEZHBtMUhIa0RqMVNhQVRvRXoyZFJSbE81Sm5ZQ0F4cU5ab1k2QXE5WkNmczJjTGlXemR0dDRicEJzeGM0MzlDMFBMcnNMdXNiN1MwVFluWjE2V2FOVlNiZk90UG53ME5sYktQR19VeWhlM2pNNWlBVnNLQUw0QmtvYjlMd0o3TEd4WHBOSExIYWszNUtsWlVpVHlvdU12VnAwVHpsWGpYZTZ1S2g5XzNrVEs2VEhzWV9UdTg?oc=5",
-          "publishedAt": "2026-12-17T04:18:00.000Z"
-        },
-        {
-          "title": "Russian Offensive Campaign Assessment, December 16, 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEUyRkx1d0RNUHpDYU5PcFJRMTViWDJxRW4zeFp5MjVjWl9yQ1A3S1BQNHNYWDBKRkluWmVXWmdlUHpUdjFlbVBKd1VSTklNbUpQMkYyZmZYcUdQQTl3VUh4Snc1TkE0R0JwWlBiRzgydnRJTWVMdW9QcmpkQS12ZkJUcDNCYU1VYXQ3TXotWXhMVGpENXktV3loS3lHWlJuVkE4aGZQbHR4NGtK?oc=5",
-          "publishedAt": "2026-12-17T03:30:35.000Z"
-        },
-        {
-          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17T00:59:09.000Z"
-        },
-        {
-          "title": "EU leaders agree Ukraine can take further step in membership bid",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLUpMd0gxcFdLTDNHTDlub01LeWd4ck80QVQ1UFRLVlloVHl1enZ3R0U2cjlUQmFlNEZEbFczLXM4dWtGb3J1cFJCVXVOVks5ZzdDWmtiZ3RrdF9IbGl2UWlJbnQ4cDV2NnYzTDhGcVlpT3Z5TmF0cUVJbFd0SEtnWUM2ZmJSdEVvWW91clR0SUlYczQ3dGNLeHV1SkhBUENNaGdQR1lR?oc=5",
-          "publishedAt": "2026-12-17T00:31:43.000Z"
-        },
-        {
-          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17T00:30:57.000Z"
+          "title": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\"",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
+          "publishedAt": "2026-12-17T11:30:09.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-17T10:36:47.075022+00:00",
+      "asOf": "2026-12-17T16:57:39.048520+00:00",
       "date": "2026-12-17",
       "entries": [
         {

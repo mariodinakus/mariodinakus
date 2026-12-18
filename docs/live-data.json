@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-18T06:41:31.294319+00:00",
+  "generatedAt": "2026-12-18T13:27:02.626477+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-18T06:41:31.193Z",
+      "asOf": "2026-12-18T13:27:02.566Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.6,
+          "champion": 29.2,
           "wins": 60.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 16.7,
+          "champion": 16.3,
           "wins": 55.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 10,
+          "champion": 9.9,
           "wins": 54.9
         },
         {
           "name": "Miami Heat",
-          "champion": 7.4,
-          "wins": 50.9
+          "champion": 6.9,
+          "wins": 51
         },
         {
-          "name": "Los Angeles Lakers",
-          "champion": 5.8,
-          "wins": 53.2
+          "name": "Oklahoma City Thunder",
+          "champion": 6.4,
+          "wins": 48.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-18T06:41:28.962Z",
+      "asOf": "2026-12-18T13:27:00.305Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 32
+          "score": 33
         },
         {
           "name": "RUS / NATO",
-          "score": 75
+          "score": 82
         },
         {
           "name": "ISR / IRN",
-          "score": 65
+          "score": 67
         },
         {
           "name": "IND / PAK",
-          "score": 65
+          "score": 68
         },
         {
           "name": "CHN / TWN",
-          "score": 32
+          "score": 36
         },
         {
           "name": "CHN / JPN",
-          "score": null
+          "score": 38
         },
         {
           "name": "KOR / PRK",
@@ -65,28 +65,28 @@
         },
         {
           "name": "USA / VEN",
-          "score": 53
+          "score": 60
         },
         {
           "name": "GRC / TUR",
-          "score": 50
+          "score": null
         },
         {
           "name": "RUS / UKR",
-          "score": 74
+          "score": 86
         },
         {
           "name": "USA / IRN",
-          "score": 62
+          "score": 63
         },
         {
           "name": "CHN / PHL",
-          "score": 21
+          "score": 20
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-18T06:41:29.325Z",
+      "asOf": "2026-12-18T13:27:02.371Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 12,
+          "score": 8,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-18 mHz",
-              "s": 12
+              "v": "-16 mHz",
+              "s": 8
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 0,
+          "score": 48,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "13.5%",
-              "s": 0
+              "v": "64%",
+              "s": 48
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-18T06:41:28.958Z",
+      "asOf": "2026-12-18T13:27:00.251Z",
       "down": 1,
-      "degraded": 3,
+      "degraded": 4,
       "ongoing": 9
     },
     "science": {
-      "asOf": "2026-12-18T06:41:28.747Z",
+      "asOf": "2026-12-18T13:26:59.925Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-18T06:41:30.314Z",
+      "asOf": "2026-12-18T13:27:01.338Z",
       "items": [
         {
-          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-          "publishedAt": "2026-12-18T05:00:03.000Z"
+          "title": "State Dept. to VOA: US pushing ahead on European security framework, Russia-Ukraine peace talks after G20 differences on ending war",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVdmMV84T2laUk1STk1wZkZEcm1YelYyZ2RDYnBoUlA5R2tMX2ZqaUVNWFZsODdDMUdHeDBtcjVsbzlyWGk3T2lYdW10UTVRSmg0TVNZcjZuNFpoSmlzNmVjaGtNWmhNeTI5VVdxZ3gxQUZVQm9GVUNSS0F3NWZNYUM4bUwyajRzTjdYMU5QT25XOFNvSGMwZDNuWE8weENFS2ZHdVlMVVQ3VkswUzllVjBJM3RfSlExc1Zkd195eWRRS0hoeEFiRXZwc1NtS3JTYzRWbW1UR0Z2Y05sT3VHQk9sajV2bWYzZ2xXRGJEVXpJUDhlV3pEekNRUdIB_gFBVV95cUxQM0RHR3NVS2tKTk9TdVZ4S2dPNEI0dzFVc3I5MzdvSW5HNGV0RE0wVzd5VFpVWk9NTnN5aGpoaWNSdHhHMEY1Y0daUzRkWXQyQ1ZJSldIVFl2ZXZvYUlKcHlWUWhmZ0NRZVZ0UjFlTUc3MlZqUjV4TVNHTW9TUDBybWI1amVubXd3TF82YVA2WHY3aEpCNWJwUVF4T013Zk9saE1YblpRSk9FOVA3NGR4YjlfNjRSYjZPd0haRnhlR2VMcWR2NmZBQ0U1NzRWcVhGUVRMM1lTSkNvYjc4WFAzY3VvTE1fcjdyZkRadjV5dTJ4Y0ZoQ0RrSEM3WDY2UQ?oc=5",
+          "publishedAt": "2026-12-18T13:14:31.000Z"
         },
         {
-          "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
-          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
-          "publishedAt": "2026-12-18T03:39:16.000Z"
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T13:12:29.000Z"
         },
         {
-          "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeDVtNHh3Y1dJMHQxblJWd2pYdGVMajJBOV8wNElfZVktYlZIa3dTeUZHam5xR2VnM1NteXlGNEN1WXhRRlRuS1dRNXZfRFFPMWJTYW9GRVRxX1I5dk5JNXFpUWYzS0o4NmFqMFR4REpCZ1JTRXJDTFBSMXU5a3NUWU5hd01XY0k0Z1lFSzNoUnFmWE9seHVSTnZINUVuSEh1Wk1KX2VzTmo5LUxFNTRxdlR3?oc=5",
-          "publishedAt": "2026-12-18T01:12:50.000Z"
+          "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+          "publishedAt": "2026-12-18T12:57:16.000Z"
         },
         {
-          "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
-          "publishedAt": "2026-12-18T00:59:16.000Z"
+          "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+          "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+          "publishedAt": "2026-12-18T12:30:46.000Z"
         },
         {
-          "title": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmxhNnF4M0pMVW85M3ZQSkI4RnpzRF9ySUF3NzU1bzVCdzc4bTh1TjFCc180bVZpXy1TRVY2UGVrMmwxM1dUWHRjRU9kMTlCV29icEdTSTFrR3QxNG5IbVFEaV9TUmhweDAxUk5teHJnRzlMZ3l0emxvVWtpRGxraVRRcGd4Zmp4WHF3WjRUVGFSSWlQS29ZYUdqbXUtdW9aYXdwNDg1NmxqNTE0aGc?oc=5",
-          "publishedAt": "2026-12-18T00:24:09.000Z"
+          "title": "US Lawmakers Warn Against 'Bad Peace Deal' As Russia Seeks Leverage Through Winter Assault",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUXNMSUxrWC1ibllvUWVZaWRBbHVPZDNzYmUxQkV6b2R4NGNzdmcyQ283aDlvYmpUR3pRZEdtVzc2M1pFZ3hJLTJ0WHd1UWt0ZjZ5X1V0WEh5U1pXRDJGYnVSV2s5MEkxTzVfU2x0dTVfd3JtOEZNbXVnMTJ5dk1nWkRR0gGEAUFVX3lxTE9wZnlFVGF0TEVjRmlaNTllZlh3bFJHSjhPSDBKRC1Xa0hkOENwZHB3RTJwbVROcTdyMGtzelhYaWRVUXV3MnRjQWhTRFVYZ0N1akZuWWtqODdpcXUzS0hGeHo5NktSdWdOOHNsRGd1OE82UWdNMXRaVlphRnlvVXRHd0ZSMg?oc=5",
+          "publishedAt": "2026-12-18T12:01:30.000Z"
+        },
+        {
+          "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+          "publishedAt": "2026-12-18T12:01:00.000Z"
+        },
+        {
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "publishedAt": "2026-12-18T11:22:10.000Z"
+        },
+        {
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
+          "publishedAt": "2026-12-18T10:41:15.000Z"
+        },
+        {
+          "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+          "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-18T10:39:00.000Z"
         },
         {
           "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
-          "publishedAt": "2026-12-17T23:02:38.000Z"
-        },
-        {
-          "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU0lUZTJRYjJvelRKWEI2Zmx0QjNmaWRRZnBFUHNsWWxDUW9CY3h3NURsWFBOTkhmYm9PcnVPZlZJTmFHbVlzRWM2S0MtMlB4UWRtSjI1UmdBRlR6TV83R2g0S3I1VnE4SDFNMGEwMVpOMmVxU2hGeFpxX1hwRlJHZGZTX1FLbVUwM3FRWHdGZHc1WHoxU3BBRUdZTUNyR29PUzQzdFhXYkNpOUplQUtfUkhPc0c3RnlHWmVMR3VKbUh5aEg3MGhSb3hGaDlvcWtiUkNuM1B3?oc=5",
-          "publishedAt": "2026-12-17T22:49:09.000Z"
-        },
-        {
-          "title": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkdhTkxlMHQwdWEteGloeWV5ODFMZ3Y2WjhyWDVZLU9rU2NNWVpLZldOR2hQSldYMEt4RHBRVVRWdVFqQ05hZjhRZjhwMGUwMDZzd2dhYkFPUUVaQmROQXUxSWktS1hraVJLd0hpWjVvVzJsblZZazdPQUlVbmdFUjRZcWRpWG5GckFfeVQ3dF92bWJuNWpJUlhvUQ?oc=5",
-          "publishedAt": "2026-12-17T21:00:00.000Z"
-        },
-        {
-          "title": "Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzgwQmtqZDNXazNHOVNBZERrYnNxWkt2cmh6cVBpSHhaZWdxZjN3TXNUSVBwZWtJLUs0YklMQ0pkUTVpSUotODNrNE9PRHVualZlVTBwOVptazJ6a0QweGs0ZTktcnotTWtxRnpiQ1Z3RWR6Ri1IbDBKNUZUWER2d2NRVlFvSk04a2JBTExiaEk4NkFoLVNDag?oc=5",
-          "publishedAt": "2026-12-17T20:00:13.000Z"
-        },
-        {
-          "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c?oc=5",
-          "publishedAt": "2026-12-17T19:31:34.000Z"
+          "publishedAt": "2026-12-18T07:48:30.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-18T06:41:30.858941+00:00",
+      "asOf": "2026-12-18T13:27:01.690736+00:00",
       "date": "2026-12-18",
       "entries": [
         {

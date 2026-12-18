@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-18T13:27:02.626477+00:00",
+  "generatedAt": "2026-12-18T18:26:11.408009+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-18T13:27:02.566Z",
+      "asOf": "2026-12-18T18:26:11.349Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.2,
-          "wins": 60.7
+          "champion": 28.7,
+          "wins": 60.6
         },
         {
           "name": "Boston Celtics",
-          "champion": 16.3,
+          "champion": 16.8,
           "wins": 55.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.9,
+          "champion": 10.9,
           "wins": 54.9
         },
         {
           "name": "Miami Heat",
-          "champion": 6.9,
-          "wins": 51
+          "champion": 6.7,
+          "wins": 50.8
         },
         {
-          "name": "Oklahoma City Thunder",
-          "champion": 6.4,
-          "wins": 48.5
+          "name": "Los Angeles Lakers",
+          "champion": 6.1,
+          "wins": 53.3
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-18T13:27:00.305Z",
+      "asOf": "2026-12-18T18:26:08.235Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 33
+          "score": 38
         },
         {
           "name": "RUS / NATO",
-          "score": 82
+          "score": 78
         },
         {
           "name": "ISR / IRN",
-          "score": 67
+          "score": 65
         },
         {
           "name": "IND / PAK",
-          "score": 68
+          "score": 75
         },
         {
           "name": "CHN / TWN",
-          "score": 36
+          "score": 41
         },
         {
           "name": "CHN / JPN",
@@ -61,32 +61,32 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 74
+          "score": 73
         },
         {
           "name": "USA / VEN",
-          "score": 60
+          "score": 55
         },
         {
           "name": "GRC / TUR",
-          "score": null
+          "score": 56
         },
         {
           "name": "RUS / UKR",
-          "score": 86
+          "score": 79
         },
         {
           "name": "USA / IRN",
-          "score": 63
+          "score": null
         },
         {
           "name": "CHN / PHL",
-          "score": 20
+          "score": 23
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-18T13:27:02.371Z",
+      "asOf": "2026-12-18T18:26:08.310Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 8,
+          "score": 12,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-16 mHz",
-              "s": 8
+              "v": "26 mHz",
+              "s": 12
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 48,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "64%",
-              "s": 48
+              "v": "11.1%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-18T13:27:00.251Z",
+      "asOf": "2026-12-18T18:26:08.149Z",
       "down": 1,
       "degraded": 4,
-      "ongoing": 9
+      "ongoing": 7
     },
     "science": {
-      "asOf": "2026-12-18T13:26:59.925Z",
+      "asOf": "2026-12-18T18:26:08.040Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-18T13:27:01.338Z",
+      "asOf": "2026-12-18T18:26:09.494Z",
       "items": [
         {
-          "title": "State Dept. to VOA: US pushing ahead on European security framework, Russia-Ukraine peace talks after G20 differences on ending war",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVdmMV84T2laUk1STk1wZkZEcm1YelYyZ2RDYnBoUlA5R2tMX2ZqaUVNWFZsODdDMUdHeDBtcjVsbzlyWGk3T2lYdW10UTVRSmg0TVNZcjZuNFpoSmlzNmVjaGtNWmhNeTI5VVdxZ3gxQUZVQm9GVUNSS0F3NWZNYUM4bUwyajRzTjdYMU5QT25XOFNvSGMwZDNuWE8weENFS2ZHdVlMVVQ3VkswUzllVjBJM3RfSlExc1Zkd195eWRRS0hoeEFiRXZwc1NtS3JTYzRWbW1UR0Z2Y05sT3VHQk9sajV2bWYzZ2xXRGJEVXpJUDhlV3pEekNRUdIB_gFBVV95cUxQM0RHR3NVS2tKTk9TdVZ4S2dPNEI0dzFVc3I5MzdvSW5HNGV0RE0wVzd5VFpVWk9NTnN5aGpoaWNSdHhHMEY1Y0daUzRkWXQyQ1ZJSldIVFl2ZXZvYUlKcHlWUWhmZ0NRZVZ0UjFlTUc3MlZqUjV4TVNHTW9TUDBybWI1amVubXd3TF82YVA2WHY3aEpCNWJwUVF4T013Zk9saE1YblpRSk9FOVA3NGR4YjlfNjRSYjZPd0haRnhlR2VMcWR2NmZBQ0U1NzRWcVhGUVRMM1lTSkNvYjc4WFAzY3VvTE1fcjdyZkRadjV5dTJ4Y0ZoQ0RrSEM3WDY2UQ?oc=5",
-          "publishedAt": "2026-12-18T13:14:31.000Z"
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-18T18:22:59.000Z"
         },
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T13:12:29.000Z"
+          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-18T17:33:00.000Z"
         },
         {
           "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-          "publishedAt": "2026-12-18T12:57:16.000Z"
+          "publishedAt": "2026-12-18T16:50:29.000Z"
         },
         {
-          "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-          "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-          "publishedAt": "2026-12-18T12:30:46.000Z"
+          "title": "Russian strike sets wooden Ukrainian church ablaze",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+          "publishedAt": "2026-12-18T16:17:39.000Z"
         },
         {
-          "title": "US Lawmakers Warn Against 'Bad Peace Deal' As Russia Seeks Leverage Through Winter Assault",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUXNMSUxrWC1ibllvUWVZaWRBbHVPZDNzYmUxQkV6b2R4NGNzdmcyQ283aDlvYmpUR3pRZEdtVzc2M1pFZ3hJLTJ0WHd1UWt0ZjZ5X1V0WEh5U1pXRDJGYnVSV2s5MEkxTzVfU2x0dTVfd3JtOEZNbXVnMTJ5dk1nWkRR0gGEAUFVX3lxTE9wZnlFVGF0TEVjRmlaNTllZlh3bFJHSjhPSDBKRC1Xa0hkOENwZHB3RTJwbVROcTdyMGtzelhYaWRVUXV3MnRjQWhTRFVYZ0N1akZuWWtqODdpcXUzS0hGeHo5NktSdWdOOHNsRGd1OE82UWdNMXRaVlphRnlvVXRHd0ZSMg?oc=5",
-          "publishedAt": "2026-12-18T12:01:30.000Z"
+          "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
+          "publishedAt": "2026-12-18T15:32:00.000Z"
         },
         {
-          "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
-          "publishedAt": "2026-12-18T12:01:00.000Z"
+          "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
+          "publishedAt": "2026-12-18T14:52:46.000Z"
         },
         {
-          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-          "publishedAt": "2026-12-18T11:22:10.000Z"
+          "title": "Ukraine attacked Crimean bridge before U.S.-brokered holiday ceasefire, Russia says",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTBmSnJhZ1ZoWW9Sb2tCWXhJMmFBR19lQ3pWMXg1blo0YmNKMTlOcmlObzVBNWJmeHptTjcxaDEwWTVwQllXdW9yTzRiT2NVM24wVFNOWVozNzJtSWlyWWNjRnN1cXZabGxMWWNhMEdZamYwOHNlbktzUGotOTlmenRENFB5WndEUFBIRTZTd2RZWXo0Q1dRRHE2R2JlejdMR0RwRTZTVXU1bkFhT3h1WQ?oc=5",
+          "publishedAt": "2026-12-18T14:23:00.000Z"
         },
         {
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
-          "publishedAt": "2026-12-18T10:41:15.000Z"
-        },
-        {
-          "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
-          "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-18T10:39:00.000Z"
+          "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlVJeFhTRC1OcENWa3VzRjVsbUtoTkdtSjVZRVg3bl9VRFF2Qm80NW5xbXlCWnppSHRaR2JMcW1jdjVpNW9WQ1NIa2FsaHlDX25XQ2d6eTMtRmVNUVR5N0dHLUh2MFBaS1Z0NzZyX1NYUFBJbnFDNE5IbTQ0akpyM0xsQlBuMFNHQzdPLVprVzdncGNvS3kyTTh6NlJobV9FR3h1ZGJSV242NWthaF95bA?oc=5",
+          "publishedAt": "2026-12-18T13:58:32.000Z"
         },
         {
           "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
-          "publishedAt": "2026-12-18T07:48:30.000Z"
+          "publishedAt": "2026-12-18T13:27:06.000Z"
+        },
+        {
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "publishedAt": "2026-12-18T13:22:23.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-18T13:27:01.690736+00:00",
+      "asOf": "2026-12-18T18:26:09.596449+00:00",
       "date": "2026-12-18",
       "entries": [
         {

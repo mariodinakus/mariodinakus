@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-17T21:16:35.552936+00:00",
+  "generatedAt": "2026-12-18T00:48:16.116356+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-17T21:16:35.497Z",
+      "asOf": "2026-12-18T00:48:16.102Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.9,
-          "wins": 60.7
+          "champion": 29.2,
+          "wins": 60.6
         },
         {
           "name": "Boston Celtics",
-          "champion": 17,
+          "champion": 17.3,
           "wins": 55.3
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.9,
+          "champion": 10.1,
           "wins": 54.9
         },
         {
           "name": "Miami Heat",
-          "champion": 7.7,
+          "champion": 7.1,
           "wins": 51
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.3,
-          "wins": 53.5
+          "champion": 5.9,
+          "wins": 53.3
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-17T21:16:33.312Z",
+      "asOf": "2026-12-18T00:48:14.302Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": null
+          "score": 26
         },
         {
           "name": "RUS / NATO",
-          "score": 78
+          "score": 81
         },
         {
           "name": "ISR / IRN",
@@ -49,35 +49,35 @@
         },
         {
           "name": "IND / PAK",
-          "score": 73
+          "score": 68
         },
         {
           "name": "CHN / TWN",
-          "score": null
+          "score": 37
         },
         {
           "name": "CHN / JPN",
-          "score": 31
+          "score": 30
         },
         {
           "name": "KOR / PRK",
-          "score": 74
+          "score": 73
         },
         {
           "name": "USA / VEN",
-          "score": 29
+          "score": 35
         },
         {
           "name": "GRC / TUR",
-          "score": 45
+          "score": 47
         },
         {
           "name": "RUS / UKR",
-          "score": 76
+          "score": 78
         },
         {
           "name": "USA / IRN",
-          "score": 61
+          "score": 64
         },
         {
           "name": "CHN / PHL",
@@ -86,12 +86,12 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-17T21:16:33.371Z",
+      "asOf": "2026-12-18T00:48:13.717Z",
       "headline": {
-        "score": 10,
-        "system": "Ηπειρωτική Ευρώπη",
-        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
-        "tone": "calm"
+        "score": 33,
+        "system": "Διαστημικός καιρός",
+        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
+        "tone": "watch"
       },
       "systems": [
         {
@@ -100,7 +100,7 @@
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-18 mHz",
+              "v": "-15 mHz",
               "s": 10
             }
           ]
@@ -111,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "3%",
+              "v": "4.6%",
               "s": 0
             }
           ]
@@ -119,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-17T21:16:33.153Z",
+      "asOf": "2026-12-18T00:48:13.925Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 9
+      "ongoing": 10
     },
     "science": {
-      "asOf": "2026-12-17T21:16:32.948Z",
+      "asOf": "2026-12-18T00:48:13.317Z",
       "count": 45,
       "items": [
         {
@@ -161,8 +161,23 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-17T21:16:34.319Z",
+      "asOf": "2026-12-18T00:48:14.630Z",
       "items": [
+        {
+          "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+          "publishedAt": "2026-12-17T22:09:33.000Z"
+        },
+        {
+          "title": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkdhTkxlMHQwdWEteGloeWV5ODFMZ3Y2WjhyWDVZLU9rU2NNWVpLZldOR2hQSldYMEt4RHBRVVRWdVFqQ05hZjhRZjhwMGUwMDZzd2dhYkFPUUVaQmROQXUxSWktS1hraVJLd0hpWjVvVzJsblZZazdPQUlVbmdFUjRZcWRpWG5GckFfeVQ3dF92bWJuNWpJUlhvUQ?oc=5",
+          "publishedAt": "2026-12-17T21:00:00.000Z"
+        },
+        {
+          "title": "Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzgwQmtqZDNXazNHOVNBZERrYnNxWkt2cmh6cVBpSHhaZWdxZjN3TXNUSVBwZWtJLUs0YklMQ0pkUTVpSUotODNrNE9PRHVualZlVTBwOVptazJ6a0QweGs0ZTktcnotTWtxRnpiQ1Z3RWR6Ri1IbDBKNUZUWER2d2NRVlFvSk04a2JBTExiaEk4NkFoLVNDag?oc=5",
+          "publishedAt": "2026-12-17T19:37:56.000Z"
+        },
         {
           "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c?oc=5",
@@ -179,56 +194,41 @@
           "publishedAt": "2026-12-17T18:36:00.000Z"
         },
         {
-          "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
-          "publishedAt": "2026-12-17T17:51:37.000Z"
+          "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+          "publishedAt": "2026-12-17T18:15:56.000Z"
+        },
+        {
+          "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHVVZjRQcktRX01GZC12b21qLTBKMUpqSGpScVdJVEZxWUVaN0FRR29Gem00anR3cTlKdUtzcHhXc3VicExYVmplTjlTTjAxZ1BuYmdEOFhyYnRxVnVYMjlycUVCLUhRc1RnTE1ZR082clktclBWWVVLbU51LUo0SXNiemxxZw?oc=5",
+          "publishedAt": "2026-12-17T17:33:46.000Z"
+        },
+        {
+          "title": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
+          "publishedAt": "2026-12-17T17:25:00.000Z"
         },
         {
           "title": "Kyiv clears EU talks hurdle as TikTok hit with record €1.91bn fine",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNi1VTzY0M1F3ZjNzNUFVUjhGTlltaHBpcTQwVEp2dDFfZUVTeFNsY19PYTRESjdPUHpHaWFqcUxsa1hTdmFXWmpLQmswXzJBZkM2c0lVNzhQcS1iNDEyRnNlcG9BX1g3Z1Q1WXQ4OVNVaWEwaEIwZjRTSDRUVjQ2OUVwUURMVnp2R2hvYWhVRnhWZVNJcW9wZzRYVS0xRFF5UmxxSXNibDhZOHg5M1FmREM5azlmSDBsaUdjUDRJR1hmdklV?oc=5",
           "publishedAt": "2026-12-17T17:01:31.000Z"
-        },
-        {
-          "title": "Russia Says Truce to Cover Black Sea If Kyiv Abides, IFX Reports",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3ZPazNXTjQ3OTlHT1VHczQ2M19NR2RiRi1JYUpXQ05TUUpTTkVMS1otWXpzNFFJN2ZkSmJaMkx6OWRGQnA4N2NFZkFfcDg0WWY0VzVZYXhsM1habW5PSGR1VGhkaU5qaUpFVWVEamxnUGVtVnFNaEo4cGFhVTFLZ19NMkxHSmExZ2V2bW9XY3ZIdHFIVEg4WUh2Y0NPN2lpZ2YxQU5PU1FiUzctSHlYVEg5bko?oc=5",
-          "publishedAt": "2026-12-17T16:58:09.000Z"
-        },
-        {
-          "title": "EU urges Ukraine to 'keep up pace' of reforms as new financing awaits",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFlpUTlpUV9HN2tVVlkwdVNrSFBEOUFNeUctSEl1Vnl2akNNYkZHOXYwdGthOWVZRW1EMzdpcXFJNGVxeW1QM1Rwc2hFNEZsbTI3MktVUndZVUtOYkhGbzM0ZjBiVVlBai1wZnpCT2I4UU5DMFVVcEFkWF8yLVV4VTJ0LTdXZkhGYWFNOVFMN2R3TnlSN1lKelphWURtNUpRbWxqMjRnV1dENGRMd1E?oc=5",
-          "publishedAt": "2026-12-17T16:23:14.000Z"
-        },
-        {
-          "title": "Zelenskyy tells Modi Russia is blocking Black Sea food export plan",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFp2TXpzeXMtZG44TVJkejNucG5Bc3NpVmdlUFFhY001cmswejZPaWxvYkJxdVQtUEZCeU0wUzZReXJkcGxhSDBaTmJSQlVHM1F6OUM2X2c1QTV1VVlTRVhkUmRzZWloVWE2VGRoa2tjLUh6OVVMZ2EtdEVSLUs3VW41UjdNRzFFN2tPclBRLUpsQjF6dnFIRjdZUDlUWkh3cWtMdjZXTy1teHZCUXpKNE5ldng3VUh5ZWdhWA?oc=5",
-          "publishedAt": "2026-12-17T15:34:10.000Z"
-        },
-        {
-          "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-          "url": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-17T15:24:00.000Z"
-        },
-        {
-          "title": "Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzgwQmtqZDNXazNHOVNBZERrYnNxWkt2cmh6cVBpSHhaZWdxZjN3TXNUSVBwZWtJLUs0YklMQ0pkUTVpSUotODNrNE9PRHVualZlVTBwOVptazJ6a0QweGs0ZTktcnotTWtxRnpiQ1Z3RWR6Ri1IbDBKNUZUWER2d2NRVlFvSk04a2JBTExiaEk4NkFoLVNDag?oc=5",
-          "publishedAt": "2026-12-17T14:58:58.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-17T21:16:34.523864+00:00",
-      "date": "2026-12-17",
+      "asOf": "2026-12-18T00:48:15.043407+00:00",
+      "date": "2026-12-18",
       "entries": [
         {
-          "name": "ΑΧΕΠΑ",
+          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {

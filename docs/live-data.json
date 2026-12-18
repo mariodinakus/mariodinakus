@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-18T00:48:16.116356+00:00",
+  "generatedAt": "2026-12-18T06:41:31.294319+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-18T00:48:16.102Z",
+      "asOf": "2026-12-18T06:41:31.193Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.2,
-          "wins": 60.6
+          "champion": 29.6,
+          "wins": 60.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 17.3,
-          "wins": 55.3
+          "champion": 16.7,
+          "wins": 55.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.1,
+          "champion": 10,
           "wins": 54.9
         },
         {
           "name": "Miami Heat",
-          "champion": 7.1,
-          "wins": 51
+          "champion": 7.4,
+          "wins": 50.9
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 5.9,
-          "wins": 53.3
+          "champion": 5.8,
+          "wins": 53.2
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-18T00:48:14.302Z",
+      "asOf": "2026-12-18T06:41:28.962Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 26
+          "score": 32
         },
         {
           "name": "RUS / NATO",
-          "score": 81
+          "score": 75
         },
         {
           "name": "ISR / IRN",
@@ -49,44 +49,44 @@
         },
         {
           "name": "IND / PAK",
-          "score": 68
+          "score": 65
         },
         {
           "name": "CHN / TWN",
-          "score": 37
+          "score": 32
         },
         {
           "name": "CHN / JPN",
-          "score": 30
+          "score": null
         },
         {
           "name": "KOR / PRK",
-          "score": 73
+          "score": 74
         },
         {
           "name": "USA / VEN",
-          "score": 35
+          "score": 53
         },
         {
           "name": "GRC / TUR",
-          "score": 47
+          "score": 50
         },
         {
           "name": "RUS / UKR",
-          "score": 78
+          "score": 74
         },
         {
           "name": "USA / IRN",
-          "score": 64
+          "score": 62
         },
         {
           "name": "CHN / PHL",
-          "score": 25
+          "score": 21
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-18T00:48:13.717Z",
+      "asOf": "2026-12-18T06:41:29.325Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,12 +96,12 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 10,
+          "score": 12,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-15 mHz",
-              "s": 10
+              "v": "-18 mHz",
+              "s": 12
             }
           ]
         },
@@ -111,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "4.6%",
+              "v": "13.5%",
               "s": 0
             }
           ]
@@ -119,54 +119,84 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-18T00:48:13.925Z",
+      "asOf": "2026-12-18T06:41:28.958Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 10
+      "ongoing": 9
     },
     "science": {
-      "asOf": "2026-12-18T00:48:13.317Z",
+      "asOf": "2026-12-18T06:41:28.747Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.27222v1",
-          "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
-          "url": "https://arxiv.org/abs/2612.27222v1",
-          "published": "2026-12-16T18:59:05.000Z"
+          "id": "arxiv:2612.29440v1",
+          "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+          "url": "https://arxiv.org/abs/2612.29440v1",
+          "published": "2026-12-17T18:59:45.000Z"
         },
         {
-          "id": "arxiv:2612.27221v1",
-          "title": "JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields",
-          "url": "https://arxiv.org/abs/2612.27221v1",
-          "published": "2026-12-16T18:59:02.000Z"
+          "id": "arxiv:2612.29436v1",
+          "title": "Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics",
+          "url": "https://arxiv.org/abs/2612.29436v1",
+          "published": "2026-12-17T18:59:30.000Z"
         },
         {
-          "id": "arxiv:2612.27219v1",
-          "title": "A dark matter halo in NGC 6397? The role of tides and stellar distances",
-          "url": "https://arxiv.org/abs/2612.27219v1",
-          "published": "2026-12-16T18:58:55.000Z"
+          "id": "arxiv:2612.29433v1",
+          "title": "Imaging spin-glass formation one flip at a time",
+          "url": "https://arxiv.org/abs/2612.29433v1",
+          "published": "2026-12-17T18:59:13.000Z"
         },
         {
-          "id": "arxiv:2612.27216v1",
-          "title": "Experimental advantages from tunable space-time tradeoffs in quantum circuits",
-          "url": "https://arxiv.org/abs/2612.27216v1",
-          "published": "2026-12-16T18:58:13.000Z"
+          "id": "arxiv:2612.29431v1",
+          "title": "The Causal Geometry of Pairs of Spacelike Strings",
+          "url": "https://arxiv.org/abs/2612.29431v1",
+          "published": "2026-12-17T18:58:42.000Z"
         },
         {
-          "id": "arxiv:2612.27204v1",
-          "title": "Per-event quantum state tomography at particle colliders",
-          "url": "https://arxiv.org/abs/2612.27204v1",
-          "published": "2026-12-16T18:55:01.000Z"
+          "id": "arxiv:2612.29428v1",
+          "title": "Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional",
+          "url": "https://arxiv.org/abs/2612.29428v1",
+          "published": "2026-12-17T18:58:25.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-18T00:48:14.630Z",
+      "asOf": "2026-12-18T06:41:30.314Z",
       "items": [
+        {
+          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+          "publishedAt": "2026-12-18T05:00:03.000Z"
+        },
+        {
+          "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+          "publishedAt": "2026-12-18T03:39:16.000Z"
+        },
+        {
+          "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeDVtNHh3Y1dJMHQxblJWd2pYdGVMajJBOV8wNElfZVktYlZIa3dTeUZHam5xR2VnM1NteXlGNEN1WXhRRlRuS1dRNXZfRFFPMWJTYW9GRVRxX1I5dk5JNXFpUWYzS0o4NmFqMFR4REpCZ1JTRXJDTFBSMXU5a3NUWU5hd01XY0k0Z1lFSzNoUnFmWE9seHVSTnZINUVuSEh1Wk1KX2VzTmo5LUxFNTRxdlR3?oc=5",
+          "publishedAt": "2026-12-18T01:12:50.000Z"
+        },
         {
           "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
-          "publishedAt": "2026-12-17T22:09:33.000Z"
+          "publishedAt": "2026-12-18T00:59:16.000Z"
+        },
+        {
+          "title": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmxhNnF4M0pMVW85M3ZQSkI4RnpzRF9ySUF3NzU1bzVCdzc4bTh1TjFCc180bVZpXy1TRVY2UGVrMmwxM1dUWHRjRU9kMTlCV29icEdTSTFrR3QxNG5IbVFEaV9TUmhweDAxUk5teHJnRzlMZ3l0emxvVWtpRGxraVRRcGd4Zmp4WHF3WjRUVGFSSWlQS29ZYUdqbXUtdW9aYXdwNDg1NmxqNTE0aGc?oc=5",
+          "publishedAt": "2026-12-18T00:24:09.000Z"
+        },
+        {
+          "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
+          "publishedAt": "2026-12-17T23:02:38.000Z"
+        },
+        {
+          "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU0lUZTJRYjJvelRKWEI2Zmx0QjNmaWRRZnBFUHNsWWxDUW9CY3h3NURsWFBOTkhmYm9PcnVPZlZJTmFHbVlzRWM2S0MtMlB4UWRtSjI1UmdBRlR6TV83R2g0S3I1VnE4SDFNMGEwMVpOMmVxU2hGeFpxX1hwRlJHZGZTX1FLbVUwM3FRWHdGZHc1WHoxU3BBRUdZTUNyR29PUzQzdFhXYkNpOUplQUtfUkhPc0c3RnlHWmVMR3VKbUh5aEg3MGhSb3hGaDlvcWtiUkNuM1B3?oc=5",
+          "publishedAt": "2026-12-17T22:49:09.000Z"
         },
         {
           "title": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
@@ -176,47 +206,17 @@
         {
           "title": "Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzgwQmtqZDNXazNHOVNBZERrYnNxWkt2cmh6cVBpSHhaZWdxZjN3TXNUSVBwZWtJLUs0YklMQ0pkUTVpSUotODNrNE9PRHVualZlVTBwOVptazJ6a0QweGs0ZTktcnotTWtxRnpiQ1Z3RWR6Ri1IbDBKNUZUWER2d2NRVlFvSk04a2JBTExiaEk4NkFoLVNDag?oc=5",
-          "publishedAt": "2026-12-17T19:37:56.000Z"
+          "publishedAt": "2026-12-17T20:00:13.000Z"
         },
         {
           "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c?oc=5",
           "publishedAt": "2026-12-17T19:31:34.000Z"
-        },
-        {
-          "title": "Temporary Holiday Ceasefire Between Russia, Ukraine Will Include the Black Sea",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BX1FuaERacmZiUFEtQmtmNS1Va0dSYm5VNkQ4SkxKY0xGZEplNGhOQ1JOeG96YzFKTWRpamxiVjNMeEtJMTBGU1B6THJ2NFQ2MC1TYktEcUIzMm1kTWdYY01PN3d1RXM1X3cxTmVEcEpkYjFzQ3lUU3JkTmNOUQ?oc=5",
-          "publishedAt": "2026-12-17T19:29:31.000Z"
-        },
-        {
-          "title": "Zelensky ready to step down if Russia agrees to end Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3ZRaEoxNHpmd1A4Ukduek56a19UZVJXbEs0aWpzWXctd2lwc3NfVXNITmVlQ0hUd2xCbDFxa0hUTDZrWFdfZGh0MjBEZmEwOG5uTzI5UlhkdE1hSi1BUnlQNjRXLWhvNUllWFpEa1BNV3d3YzdnR1pVdUpjWG1fS9IBhgFBVV95cUxNVjlfOGxTWmNKZXJhRDhxamIzX0w4a0ktQWQtakdFZ0g0a09hc0pMd3JmWXQ1RUNmc09iYkxiX2xCZHZZRkY5bng3elNvQ0RvWlN0aVZlUjY1SzFMenZhNGZ5c3RYSmsxNnoxVy1fcUdRa2ZRWGNFLTVMckVMYTVfazMwVm5FUQ?oc=5",
-          "publishedAt": "2026-12-17T18:36:00.000Z"
-        },
-        {
-          "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
-          "publishedAt": "2026-12-17T18:15:56.000Z"
-        },
-        {
-          "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHVVZjRQcktRX01GZC12b21qLTBKMUpqSGpScVdJVEZxWUVaN0FRR29Gem00anR3cTlKdUtzcHhXc3VicExYVmplTjlTTjAxZ1BuYmdEOFhyYnRxVnVYMjlycUVCLUhRc1RnTE1ZR082clktclBWWVVLbU51LUo0SXNiemxxZw?oc=5",
-          "publishedAt": "2026-12-17T17:33:46.000Z"
-        },
-        {
-          "title": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
-          "publishedAt": "2026-12-17T17:25:00.000Z"
-        },
-        {
-          "title": "Kyiv clears EU talks hurdle as TikTok hit with record €1.91bn fine",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNi1VTzY0M1F3ZjNzNUFVUjhGTlltaHBpcTQwVEp2dDFfZUVTeFNsY19PYTRESjdPUHpHaWFqcUxsa1hTdmFXWmpLQmswXzJBZkM2c0lVNzhQcS1iNDEyRnNlcG9BX1g3Z1Q1WXQ4OVNVaWEwaEIwZjRTSDRUVjQ2OUVwUURMVnp2R2hvYWhVRnhWZVNJcW9wZzRYVS0xRFF5UmxxSXNibDhZOHg5M1FmREM5azlmSDBsaUdjUDRJR1hmdklV?oc=5",
-          "publishedAt": "2026-12-17T17:01:31.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-18T00:48:15.043407+00:00",
+      "asOf": "2026-12-18T06:41:30.858941+00:00",
       "date": "2026-12-18",
       "entries": [
         {

@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-19T13:18:12.146196+00:00",
+  "generatedAt": "2026-12-19T17:56:33.326389+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-19T13:18:10.524Z",
+      "asOf": "2026-12-19T17:56:25.365Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 27.1,
-          "wins": 59.7
+          "champion": 26.9,
+          "wins": 59.6
         },
         {
           "name": "Boston Celtics",
-          "champion": 18.6,
-          "wins": 55.8
+          "champion": 18.1,
+          "wins": 55.9
         },
         {
           "name": "Houston Rockets",
-          "champion": 12.5,
-          "wins": 55.8
+          "champion": 12,
+          "wins": 55.9
         },
         {
           "name": "Miami Heat",
-          "champion": 7.4,
+          "champion": 7.5,
           "wins": 51.4
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.8,
+          "champion": 7,
           "wins": 54.3
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-19T13:18:07.983Z",
+      "asOf": "2026-12-19T17:56:23.248Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 40
+          "score": 43
         },
         {
           "name": "RUS / NATO",
-          "score": 83
+          "score": 84
         },
         {
           "name": "ISR / IRN",
-          "score": 66
+          "score": 67
         },
         {
           "name": "IND / PAK",
-          "score": 68
+          "score": 64
         },
         {
           "name": "CHN / TWN",
-          "score": 42
+          "score": 43
         },
         {
           "name": "CHN / JPN",
-          "score": 45
+          "score": 47
         },
         {
           "name": "KOR / PRK",
-          "score": 39
+          "score": 38
         },
         {
           "name": "USA / VEN",
-          "score": 50
+          "score": 47
         },
         {
           "name": "GRC / TUR",
@@ -73,11 +73,11 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 83
+          "score": 87
         },
         {
           "name": "USA / IRN",
-          "score": 72
+          "score": 76
         },
         {
           "name": "CHN / PHL",
@@ -86,7 +86,7 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-19T13:18:12.129Z",
+      "asOf": "2026-12-19T17:56:33.306Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,30 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 16,
-          "components": [
-            {
-              "k": "Απόκλιση συχνότητας",
-              "v": "39 mHz",
-              "s": 16
-            }
-          ]
+          "score": null,
+          "components": []
         },
         {
           "name": "Ελλάδα",
-          "score": 49,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "64.4%",
-              "s": 49
+              "v": "40.2%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-19T13:18:08.005Z",
+      "asOf": "2026-12-19T17:56:23.405Z",
       "down": 1,
-      "degraded": 2,
+      "degraded": 3,
       "ongoing": 5
     },
     "science": {
-      "asOf": "2026-12-19T13:18:07.688Z",
+      "asOf": "2026-12-19T17:56:23.063Z",
       "count": 45,
       "items": [
         {
@@ -161,8 +155,43 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-19T13:18:08.933Z",
+      "asOf": "2026-12-19T17:56:24.326Z",
       "items": [
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T17:22:40.000Z"
+        },
+        {
+          "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-19T16:48:00.000Z"
+        },
+        {
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T15:59:59.000Z"
+        },
+        {
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+          "publishedAt": "2026-12-19T15:44:06.000Z"
+        },
+        {
+          "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+          "publishedAt": "2026-12-19T14:07:34.000Z"
+        },
+        {
+          "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWlIaVAxX2x4TElQbnhHTnd6V0tVampsUVNVQWhzZlh0RkdEUzA5cDFaTW1TWHRHREoxUlZEXy04SzYxSjI4YzhUa1NZcGt5RWJBc1U0d2FrYlU5OVM3c0MwRHRMYXFqRUh3WWQxdDJtZjBRaXRuSFFYMFJjVmJ0TUQtUHgyaUhBTHZ4M0JCVkxZb0ZWNlliOVA3Yy0ydjRUREZxaFRFVHd3UnFH0gGyAUFVX3lxTE8xbmFsR1BrQzV6NDhpWjZDQWY3blJyVzhQUU9Ba2t4am9VV3k3MXVFSHBKWDk4UWh4b1BtYU5OX3RUTlRmWnJtYWVKUVFtWVh6MzhWdTFJV2tDVWJYUkZwU0hVREgtSFZaRXp6Uk00bk12V194OUVmamVHWjZQakswRmVFZ3J4WDVPUXY3RXVPN2tzMFFXRUVrVHNDXzVDTkFrTUFyV0VORHZkTzZMTkFMeWc?oc=5",
+          "publishedAt": "2026-12-19T13:27:04.000Z"
+        },
+        {
+          "title": "One killed and seven injured in Russian attack on central Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXB4RzRzSHRzOXdLQThNN2RFT0EzR19sb1BOako2ZXJ2ZmY0Qm0zeVN4ZTAwcURYVlVxTC1iVGluVFkyX29TdnpjRUMteVUzaFdmRTlpWkZPenJWSy1IOHBtcDVoQ2VPVllVd0ZRMTZWZWdxMG5JYWF0MU5TUzUybnV0QTk5eXFmRUMzaGUwZUVEalZvLWpob3RjeUdSYkRMNW0taGxXVTZxdlRLUmFrTzlJOUQ0N0hwbnE3bXo1YmU2VEpY?oc=5",
+          "publishedAt": "2026-12-19T12:09:48.000Z"
+        },
         {
           "title": "Trump gives Ukraine OK to produce Patriot missiles as war with Russia drags on",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzUxYW1DQXFGR3RsYThFQ3UxMmhQZTIwNG44ZHI1VENmWWNLYjN4Rm5QWTVpY1Rpa2JHX0ZrTHgzaEFldnFXeXVqbk9YajVmdk1tZTQ2bkNSZksxNmtGYk0tQ20zeFg1UVVqUGlReVhUMFRnV3RXTVc2TmR1VTZXNmRMTFlqQUZOMlVITTlQaXowUVl2UkHSAZsBQVVfeXFMTTJ5Y050Vm52ZWFjTkhvQzd2eHpxMm9FbXVSVU9KOXp5eXJYQzBDbnFXdVh1MS1iWXVRQ2RUemJqdVNIa2FHakozaW1rTHh5dldHeF9hU1p3SmNYRFVUSW4zTHBpUmoxTWFFS0VTSDdOZVhTWUJ6aTN3UnFWN2d3SndMb3lKRmhUWExBZGQxQzIxdmdERElvd0xJbm8?oc=5",
@@ -177,46 +206,11 @@
           "title": "Will Russia attack Europe? Spy agencies on what could happen next",
           "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
           "publishedAt": "2026-12-19T05:00:28.000Z"
-        },
-        {
-          "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
-          "publishedAt": "2026-12-19T02:08:00.000Z"
-        },
-        {
-          "title": "How Russia’s Shadow War Undermines the Trump Administration’s Goals in Europe",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWtRUGZSR0JEMkdRaXB3RXQ3U1lDanJ2THdHdDFWU2FkcFJFNjM4SG9sN3huLW9ZMC03a3I3WHNOOF9WaGdlUzh3enpld25yRDlvTGQ5V1dYdmVMQWh5RnY2SzFWNEN1UmhWUERDejRFRTd0UWFWRkpHV2FlZTYtQU55Tzk5UWJFNmNQZnpQTlI0bjF1aHo4TnN0Z0d5R2RaOXVzUXZmdHA2dkpuaU9wWV9wUmRlSzFLRVJHMV9law?oc=5",
-          "publishedAt": "2026-12-19T01:07:30.000Z"
-        },
-        {
-          "title": "Russian Offensive Campaign Assessment, December 18, 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnI0NWI2dXJzMmw3M1gtUkpHMzBQbm5uMFcyMnF2MlFsZDQyQm45Y2VXc19BSXk2YmhnWU1ldzE1VU4xOVd6enkzVHBYYkwzOXk5VFFLei1iSVhzMTU5a21UMEs5MW5BRVYwSlRuRDBydl85WUFBUTdqQnhyeXNlWkN3VzJ2SElSY291cXBuRjlUUVZHSU5rNUNZcUhBNlh1aTB1MzJ6U2FQVVZx?oc=5",
-          "publishedAt": "2026-12-19T01:01:55.000Z"
-        },
-        {
-          "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
-          "publishedAt": "2026-12-18T18:17:00.000Z"
-        },
-        {
-          "title": "Zelenskyy says new round of Ukraine peace talks in Abu Dhabi possible after New Year",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1A2VWRXbTFNODZyanAxUDR2NnZzX1E1dU4tYl9VVXZXdUJFQk9Ub1lLVWVvVWV0aTZGSjZSYkZKblpmN3N0TF9tYTRjaXJ1SWxmMTRmV3E5RTdXTV9ZQmUwSThibTBDMXpUTW16cTdCSnNwOW55V2RzYnNBZDRyTllzS0sxSDlmS25GX2Q2SDdwVnQtekN1ZlVzbE1qdXRaaHJDMW96YTQ4VGpUek9fZ0tGbUN6b2RHYVRQbThGcGtSalFETFY2NlEwR0hpZkFWd0E?oc=5",
-          "publishedAt": "2026-12-18T17:44:23.000Z"
-        },
-        {
-          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-18T17:33:00.000Z"
-        },
-        {
-          "title": "Ukraine's Zelenskiy says he'll keep pressing US for more support",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjhDaEhuMkc5UjY0UXE3WGRJcEpid0VsaWZCTWpBRVhZTTBPeXJlWlRpM3FCeFRINGNtdVk0cmN1cFhnQnllbS1UT01GVlduWENtMkh6RnZLTDhUV1lRSDdLM0NYQ1gzYTdidEM2YS1sOTN2RWpISkJyblB0bnpSU3B1RnVDZW5PMWhBLWZYcGlLaEZvb0prcGZVSml0NWtoOXBr?oc=5",
-          "publishedAt": "2026-12-18T17:08:04.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-19T13:18:09.223612+00:00",
+      "asOf": "2026-12-19T17:56:24.441679+00:00",
       "date": "2026-12-19",
       "entries": [
         {

@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-19T17:56:33.326389+00:00",
+  "generatedAt": "2026-12-19T21:25:05.351863+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-19T17:56:25.365Z",
+      "asOf": "2026-12-19T21:25:05.287Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 26.9,
-          "wins": 59.6
+          "champion": 27.8,
+          "wins": 59.8
         },
         {
           "name": "Boston Celtics",
-          "champion": 18.1,
+          "champion": 19.1,
           "wins": 55.9
         },
         {
           "name": "Houston Rockets",
-          "champion": 12,
-          "wins": 55.9
-        },
-        {
-          "name": "Miami Heat",
-          "champion": 7.5,
-          "wins": 51.4
+          "champion": 13.3,
+          "wins": 56.1
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7,
+          "champion": 7.5,
           "wins": 54.3
+        },
+        {
+          "name": "Miami Heat",
+          "champion": 7.2,
+          "wins": 51.6
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-19T17:56:23.248Z",
+      "asOf": "2026-12-19T21:25:02.709Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 43
+          "score": 44
         },
         {
           "name": "RUS / NATO",
@@ -45,27 +45,27 @@
         },
         {
           "name": "ISR / IRN",
-          "score": 67
+          "score": 70
         },
         {
           "name": "IND / PAK",
-          "score": 64
+          "score": 68
         },
         {
           "name": "CHN / TWN",
-          "score": 43
+          "score": 45
         },
         {
           "name": "CHN / JPN",
-          "score": 47
+          "score": 46
         },
         {
           "name": "KOR / PRK",
-          "score": 38
+          "score": 35
         },
         {
           "name": "USA / VEN",
-          "score": 47
+          "score": 50
         },
         {
           "name": "GRC / TUR",
@@ -73,7 +73,7 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 87
+          "score": 86
         },
         {
           "name": "USA / IRN",
@@ -81,12 +81,12 @@
         },
         {
           "name": "CHN / PHL",
-          "score": 30
+          "score": 27
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-19T17:56:33.306Z",
+      "asOf": "2026-12-19T21:25:03.604Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,8 +96,14 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": null,
-          "components": []
+          "score": 8,
+          "components": [
+            {
+              "k": "Απόκλιση συχνότητας",
+              "v": "14 mHz",
+              "s": 8
+            }
+          ]
         },
         {
           "name": "Ελλάδα",
@@ -105,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "40.2%",
+              "v": "38%",
               "s": 0
             }
           ]
@@ -113,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-19T17:56:23.405Z",
+      "asOf": "2026-12-19T21:25:02.503Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 5
+      "ongoing": 6
     },
     "science": {
-      "asOf": "2026-12-19T17:56:23.063Z",
+      "asOf": "2026-12-19T21:25:02.300Z",
       "count": 45,
       "items": [
         {
@@ -155,8 +161,18 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-19T17:56:24.326Z",
+      "asOf": "2026-12-19T21:25:03.734Z",
       "items": [
+        {
+          "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+          "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-19T20:47:00.000Z"
+        },
+        {
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+          "publishedAt": "2026-12-19T18:33:48.000Z"
+        },
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -196,21 +212,11 @@
           "title": "Trump gives Ukraine OK to produce Patriot missiles as war with Russia drags on",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzUxYW1DQXFGR3RsYThFQ3UxMmhQZTIwNG44ZHI1VENmWWNLYjN4Rm5QWTVpY1Rpa2JHX0ZrTHgzaEFldnFXeXVqbk9YajVmdk1tZTQ2bkNSZksxNmtGYk0tQ20zeFg1UVVqUGlReVhUMFRnV3RXTVc2TmR1VTZXNmRMTFlqQUZOMlVITTlQaXowUVl2UkHSAZsBQVVfeXFMTTJ5Y050Vm52ZWFjTkhvQzd2eHpxMm9FbXVSVU9KOXp5eXJYQzBDbnFXdVh1MS1iWXVRQ2RUemJqdVNIa2FHakozaW1rTHh5dldHeF9hU1p3SmNYRFVUSW4zTHBpUmoxTWFFS0VTSDdOZVhTWUJ6aTN3UnFWN2d3SndMb3lKRmhUWExBZGQxQzIxdmdERElvd0xJbm8?oc=5",
           "publishedAt": "2026-12-19T11:32:37.000Z"
-        },
-        {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T05:13:33.000Z"
-        },
-        {
-          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-          "publishedAt": "2026-12-19T05:00:28.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-19T17:56:24.441679+00:00",
+      "asOf": "2026-12-19T21:25:03.704436+00:00",
       "date": "2026-12-19",
       "entries": [
         {

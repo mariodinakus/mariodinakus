@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-19T01:43:08.710190+00:00",
+  "generatedAt": "2026-12-19T07:01:22.205335+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-19T01:43:08.635Z",
+      "asOf": "2026-12-19T07:01:14.685Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.2,
-          "wins": 60.7
+          "champion": 28,
+          "wins": 59.9
         },
         {
           "name": "Boston Celtics",
-          "champion": 17.5,
-          "wins": 55.3
+          "champion": 17.6,
+          "wins": 55.5
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.4,
-          "wins": 54.9
+          "champion": 11.4,
+          "wins": 55.6
         },
         {
           "name": "Miami Heat",
-          "champion": 6.9,
-          "wins": 50.9
+          "champion": 7.9,
+          "wins": 51.5
         },
         {
-          "name": "Oklahoma City Thunder",
-          "champion": 6.1,
-          "wins": 48.5
+          "name": "Los Angeles Lakers",
+          "champion": 6.2,
+          "wins": 54.3
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-19T01:43:06.041Z",
+      "asOf": "2026-12-19T07:01:12.350Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 38
+          "score": 41
         },
         {
           "name": "RUS / NATO",
-          "score": 82
+          "score": 83
         },
         {
           "name": "ISR / IRN",
-          "score": 65
+          "score": 62
         },
         {
           "name": "IND / PAK",
-          "score": 71
+          "score": 67
         },
         {
           "name": "CHN / TWN",
-          "score": 39
+          "score": 35
         },
         {
           "name": "CHN / JPN",
-          "score": 42
+          "score": 44
         },
         {
           "name": "KOR / PRK",
-          "score": 55
+          "score": 48
         },
         {
           "name": "USA / VEN",
-          "score": 56
-        },
-        {
-          "name": "GRC / TUR",
           "score": 50
         },
         {
+          "name": "GRC / TUR",
+          "score": 56
+        },
+        {
           "name": "RUS / UKR",
-          "score": 79
+          "score": 82
         },
         {
           "name": "USA / IRN",
-          "score": 69
+          "score": 70
         },
         {
           "name": "CHN / PHL",
-          "score": 23
+          "score": 30
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-19T01:43:06.619Z",
+      "asOf": "2026-12-19T07:01:22.172Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -100,7 +100,7 @@
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "16 mHz",
+              "v": "-14 mHz",
               "s": 9
             }
           ]
@@ -111,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "32.6%",
+              "v": "29.3%",
               "s": 0
             }
           ]
@@ -119,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-19T01:43:06.050Z",
+      "asOf": "2026-12-19T07:01:12.244Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 6
+      "ongoing": 5
     },
     "science": {
-      "asOf": "2026-12-19T01:43:05.773Z",
+      "asOf": "2026-12-19T07:01:17.521Z",
       "count": 45,
       "items": [
         {
@@ -161,12 +161,27 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-19T01:43:07.289Z",
+      "asOf": "2026-12-19T07:01:13.548Z",
       "items": [
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-18T21:45:15.000Z"
+          "publishedAt": "2026-12-19T05:13:33.000Z"
+        },
+        {
+          "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+          "publishedAt": "2026-12-19T05:00:28.000Z"
+        },
+        {
+          "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
+          "publishedAt": "2026-12-19T02:08:00.000Z"
+        },
+        {
+          "title": "How Russia’s Shadow War Undermines the Trump Administration’s Goals in Europe",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWtRUGZSR0JEMkdRaXB3RXQ3U1lDanJ2THdHdDFWU2FkcFJFNjM4SG9sN3huLW9ZMC03a3I3WHNOOF9WaGdlUzh3enpld25yRDlvTGQ5V1dYdmVMQWh5RnY2SzFWNEN1UmhWUERDejRFRTd0UWFWRkpHV2FlZTYtQU55Tzk5UWJFNmNQZnpQTlI0bjF1aHo4TnN0Z0d5R2RaOXVzUXZmdHA2dkpuaU9wWV9wUmRlSzFLRVJHMV9law?oc=5",
+          "publishedAt": "2026-12-19T01:07:30.000Z"
         },
         {
           "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
@@ -197,26 +212,11 @@
           "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTFgwa2x1Q0hXTC05MVhoSDJxMFF5WGVoWjVVOWpKUGtwQUFNdWxJUXBaanZ1YXZlREdhdVo4ellXMHFrdlV1b2dvSU93VnQtdnFHOXkydWNhbEl6elBXUUd5cFlBYWlIWktqSEpTX1R2YmZTbEMzcUc0THlMX3VWbzQ3SFF4OUp3OV9ETy03X1FoNnhfelllYjBldU5MMEoyUnZzVkJvcDhsdlkza0p4b2FEdEVEQ2ZPc2RNam9KbTlEMU9EajI1Tw?oc=5",
           "publishedAt": "2026-12-18T15:08:35.000Z"
-        },
-        {
-          "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
-          "publishedAt": "2026-12-18T14:52:46.000Z"
-        },
-        {
-          "title": "Ukraine attacked Crimean bridge before U.S.-brokered holiday ceasefire, Russia says",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTBmSnJhZ1ZoWW9Sb2tCWXhJMmFBR19lQ3pWMXg1blo0YmNKMTlOcmlObzVBNWJmeHptTjcxaDEwWTVwQllXdW9yTzRiT2NVM24wVFNOWVozNzJtSWlyWWNjRnN1cXZabGxMWWNhMEdZamYwOHNlbktzUGotOTlmenRENFB5WndEUFBIRTZTd2RZWXo0Q1dRRHE2R2JlejdMR0RwRTZTVXU1bkFhT3h1WQ?oc=5",
-          "publishedAt": "2026-12-18T14:23:00.000Z"
-        },
-        {
-          "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlVJeFhTRC1OcENWa3VzRjVsbUtoTkdtSjVZRVg3bl9VRFF2Qm80NW5xbXlCWnppSHRaR2JMcW1jdjVpNW9WQ1NIa2FsaHlDX25XQ2d6eTMtRmVNUVR5N0dHLUh2MFBaS1Z0NzZyX1NYUFBJbnFDNE5IbTQ0akpyM0xsQlBuMFNHQzdPLVprVzdncGNvS3kyTTh6NlJobV9FR3h1ZGJSV242NWthaF95bA?oc=5",
-          "publishedAt": "2026-12-18T13:58:32.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-19T01:43:07.433214+00:00",
+      "asOf": "2026-12-19T07:01:14.595334+00:00",
       "date": "2026-12-19",
       "entries": [
         {

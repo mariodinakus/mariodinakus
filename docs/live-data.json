@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-18T22:28:18.070478+00:00",
+  "generatedAt": "2026-12-19T01:43:08.710190+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-18T22:28:18.028Z",
+      "asOf": "2026-12-19T01:43:08.635Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.9,
+          "champion": 29.2,
           "wins": 60.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 16.3,
-          "wins": 55.2
+          "champion": 17.5,
+          "wins": 55.3
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.1,
-          "wins": 54.8
+          "champion": 10.4,
+          "wins": 54.9
         },
         {
           "name": "Miami Heat",
-          "champion": 7.2,
-          "wins": 50.7
+          "champion": 6.9,
+          "wins": 50.9
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 5.8,
+          "champion": 6.1,
           "wins": 48.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-18T22:28:15.636Z",
+      "asOf": "2026-12-19T01:43:06.041Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 37
+          "score": 38
         },
         {
           "name": "RUS / NATO",
-          "score": 85
+          "score": 82
         },
         {
           "name": "ISR / IRN",
-          "score": 67
+          "score": 65
         },
         {
           "name": "IND / PAK",
-          "score": 68
+          "score": 71
         },
         {
           "name": "CHN / TWN",
@@ -57,27 +57,27 @@
         },
         {
           "name": "CHN / JPN",
-          "score": 39
+          "score": 42
         },
         {
           "name": "KOR / PRK",
-          "score": 71
+          "score": 55
         },
         {
           "name": "USA / VEN",
-          "score": 50
+          "score": 56
         },
         {
           "name": "GRC / TUR",
-          "score": 47
+          "score": 50
         },
         {
           "name": "RUS / UKR",
-          "score": 77
+          "score": 79
         },
         {
           "name": "USA / IRN",
-          "score": 66
+          "score": 69
         },
         {
           "name": "CHN / PHL",
@@ -86,7 +86,7 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-18T22:28:16.036Z",
+      "asOf": "2026-12-19T01:43:06.619Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,12 +96,12 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 6,
+          "score": 9,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-1 mHz",
-              "s": 6
+              "v": "16 mHz",
+              "s": 9
             }
           ]
         },
@@ -111,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "16.2%",
+              "v": "32.6%",
               "s": 0
             }
           ]
@@ -119,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-18T22:28:15.759Z",
+      "asOf": "2026-12-19T01:43:06.050Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 5
+      "ongoing": 6
     },
     "science": {
-      "asOf": "2026-12-18T22:28:15.339Z",
+      "asOf": "2026-12-19T01:43:05.773Z",
       "count": 45,
       "items": [
         {
@@ -161,7 +161,7 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-18T22:28:16.740Z",
+      "asOf": "2026-12-19T01:43:07.289Z",
       "items": [
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -194,11 +194,6 @@
           "publishedAt": "2026-12-18T16:50:29.000Z"
         },
         {
-          "title": "Russian strike sets wooden Ukrainian church ablaze",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-          "publishedAt": "2026-12-18T16:17:39.000Z"
-        },
-        {
           "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTFgwa2x1Q0hXTC05MVhoSDJxMFF5WGVoWjVVOWpKUGtwQUFNdWxJUXBaanZ1YXZlREdhdVo4ellXMHFrdlV1b2dvSU93VnQtdnFHOXkydWNhbEl6elBXUUd5cFlBYWlIWktqSEpTX1R2YmZTbEMzcUc0THlMX3VWbzQ3SFF4OUp3OV9ETy03X1FoNnhfelllYjBldU5MMEoyUnZzVkJvcDhsdlkza0p4b2FEdEVEQ2ZPc2RNam9KbTlEMU9EajI1Tw?oc=5",
           "publishedAt": "2026-12-18T15:08:35.000Z"
@@ -212,11 +207,16 @@
           "title": "Ukraine attacked Crimean bridge before U.S.-brokered holiday ceasefire, Russia says",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTBmSnJhZ1ZoWW9Sb2tCWXhJMmFBR19lQ3pWMXg1blo0YmNKMTlOcmlObzVBNWJmeHptTjcxaDEwWTVwQllXdW9yTzRiT2NVM24wVFNOWVozNzJtSWlyWWNjRnN1cXZabGxMWWNhMEdZamYwOHNlbktzUGotOTlmenRENFB5WndEUFBIRTZTd2RZWXo0Q1dRRHE2R2JlejdMR0RwRTZTVXU1bkFhT3h1WQ?oc=5",
           "publishedAt": "2026-12-18T14:23:00.000Z"
+        },
+        {
+          "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlVJeFhTRC1OcENWa3VzRjVsbUtoTkdtSjVZRVg3bl9VRFF2Qm80NW5xbXlCWnppSHRaR2JMcW1jdjVpNW9WQ1NIa2FsaHlDX25XQ2d6eTMtRmVNUVR5N0dHLUh2MFBaS1Z0NzZyX1NYUFBJbnFDNE5IbTQ0akpyM0xsQlBuMFNHQzdPLVprVzdncGNvS3kyTTh6NlJobV9FR3h1ZGJSV242NWthaF95bA?oc=5",
+          "publishedAt": "2026-12-18T13:58:32.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-18T22:28:17.197024+00:00",
+      "asOf": "2026-12-19T01:43:07.433214+00:00",
       "date": "2026-12-19",
       "entries": [
         {

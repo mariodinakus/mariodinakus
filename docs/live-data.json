@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-20T10:53:01.334215+00:00",
+  "generatedAt": "2026-12-20T16:11:38.336990+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-20T10:53:01.319Z",
+      "asOf": "2026-12-20T16:11:38.279Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.9,
-          "wins": 59.9
+          "champion": 28.6,
+          "wins": 59.8
         },
         {
           "name": "Boston Celtics",
-          "champion": 19.3,
+          "champion": 18.7,
           "wins": 56
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.7,
-          "wins": 56.1
-        },
-        {
-          "name": "Miami Heat",
-          "champion": 7.9,
-          "wins": 51.4
+          "champion": 12.9,
+          "wins": 56.2
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.4,
-          "wins": 55.3
+          "champion": 7.9,
+          "wins": 55.5
+        },
+        {
+          "name": "Miami Heat",
+          "champion": 7.1,
+          "wins": 51.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-20T10:52:59.240Z",
+      "asOf": "2026-12-20T16:11:35.933Z",
       "pairs": [
         {
           "name": "USA / CHN",
@@ -41,11 +41,11 @@
         },
         {
           "name": "RUS / NATO",
-          "score": 84
+          "score": 82
         },
         {
           "name": "ISR / IRN",
-          "score": 67
+          "score": 66
         },
         {
           "name": "IND / PAK",
@@ -53,31 +53,31 @@
         },
         {
           "name": "CHN / TWN",
-          "score": 43
-        },
-        {
-          "name": "CHN / JPN",
-          "score": 47
-        },
-        {
-          "name": "KOR / PRK",
-          "score": 34
-        },
-        {
-          "name": "USA / VEN",
           "score": 53
         },
         {
+          "name": "CHN / JPN",
+          "score": 44
+        },
+        {
+          "name": "KOR / PRK",
+          "score": 32
+        },
+        {
+          "name": "USA / VEN",
+          "score": 50
+        },
+        {
           "name": "GRC / TUR",
-          "score": 36
+          "score": 38
         },
         {
           "name": "RUS / UKR",
-          "score": 82
+          "score": 79
         },
         {
           "name": "USA / IRN",
-          "score": 69
+          "score": 79
         },
         {
           "name": "CHN / PHL",
@@ -86,7 +86,7 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-20T10:52:59.290Z",
+      "asOf": "2026-12-20T16:11:36.442Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 4,
+          "score": 10,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-1 mHz",
-              "s": 4
+              "v": "-18 mHz",
+              "s": 10
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 83,
+          "score": 44,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "81.3%",
-              "s": 83
+              "v": "62.2%",
+              "s": 44
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-20T10:52:59.030Z",
+      "asOf": "2026-12-20T16:11:35.937Z",
       "down": 1,
       "degraded": 3,
       "ongoing": 5
     },
     "science": {
-      "asOf": "2026-12-20T10:52:58.918Z",
+      "asOf": "2026-12-20T16:11:35.646Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-20T10:53:00.065Z",
+      "asOf": "2026-12-20T16:11:37.031Z",
       "items": [
         {
-          "title": "Rubio Says Kyiv and Moscow Remain Too Far Apart for Final Peace Deal",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DTHRrWi1mZFc4R05FcHVmdVVPNWp5Mkl6R2puRE1xbWRLSHNpMklxOUFLcVJjUUxGaWZ2Tk41b19ZUjFuSExUdy1CMA?oc=5",
-          "publishedAt": "2026-12-20T10:22:53.000Z"
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T15:50:30.000Z"
         },
         {
-          "title": "US believes Russia was behind Serbia explosives factory blast: report",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWDlkb3BZLUdmM3JlTnRPdWNiMVp2MWxPY19LT3BvU2dJVkgwUWl0QnA1eHV6ZUdrR0RSZF9BSGJqUmtDUUc1Z0wxMHNvZHl4UHNtelZJUzRSWF9sOUY2am5TSXE3c1Rtei1XRFF3UXpzZW8xQ1JzNWtuOUpLMDlOWU94WkgxeFc0U2ZneWVXVXNRZ1RSSU5ueExycWFHWTBRc2puZXJoU0haUXlHeWRJdXhucDFfUHVxR1FETElkN0xNUQ?oc=5",
-          "publishedAt": "2026-12-20T07:01:01.000Z"
-        },
-        {
-          "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
-          "publishedAt": "2026-12-20T05:11:00.000Z"
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "publishedAt": "2026-12-20T15:28:15.000Z"
         },
         {
           "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
-          "publishedAt": "2026-12-20T00:31:09.000Z"
+          "publishedAt": "2026-12-20T15:10:04.000Z"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, December 19, 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU25rd05RX1BlNldFX3lOTHgzNDZTcV9CN3p2UVc3ZXEyZklJWkljWDYxcVVGS2E0MDFIcTlGUXphb0VnSkJvd0UzX0JTRUVOd2Y2U1l3VG1VQ0loekx4aC0tQy1RYWFwQTJ1eTRsZXBkYzBZbGhIOTNiYUZJeDh3TEJ5ZjY0bkNrYnhZMHlVRDZjQWZuUzd4VlVwUC1wYjlaRG5adlR5MFdtaEo3?oc=5",
-          "publishedAt": "2026-12-20T00:11:56.000Z"
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQTBCRlhNWXp2MklVQm9rQW5kaVJ4S2ZXOXN0WkhFYlNubGhyMWI1STRhbjdmX1lBSFRlTHMwVWtFWC01UzRaWnZpZ1daUTRQWjRwVkIwbEFDMjg4eE1EZU9qblJCZHpkM1d4ZHJYQkpPbGpHS284X3QwUjNaRzRnek1PNDBTaHhZQ2ItZExzV3V0YzhEMGxMZU5kSWlsYWRvTkZyXzlSRzlFcWxPNkJOaUpydndDSHhDaEpQc0dKYVNwVzlubzlhWlI3ZUlmODNxMEh6dEtoZDNldw?oc=5",
+          "publishedAt": "2026-12-20T13:34:00.000Z"
         },
         {
-          "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-          "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-19T20:47:00.000Z"
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+          "publishedAt": "2026-12-20T13:15:51.000Z"
         },
         {
-          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-          "publishedAt": "2026-12-19T18:33:48.000Z"
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzVGV0Z0Ty1vazEyWHAxUEo1TGp6Y0I1cmhhcTRXWW44RElwM21HdDlPZ0FHTVZWU2lfSDI2R096VHdlaHJNbjNaWEZXOEFCdDRMNDR0STlKY2dpY3dBQUFSLVVvUTBpYUozV19QS2F6T1hhRHQzZjZnbTZGZlVvSXVUOE9ZcDBMOW80NU52b0REc3Z1RDZoMXVkcThBdw?oc=5",
+          "publishedAt": "2026-12-20T12:04:00.000Z"
         },
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T17:22:40.000Z"
+          "title": "Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeEF2OTV6X2FmdVJfdklXdnVMcGJXWkhsQUNKVC1NLVJNMmttSWk3VHVFQ1cydF9wLW9KSDdFOFpIVkxpcWVISS1rUWtXNE1lZ1dNanluWlhSRjVqdVNxeVUxUENtX3pKb3lmYlAyNUxJOXZxZEQxXzNKZ09ld1VkdmE2U1owSWxKSjF5WWlBSkJSX2drZUk3WndaYnQ3NE16YVA2czNxYjlRU1ozdE1ya010bFRBZ0Z1?oc=5",
+          "publishedAt": "2026-12-20T11:57:02.000Z"
         },
         {
-          "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-19T16:48:00.000Z"
+          "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
+          "publishedAt": "2026-12-20T11:39:44.000Z"
         },
         {
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T15:59:59.000Z"
+          "title": "Ukraine stages new attack on Crimea bridge: Russia",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aSGM0SkVla09IdlRWR2Fpb2t4NWw2Y3Q3QkcxeGVnUURsZm5TbU1ta0JILUVnUlNnX2lrdkllVkd2eXdhNEM3M196QXZnbTk5eTg4M2FwaEM1ckVPaWxST2h3T2p6VHVWM2JhSG5QT2tkS2ZQdHEtbw?oc=5",
+          "publishedAt": "2026-12-20T11:07:59.000Z"
+        },
+        {
+          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+          "publishedAt": "2026-12-20T10:47:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-20T10:52:59.991372+00:00",
+      "asOf": "2026-12-20T16:11:37.447680+00:00",
       "date": "2026-12-20",
       "entries": [
         {

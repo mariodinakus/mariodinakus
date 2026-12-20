@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-20T16:11:38.336990+00:00",
+  "generatedAt": "2026-12-20T20:07:54.177112+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-20T16:11:38.279Z",
+      "asOf": "2026-12-20T20:07:54.158Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.6,
-          "wins": 59.8
+          "champion": 28.3,
+          "wins": 59.9
         },
         {
           "name": "Boston Celtics",
-          "champion": 18.7,
+          "champion": 19.2,
           "wins": 56
         },
         {
           "name": "Houston Rockets",
-          "champion": 12.9,
+          "champion": 12,
           "wins": 56.2
         },
         {
-          "name": "Los Angeles Lakers",
-          "champion": 7.9,
-          "wins": 55.5
+          "name": "Miami Heat",
+          "champion": 8,
+          "wins": 51.8
         },
         {
-          "name": "Miami Heat",
-          "champion": 7.1,
-          "wins": 51.5
+          "name": "Los Angeles Lakers",
+          "champion": 7.6,
+          "wins": 55.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-20T16:11:35.933Z",
+      "asOf": "2026-12-20T20:07:50.957Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 45
+          "score": 46
         },
         {
           "name": "RUS / NATO",
-          "score": 82
+          "score": 78
         },
         {
           "name": "ISR / IRN",
-          "score": 66
+          "score": 67
         },
         {
           "name": "IND / PAK",
-          "score": 70
+          "score": 72
         },
         {
           "name": "CHN / TWN",
-          "score": 53
-        },
-        {
-          "name": "CHN / JPN",
-          "score": 44
-        },
-        {
-          "name": "KOR / PRK",
-          "score": 32
-        },
-        {
-          "name": "USA / VEN",
           "score": 50
         },
         {
+          "name": "CHN / JPN",
+          "score": 47
+        },
+        {
+          "name": "KOR / PRK",
+          "score": 34
+        },
+        {
+          "name": "USA / VEN",
+          "score": 48
+        },
+        {
           "name": "GRC / TUR",
-          "score": 38
+          "score": 50
         },
         {
           "name": "RUS / UKR",
-          "score": 79
+          "score": 78
         },
         {
           "name": "USA / IRN",
@@ -81,12 +81,12 @@
         },
         {
           "name": "CHN / PHL",
-          "score": 25
+          "score": 22
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-20T16:11:36.442Z",
+      "asOf": "2026-12-20T20:07:51.464Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 10,
+          "score": 9,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-18 mHz",
-              "s": 10
+              "v": "-7 mHz",
+              "s": 9
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 44,
+          "score": 15,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "62.2%",
-              "s": 44
+              "v": "47.3%",
+              "s": 15
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-20T16:11:35.937Z",
+      "asOf": "2026-12-20T20:07:51.090Z",
       "down": 1,
       "degraded": 3,
       "ongoing": 5
     },
     "science": {
-      "asOf": "2026-12-20T16:11:35.646Z",
+      "asOf": "2026-12-20T20:07:50.892Z",
       "count": 45,
       "items": [
         {
@@ -161,8 +161,28 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-20T16:11:37.031Z",
+      "asOf": "2026-12-20T20:07:52.125Z",
       "items": [
+        {
+          "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-20T19:05:00.000Z"
+        },
+        {
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-20T19:04:00.000Z"
+        },
+        {
+          "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+          "publishedAt": "2026-12-20T16:46:28.000Z"
+        },
+        {
+          "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
+          "publishedAt": "2026-12-20T16:01:33.000Z"
+        },
         {
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -172,21 +192,6 @@
           "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
           "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
           "publishedAt": "2026-12-20T15:28:15.000Z"
-        },
-        {
-          "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
-          "publishedAt": "2026-12-20T15:10:04.000Z"
-        },
-        {
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQTBCRlhNWXp2MklVQm9rQW5kaVJ4S2ZXOXN0WkhFYlNubGhyMWI1STRhbjdmX1lBSFRlTHMwVWtFWC01UzRaWnZpZ1daUTRQWjRwVkIwbEFDMjg4eE1EZU9qblJCZHpkM1d4ZHJYQkpPbGpHS284X3QwUjNaRzRnek1PNDBTaHhZQ2ItZExzV3V0YzhEMGxMZU5kSWlsYWRvTkZyXzlSRzlFcWxPNkJOaUpydndDSHhDaEpQc0dKYVNwVzlubzlhWlI3ZUlmODNxMEh6dEtoZDNldw?oc=5",
-          "publishedAt": "2026-12-20T13:34:00.000Z"
-        },
-        {
-          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-          "publishedAt": "2026-12-20T13:15:51.000Z"
         },
         {
           "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
@@ -207,16 +212,11 @@
           "title": "Ukraine stages new attack on Crimea bridge: Russia",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aSGM0SkVla09IdlRWR2Fpb2t4NWw2Y3Q3QkcxeGVnUURsZm5TbU1ta0JILUVnUlNnX2lrdkllVkd2eXdhNEM3M196QXZnbTk5eTg4M2FwaEM1ckVPaWxST2h3T2p6VHVWM2JhSG5QT2tkS2ZQdHEtbw?oc=5",
           "publishedAt": "2026-12-20T11:07:59.000Z"
-        },
-        {
-          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-          "publishedAt": "2026-12-20T10:47:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-20T16:11:37.447680+00:00",
+      "asOf": "2026-12-20T20:07:52.355211+00:00",
       "date": "2026-12-20",
       "entries": [
         {

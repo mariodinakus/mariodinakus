@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-20T23:38:03.220613+00:00",
+  "generatedAt": "2026-12-21T02:43:05.540168+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-20T23:38:03.123Z",
+      "asOf": "2026-12-21T02:43:05.442Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.4,
-          "wins": 59.8
+          "champion": 28.8,
+          "wins": 60.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 19.5,
-          "wins": 56
+          "champion": 18.7,
+          "wins": 55.9
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.3,
-          "wins": 55.2
+          "champion": 10.5,
+          "wins": 55
         },
         {
           "name": "Miami Heat",
-          "champion": 7.9,
-          "wins": 51.7
+          "champion": 8.3,
+          "wins": 52.1
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.9,
-          "wins": 55.6
+          "champion": 8.1,
+          "wins": 55.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-20T23:38:00.121Z",
+      "asOf": "2026-12-21T02:43:01.941Z",
       "pairs": [
         {
           "name": "USA / CHN",
@@ -41,23 +41,23 @@
         },
         {
           "name": "RUS / NATO",
-          "score": 76
+          "score": 79
         },
         {
           "name": "ISR / IRN",
-          "score": 72
+          "score": 69
         },
         {
           "name": "IND / PAK",
-          "score": 73
+          "score": 71
         },
         {
           "name": "CHN / TWN",
-          "score": 56
+          "score": 62
         },
         {
           "name": "CHN / JPN",
-          "score": 46
+          "score": 45
         },
         {
           "name": "KOR / PRK",
@@ -65,28 +65,28 @@
         },
         {
           "name": "USA / VEN",
-          "score": 55
+          "score": 53
         },
         {
           "name": "GRC / TUR",
-          "score": 42
+          "score": 38
         },
         {
           "name": "RUS / UKR",
-          "score": 77
+          "score": 80
         },
         {
           "name": "USA / IRN",
-          "score": 79
+          "score": 78
         },
         {
           "name": "CHN / PHL",
-          "score": 22
+          "score": 30
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-20T23:38:01.146Z",
+      "asOf": "2026-12-21T02:43:04.043Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,82 +96,77 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 10,
+          "score": 8,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "13 mHz",
-              "s": 10
+              "v": "6 mHz",
+              "s": 8
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 24,
+          "score": 29,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "51.9%",
-              "s": 24
+              "v": "54.4%",
+              "s": 29
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-20T23:38:00.142Z",
+      "asOf": "2026-12-21T02:43:02.940Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 5
+      "ongoing": 6
     },
     "science": {
-      "asOf": "2026-12-20T23:37:59.986Z",
+      "asOf": "2026-12-21T02:43:02.840Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.29440v1",
-          "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
-          "url": "https://arxiv.org/abs/2612.29440v1",
-          "published": "2026-12-17T18:59:45.000Z"
+          "id": "arxiv:2612.30030v1",
+          "title": "Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics",
+          "url": "https://arxiv.org/abs/2612.30030v1",
+          "published": "2026-12-18T04:37:18.000Z"
         },
         {
-          "id": "arxiv:2612.29436v1",
-          "title": "Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics",
-          "url": "https://arxiv.org/abs/2612.29436v1",
-          "published": "2026-12-17T18:59:30.000Z"
+          "id": "arxiv:2612.30029v1",
+          "title": "Discriminating photophobic axion-like particles through electron kinematics at FCC-ee",
+          "url": "https://arxiv.org/abs/2612.30029v1",
+          "published": "2026-12-18T04:35:37.000Z"
         },
         {
-          "id": "arxiv:2612.29433v1",
-          "title": "Imaging spin-glass formation one flip at a time",
-          "url": "https://arxiv.org/abs/2612.29433v1",
-          "published": "2026-12-17T18:59:13.000Z"
+          "id": "arxiv:2612.30019v1",
+          "title": "Adelic sigma models and $L$-functions",
+          "url": "https://arxiv.org/abs/2612.30019v1",
+          "published": "2026-12-18T04:26:15.000Z"
         },
         {
-          "id": "arxiv:2612.29431v1",
-          "title": "The Causal Geometry of Pairs of Spacelike Strings",
-          "url": "https://arxiv.org/abs/2612.29431v1",
-          "published": "2026-12-17T18:58:42.000Z"
+          "id": "arxiv:2612.30005v1",
+          "title": "Following Black Hole microstates in the D1D5 system",
+          "url": "https://arxiv.org/abs/2612.30005v1",
+          "published": "2026-12-18T04:11:40.000Z"
         },
         {
-          "id": "arxiv:2612.29428v1",
-          "title": "Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional",
-          "url": "https://arxiv.org/abs/2612.29428v1",
-          "published": "2026-12-17T18:58:25.000Z"
+          "id": "arxiv:2612.30002v1",
+          "title": "Local and Global Host-galaxy Environments of Type Ia Supernovae from Full-spectrum Fitting",
+          "url": "https://arxiv.org/abs/2612.30002v1",
+          "published": "2026-12-18T04:06:20.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-20T23:38:01.691Z",
+      "asOf": "2026-12-21T02:43:03.470Z",
       "items": [
         {
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-20T22:19:15.000Z"
-        },
-        {
-          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQmdrMWRmel81RS1VQkpnZFVCZEZnV25QZkhGNVpPQWpWSl9xaV9wSFZtS0h6TTlsU24yYTZqb0lSdFhmaktrMlNtODZISzBSUTRTNGRRMHRyN1U1LTBRRW9rbGpyUDlJWm9vZHhzWXhRNVhfZ1ZITGNFQ0NVc25Yc1hqNDMwQ2RpVWN6Wkw3NjdBMTdXTUwzeEh3Vi15V3RVOF9pRk5NSDRtTUhHMjc3N3JuUlZVYklBUmpuUWFYV2ozOUlJR1VwanZ4QkZwWXRBMTRlMHpaUDhsV2FP0gHcAUFVX3lxTE8wNnNPUlVxclpKa0gzQzE5OWhjQzBpSGUyTjZxSGZDZHJIS0lzUzQ5STNXXzNJSGZBUEx6cF9PMVhzenZLdzV2SDA0MUJJTlNidVhjd2tTMVc0S2tnMndybDRPa0h0N0VmMUdBOWpwTXIxd2FFcGpSRnFOQnY0VWtzaXFvNmZZRG1hTFZpRGVPQjBkeFVYTnJvdEtyNFliNG41akdmdUwxY0tueURWMHg2UHM4NC1XQXlZRlFWZkJYZmNnOGtBY0dJNFRndGtyYmpCak9CeTJLS0NicFY?oc=5",
-          "publishedAt": "2026-12-20T20:36:16.000Z"
         },
         {
           "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
@@ -194,29 +189,34 @@
           "publishedAt": "2026-12-20T16:46:28.000Z"
         },
         {
+          "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmYwWXhPZ3NJTkM4U0IxS3VPTVlkNUdkdzM1U2Z0bEJ0ZnFfejFIQ201aVd1ZGRzZlR1X0VISXhwNk94SWMwY19PWjg4ckY1Ul9jaTBqb1M5MzdzWm5lMXM4ajVZWFlTV1N2dnFuX1VSLVZIR0JmN1hUWWkyZ2JscHBaY3Zyb2wteXlaT004T2JCaU90TjJCdzZfeDBBVmJIdmZhTXJodzV5V3hBcF9ud0hhRdIBuAFBVV95cUxNa21rUnRKLTBxS2FyelVXRzNTWlhyVVVsUUVVSkJEUmFLaWJ2WGtLb25KZ2ZSTmJpQ3U2RklYMWNJSDB2YTQzU1VDMWpLZ1N5YlJOTlZvRjgxOFoyWFhpT2xWX1ZKT25mQXJlQ0syQmJRamtDZDNacFVwY1VFaEY0bjZmNEJpcWlKM3BieE5kczVVcHpoZTBneG54NFhjaXJzdW9NUG5JaFBpTEdJTEo3Q2ViWEtGTW1n?oc=5",
+          "publishedAt": "2026-12-20T16:11:40.000Z"
+        },
+        {
           "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
           "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
           "publishedAt": "2026-12-20T15:28:15.000Z"
         },
         {
+          "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
+          "publishedAt": "2026-12-20T14:30:11.000Z"
+        },
+        {
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzVGV0Z0Ty1vazEyWHAxUEo1TGp6Y0I1cmhhcTRXWW44RElwM21HdDlPZ0FHTVZWU2lfSDI2R096VHdlaHJNbjNaWEZXOEFCdDRMNDR0STlKY2dpY3dBQUFSLVVvUTBpYUozV19QS2F6T1hhRHQzZjZnbTZGZlVvSXVUOE9ZcDBMOW80NU52b0REc3Z1RDZoMXVkcThBdw?oc=5",
+          "publishedAt": "2026-12-20T12:04:00.000Z"
+        },
+        {
           "title": "Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeEF2OTV6X2FmdVJfdklXdnVMcGJXWkhsQUNKVC1NLVJNMmttSWk3VHVFQ1cydF9wLW9KSDdFOFpIVkxpcWVISS1rUWtXNE1lZ1dNanluWlhSRjVqdVNxeVUxUENtX3pKb3lmYlAyNUxJOXZxZEQxXzNKZ09ld1VkdmE2U1owSWxKSjF5WWlBSkJSX2drZUk3WndaYnQ3NE16YVA2czNxYjlRU1ozdE1ya010bFRBZ0Z1?oc=5",
           "publishedAt": "2026-12-20T11:57:02.000Z"
-        },
-        {
-          "title": "Ukraine stages new attack on Crimea bridge: Russia",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aSGM0SkVla09IdlRWR2Fpb2t4NWw2Y3Q3QkcxeGVnUURsZm5TbU1ta0JILUVnUlNnX2lrdkllVkd2eXdhNEM3M196QXZnbTk5eTg4M2FwaEM1ckVPaWxST2h3T2p6VHVWM2JhSG5QT2tkS2ZQdHEtbw?oc=5",
-          "publishedAt": "2026-12-20T11:07:59.000Z"
-        },
-        {
-          "title": "Russia and Ukraine Not Yet Ready for Final Peace Deal, Rubio Says",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DTHRrWi1mZFc4R05FcHVmdVVPNWp5Mkl6R2puRE1xbWRLSHNpMklxOUFLcVJjUUxGaWZ2Tk41b19ZUjFuSExUdy1CMA?oc=5",
-          "publishedAt": "2026-12-20T10:22:53.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-20T23:38:01.524890+00:00",
+      "asOf": "2026-12-21T02:43:03.503039+00:00",
       "date": "2026-12-21",
       "entries": [
         {

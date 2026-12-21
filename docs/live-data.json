@@ -1,131 +1,131 @@
 {
-  "generatedAt": "2026-12-21T09:45:35.607212+00:00",
+  "generatedAt": "2026-12-21T19:32:11.170371+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-21T09:45:35.583Z",
+      "asOf": "2026-12-21T19:32:11.061Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 28.9,
-          "wins": 60.3
+          "champion": 30,
+          "wins": 60.2
         },
         {
           "name": "Boston Celtics",
-          "champion": 19.3,
-          "wins": 56.5
+          "champion": 20.6,
+          "wins": 56.8
         },
         {
           "name": "Houston Rockets",
-          "champion": 11,
-          "wins": 55.2
+          "champion": 10.9,
+          "wins": 55.1
         },
         {
           "name": "Miami Heat",
-          "champion": 8.7,
-          "wins": 52.1
+          "champion": 8.3,
+          "wins": 52.4
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.9,
-          "wins": 55.4
+          "champion": 7.3,
+          "wins": 55.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-21T09:45:33.418Z",
+      "asOf": "2026-12-21T19:32:08.650Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 38
+          "score": 46
         },
         {
           "name": "RUS / NATO",
-          "score": 86
+          "score": 82
         },
         {
           "name": "ISR / IRN",
-          "score": 72
+          "score": 73
         },
         {
           "name": "IND / PAK",
-          "score": 76
+          "score": null
         },
         {
           "name": "CHN / TWN",
-          "score": 55
+          "score": 58
         },
         {
           "name": "CHN / JPN",
-          "score": 47
+          "score": 36
         },
         {
           "name": "KOR / PRK",
-          "score": 26
-        },
-        {
-          "name": "USA / VEN",
-          "score": 47
-        },
-        {
-          "name": "GRC / TUR",
           "score": 31
         },
         {
+          "name": "USA / VEN",
+          "score": 85
+        },
+        {
+          "name": "GRC / TUR",
+          "score": 33
+        },
+        {
           "name": "RUS / UKR",
-          "score": 86
+          "score": 90
         },
         {
           "name": "USA / IRN",
-          "score": 79
+          "score": 68
         },
         {
           "name": "CHN / PHL",
-          "score": 25
+          "score": 30
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-21T09:45:34.378Z",
+      "asOf": "2026-12-21T19:32:11.154Z",
       "headline": {
-        "score": 13,
-        "system": "Ηπειρωτική Ευρώπη",
-        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
-        "tone": "calm"
+        "score": 33,
+        "system": "Διαστημικός καιρός",
+        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
+        "tone": "watch"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 13,
+          "score": 11,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "25 mHz",
-              "s": 13
+              "v": "-21 mHz",
+              "s": 11
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 38,
+          "score": 7,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "58.9%",
-              "s": 38
+              "v": "43.6%",
+              "s": 7
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-21T09:45:33.493Z",
+      "asOf": "2026-12-21T19:32:08.699Z",
       "down": 1,
-      "degraded": 3,
-      "ongoing": 5
+      "degraded": 2,
+      "ongoing": 66
     },
     "science": {
-      "asOf": "2026-12-21T09:45:33.351Z",
+      "asOf": "2026-12-21T19:32:08.349Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-21T09:45:34.531Z",
+      "asOf": "2026-12-21T19:32:09.757Z",
       "items": [
         {
-          "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T09:41:29.000Z"
+          "title": "How Putin’s Phantom Victories Keep Peace out of Reach",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGdwUkpQMXE0YW9aYjJwQ1JZcklsUjA4MzJNczNqUGlURmZMZmdEdHI0QjVXTnZOUi1PWF9FQU1WaV96WnVjem5qWFhrNTF2d3ZORU0tdWQxN1RjeDZLNjA0SURUNWZnQVZRTG9aTkpZeFZDS3N0LV9xU2VxRThGOWVFZUY?oc=5",
+          "publishedAt": "2026-12-21T17:49:57.000Z"
         },
         {
-          "title": "Traffic suspended on Crimea bridge after fresh Ukrainian attack",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUNVT3RkYjlURk8tc194aVhaOWMzSzc2SG1DMnQya2FFa1NDdXgzc1dfVThPTzNTOE81R2drVExIWVNFdWJsTzBWTUI2LU0zWWdfYnVnRjdYQmx1YXdHMUh0a2VyR3lMempiejlEMHUxX0g1bHZ3Zk5qTmF0ajhyV1hYb3hTeEZudmc5ZmtYeTkwNzNlNGRXbUxXaGdIMGNnOEtzeGd5dncxdXFWeVVHeHByeF84OEtI?oc=5",
-          "publishedAt": "2026-12-21T06:44:47.000Z"
+          "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+          "publishedAt": "2026-12-21T17:19:01.000Z"
         },
         {
-          "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-          "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-          "publishedAt": "2026-12-21T06:00:26.000Z"
+          "title": "Russia accused of involvement in deadly Serbia factory blasts",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "publishedAt": "2026-12-21T17:08:05.000Z"
         },
         {
-          "title": "Estonian PM puts the heat on Ukraine ‘opt-outs’",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmxrSWxhQ1NXYzY0a09PeDBjMWp3dWM5OEJZNFJlWHJCM2NydHVqQkZBb21BQ2hNU0hxQzBRYmdjQ2tGbUg5aWFvVmtWNXBVMG9jY0FvX0F0LVBsU2NiRDM1S1dUTkxEVDNyUVpQOV85dFhURVp4TFRKdjMwWTRURkY3SU43YTdKOVFOcmktMGZKMTR4OWY3Z2pNSGFja3lr?oc=5",
-          "publishedAt": "2026-12-21T05:34:00.000Z"
+          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
+          "publishedAt": "2026-12-21T16:47:27.000Z"
         },
         {
-          "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUp1Tk81cEpPUEZSeG9EUkxjMDVHdTRJcTRHRjFwTXFaZUREaEd4MWh5RXpEekpKVmZHZ0g5S2ZtTTVyQ3QzQ245QTBDQUpReVpMdmE0bTZ3OVQ4MTJUVVEyOENzVm1CdldFa0dzcUlGUkREZG42R3NOLWo4bmNjLUQwSG1QZm0zeTRKeXNGc04tTmZN?oc=5",
-          "publishedAt": "2026-12-21T02:25:42.000Z"
+          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFZ5NEI3VFV0YTQzbTNCUndkVmxiOG5qRVdmSFlWd19ERS1xanJjVUp1VEFMS29ibkVwMkZHTklCV1YxcFpIYThvM085OUhqS0FjRmlLOGdMcXZQbjFIdFRhVjZjWDlHVmY0TWc2ZTM0UGsxUWVka0pXc3NsaFdxSUV1U1dtZmVMWDVlOTk2UUxyNTMwamRuakppNl9EbGozYTExVXJoekc4cElmR3RWUXVENG9TbG9Lb1hPVEZLMjJ3enBxM1ZRRXdB?oc=5",
+          "publishedAt": "2026-12-21T15:38:54.000Z"
         },
         {
-          "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
-          "publishedAt": "2026-12-21T01:08:00.000Z"
+          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5",
+          "publishedAt": "2026-12-21T14:44:00.000Z"
         },
         {
-          "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
-          "publishedAt": "2026-12-21T01:00:31.000Z"
+          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+          "publishedAt": "2026-12-21T14:34:22.000Z"
         },
         {
-          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-          "publishedAt": "2026-12-20T20:05:00.000Z"
+          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+          "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+          "publishedAt": "2026-12-21T13:49:18.000Z"
         },
         {
-          "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-20T19:05:00.000Z"
+          "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+          "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+          "publishedAt": "2026-12-21T13:24:24.000Z"
         },
         {
-          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-20T19:04:00.000Z"
+          "title": "Russia says unaware of Ukrainian request to extend holiday ceasefires",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHlBOG9ybExnVThmLXNLVFBxS3pWQmJTUW1JV2xKMVplSEJlUDJSSUF4RUFSdHlUVGtNNm5TNHhGck1OLUlCUGYwWkNnRTdmTEZsb2Q3dEdfbUNoc3BTWjFIWHZpMmxERVIwdGdlaFlTQk83U2NmQTdaWlUwbWtWRFhLZUd4azNVLTl2TWVJYUJtZjhZLW9fdFc0UlZ3Q01ZaEttN2tvUUk1UllCdGpfNC1WVzB2ZFJqTWxWei1n?oc=5",
+          "publishedAt": "2026-12-21T13:21:53.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-21T09:45:34.901538+00:00",
+      "asOf": "2026-12-21T19:32:10.033459+00:00",
       "date": "2026-12-21",
       "entries": [
         {

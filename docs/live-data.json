@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-22T16:52:38.829548+00:00",
+  "generatedAt": "2026-12-22T22:03:22.629843+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-22T16:52:35.506Z",
+      "asOf": "2026-12-22T22:03:14.452Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.7,
+          "champion": 29.9,
           "wins": 60.7
         },
         {
           "name": "Boston Celtics",
           "champion": 20.7,
-          "wins": 56.9
+          "wins": 56.8
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.7,
-          "wins": 55.2
-        },
-        {
-          "name": "Los Angeles Lakers",
-          "champion": 8.3,
-          "wins": 55.9
+          "champion": 10.5,
+          "wins": 55.1
         },
         {
           "name": "Miami Heat",
-          "champion": 8,
-          "wins": 52.4
+          "champion": 8.5,
+          "wins": 52.5
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "champion": 7.7,
+          "wins": 55.8
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-22T16:52:33.002Z",
+      "asOf": "2026-12-22T22:03:12.199Z",
       "pairs": [
         {
           "name": "USA / CHN",
@@ -41,11 +41,11 @@
         },
         {
           "name": "RUS / NATO",
-          "score": 56
+          "score": 55
         },
         {
           "name": "ISR / IRN",
-          "score": 64
+          "score": 66
         },
         {
           "name": "IND / PAK",
@@ -53,11 +53,11 @@
         },
         {
           "name": "CHN / TWN",
-          "score": 44
+          "score": 48
         },
         {
           "name": "CHN / JPN",
-          "score": null
+          "score": 20
         },
         {
           "name": "KOR / PRK",
@@ -65,28 +65,28 @@
         },
         {
           "name": "USA / VEN",
-          "score": 86
+          "score": 87
         },
         {
           "name": "GRC / TUR",
-          "score": null
+          "score": 41
         },
         {
           "name": "RUS / UKR",
-          "score": null
+          "score": 71
         },
         {
           "name": "USA / IRN",
-          "score": 42
+          "score": 46
         },
         {
           "name": "CHN / PHL",
-          "score": 42
+          "score": 44
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-22T16:52:38.687Z",
+      "asOf": "2026-12-22T22:03:14.964Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,139 +96,147 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 5,
+          "score": 12,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-4 mHz",
-              "s": 5
+              "v": "-26 mHz",
+              "s": 12
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 18,
+          "score": 0,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "48.8%",
-              "s": 18
+              "v": "20.5%",
+              "s": 0
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-22T16:52:32.899Z",
+      "asOf": "2026-12-22T22:03:12.151Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 64
+      "ongoing": 65
     },
     "science": {
-      "asOf": "2026-12-22T16:52:32.673Z",
-      "count": 45,
+      "asOf": "2026-12-22T22:03:22.585Z",
+      "count": 33,
       "items": [
         {
-          "id": "arxiv:2612.35526v1",
-          "title": "Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers",
-          "url": "https://arxiv.org/abs/2612.35526v1",
-          "published": "2026-12-21T18:59:57.000Z"
+          "id": "openalex:https://openalex.org/W7104034160",
+          "title": "Phase transition and critical behavior in gravitational collapse",
+          "url": "https://doi.org/10.1140/epjc/s10052-026-16694-w",
+          "published": "2026-12-21T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2612.35521v1",
-          "title": "Peccei-Quinn Symmetry Restoration During Inflation",
-          "url": "https://arxiv.org/abs/2612.35521v1",
-          "published": "2026-12-21T18:59:40.000Z"
+          "id": "openalex:https://openalex.org/W7117979079",
+          "title": "Relativistic Lindblad Description of the Electron’s Radiative Dynamics",
+          "url": "https://doi.org/10.1103/zw6b-bmm1",
+          "published": "2026-12-21T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2612.35515v1",
-          "title": "Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing",
-          "url": "https://arxiv.org/abs/2612.35515v1",
-          "published": "2026-12-21T18:59:17.000Z"
+          "id": "openalex:https://openalex.org/W7118672187",
+          "title": "Binary neutron star mergers with sphincs_bssn: Temperature-dependent equations of state and damping of constraint violations",
+          "url": "https://doi.org/10.1103/9h78-37b9",
+          "published": "2026-12-21T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2612.35505v1",
-          "title": "Cosmic isotropy and the dipole in the distribution of Quaia quasars",
-          "url": "https://arxiv.org/abs/2612.35505v1",
-          "published": "2026-12-21T18:57:51.000Z"
+          "id": "openalex:https://openalex.org/W7134819005",
+          "title": "Gauss-Bonnet corrected string/black hole transition in large dimensions",
+          "url": "https://doi.org/10.1007/jhep12(2026)229",
+          "published": "2026-12-21T12:00:00.000Z"
         },
         {
-          "id": "arxiv:2612.35499v1",
-          "title": "Why the Milky Way-M31 orbit is nearly radial",
-          "url": "https://arxiv.org/abs/2612.35499v1",
-          "published": "2026-12-21T18:56:00.000Z"
+          "id": "openalex:https://openalex.org/W7155530577",
+          "title": "Unitary time evolution and vacuum for a quantum stable ghost",
+          "url": "https://doi.org/10.1103/x8cc-dvz1",
+          "published": "2026-12-21T12:00:00.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-22T16:52:34.409Z",
+      "asOf": "2026-12-22T22:03:13.507Z",
       "items": [
         {
-          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
-          "publishedAt": "2026-12-22T16:25:44.000Z"
+          "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+          "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-22T21:59:00.000Z"
         },
         {
-          "title": "Jared Kushner says Europe and Kyiv must make security compromise with Russia, or U.S. won't guarantee Ukraine's security",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVlhZSXh6dVJ0U2otS2xPN1FiaVVlalVPcFJqTlFaLWttOXpRTFRXY3BBZmYzLW1HTHBaNFhOWkN4Z2hEcGVNUjRCWnZKYldiTW4wVUJMWTJtOU5RUjRBSGFQakN1aHZWU1htSnd2T0Q1OVBPblFoWWVERXFvT1JsdElkSGZndVZpYVE?oc=5",
-          "publishedAt": "2026-12-22T15:38:56.000Z"
+          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "publishedAt": "2026-12-22T21:33:45.000Z"
         },
         {
           "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T15:18:27.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
+          "publishedAt": "2026-12-22T21:32:03.000Z"
         },
         {
-          "title": "Europe must agree to Russian demands before US can protect Ukraine: peace envoy",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeS1Lc19DSDBiV0lDWndIUldLbi0xUGtkX2tBeDk1NUJBSVRJTzZ5QnpNa0VSUlFPM3diaWppNVNyMmlvenVPUEVveFI3Smd4QTloa0dfazdNaHhXNTlDcngtdTZJRmFGTXJnOUNxVkZzXzctVjhWaXBJMVNod25xMnRPMWxGSWFjelVtbU9aUjlaWTJ4eVN3?oc=5",
-          "publishedAt": "2026-12-22T14:12:00.000Z"
+          "title": "Could the Christmas truce between Russian and Ukraine lead to a longer ceasefire?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlRaTTNfa1cxX1JqNFVxMVhnbWd2S0YtTFF1QUdjSDZyTTJ6U1J2d2xvbTJraUJNcnJrWnV5MHFOVkFDbG9jRm9iVEQyeUF2TXlQaURzbXNWVUZON3RQOTZlRWhXc3VkOWg2TTloeG16UFMxMEpkU2t4Z3ZRdjJFVTl6LUJEeFlOMk9IUHpYSWlOQ3phVnliU1FnSU7SAZwBQVVfeXFMUHJmYzY2TWN4WmY4b2M2d0ZIRWpPQ3lvTHZDTUM2QkQxRW9sNmpZSkxyUDFnczNLOWFwYTBfSW9MVTFtaFQwemV2eWx6Ri1oR1dTTEJCWm1EZXpRTlRHMEpqYlNWbDZDZjRZQU4zaW1CTWhnNUxMRDM4LThHMnVxSm1XQmRjV2hydUY0REJCblZCenNqTkZWTHlhOHN3?oc=5",
+          "publishedAt": "2026-12-22T20:39:06.000Z"
         },
         {
-          "title": "Ukraine Pauses Push to Tap Frozen Russia Assets in EU Aid Talks",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUEdNWFh1N0E0M2p5U0tqTUE0WW5OcUFOWGJuSFBhWUlFNjBzSlVUV1VmV3VsYlplcnU3aUYxVmpPdjJwYzdBT3pHWUxrWjNWSmVDazMwY2hqVUNSZlE5T3JzbUQwQkdGa0ktZ3ZJUm1DNHRwcWF3bUlGajl4Q0V6aWNSaFRWZmxIOUFRcTg4NDVCbzczZmF1R2VqTVNUYlI2NHVGRk5YSDJ1amVuU3ZIM3RJV3c?oc=5",
-          "publishedAt": "2026-12-22T13:58:30.000Z"
+          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-22T20:38:00.000Z"
         },
         {
-          "title": "Brussels completes €45B payout to cash-strapped Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSE1vc2FnQzhXbk9JVUh6dUM2YUxhZVRxMzBJMnZDWEFxOFFDWlVZVXA0c3JiOTRmSDRoRVVYb2pRZXBSemlnSWhKVFhWSWtoV1U0UllYWlhmMWZtOEtsVmJCdDBpTTltSUdkSEVLbEtJbFVlN2NnVU1QTnk3ZTgxdnJ6MElPY2ROcHlWbUN3MU9DZw?oc=5",
-          "publishedAt": "2026-12-22T13:03:00.000Z"
+          "title": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T20:04:03.000Z"
         },
         {
-          "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-          "publishedAt": "2026-12-22T12:58:29.000Z"
+          "title": "Ukraine claims first successful use of its own ballistic missile",
+          "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-22T19:58:00.000Z"
         },
         {
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T12:57:35.000Z"
+          "title": "Trump's peace push is giving Putin more reasons to keep fighting",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3dad0U0NlB6eUd3RXNKcW9YRlk0TkZBbG1fS0YwX3V1eThBM2dmQW13VUhGMy1zenUyc2pHNnFILU13ZDV2cWxtd0pKSnhnN29pZmZuRXJwSW9Ya21iRWlPRFNyMVdfdkZ6aHZBWHI3NE5rZ1FCbmtyN2t0TkhDY0FRajQ3MElSZWpiSVhrWllpeGxENzI0?oc=5",
+          "publishedAt": "2026-12-22T19:10:16.000Z"
         },
         {
-          "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
-          "publishedAt": "2026-12-22T12:42:34.000Z"
+          "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
+          "publishedAt": "2026-12-22T17:59:16.000Z"
         },
         {
-          "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-          "publishedAt": "2026-12-22T11:56:00.000Z"
+          "title": "Kremlin hopes for trilateral Ukraine talks after New Year holidays",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWpNRHJvdW5FS2hUUVNKYkQxTXYwTkxmNTVXMU5PLW5xeGVNN1JfaTc4emduTXJwSHRxNTFxNFhjRjJHMWZuNUR4QVl5TzBwemp5SEc2NUpKbS1jeFJyT2QzSy01N01Ic0szMVlIZUZjSjdFR3hMVVJ3OUtial9ZeG81dFRoQnJnZXhjYkhwNVpXTjdYa011d2plYmVZdmpBRDFOR2FFSF9mQzlPNS00VVBsaEoxRFFYclE?oc=5",
+          "publishedAt": "2026-12-22T17:51:45.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-22T16:52:34.459424+00:00",
-      "date": "2026-12-22",
+      "asOf": "2026-12-22T22:03:13.581127+00:00",
+      "date": "2026-12-23",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
+          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

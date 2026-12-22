@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-21T19:32:11.170371+00:00",
+  "generatedAt": "2026-12-22T01:53:51.305522+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-21T19:32:11.061Z",
+      "asOf": "2026-12-22T01:53:46.349Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 30,
-          "wins": 60.2
+          "champion": 30.1,
+          "wins": 60.5
         },
         {
           "name": "Boston Celtics",
-          "champion": 20.6,
-          "wins": 56.8
+          "champion": 20.4,
+          "wins": 56.7
         },
         {
           "name": "Houston Rockets",
           "champion": 10.9,
-          "wins": 55.1
+          "wins": 55.2
         },
         {
           "name": "Miami Heat",
-          "champion": 8.3,
-          "wins": 52.4
+          "champion": 8.2,
+          "wins": 52.3
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.3,
+          "champion": 7.9,
           "wins": 55.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-21T19:32:08.650Z",
+      "asOf": "2026-12-22T01:53:44.045Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 46
+          "score": 52
         },
         {
           "name": "RUS / NATO",
-          "score": 82
+          "score": 76
         },
         {
           "name": "ISR / IRN",
-          "score": 73
+          "score": 75
         },
         {
           "name": "IND / PAK",
-          "score": null
+          "score": 79
         },
         {
           "name": "CHN / TWN",
-          "score": 58
+          "score": 50
         },
         {
           "name": "CHN / JPN",
-          "score": 36
+          "score": 33
         },
         {
           "name": "KOR / PRK",
-          "score": 31
+          "score": 41
         },
         {
           "name": "USA / VEN",
@@ -69,63 +69,63 @@
         },
         {
           "name": "GRC / TUR",
-          "score": 33
+          "score": 39
         },
         {
           "name": "RUS / UKR",
-          "score": 90
+          "score": 86
         },
         {
           "name": "USA / IRN",
-          "score": 68
+          "score": 67
         },
         {
           "name": "CHN / PHL",
-          "score": 30
+          "score": 25
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-21T19:32:11.154Z",
+      "asOf": "2026-12-22T01:53:51.287Z",
       "headline": {
-        "score": 33,
-        "system": "Διαστημικός καιρός",
-        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
-        "tone": "watch"
+        "score": 7,
+        "system": "Ηπειρωτική Ευρώπη",
+        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
+        "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 11,
+          "score": 7,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-21 mHz",
-              "s": 11
+              "v": "10 mHz",
+              "s": 7
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 7,
+          "score": 43,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "43.6%",
-              "s": 7
+              "v": "61.4%",
+              "s": 43
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-21T19:32:08.699Z",
+      "asOf": "2026-12-22T01:53:44.085Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 66
+      "ongoing": 65
     },
     "science": {
-      "asOf": "2026-12-21T19:32:08.349Z",
+      "asOf": "2026-12-22T01:53:43.775Z",
       "count": 45,
       "items": [
         {
@@ -161,10 +161,45 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-21T19:32:09.757Z",
+      "asOf": "2026-12-22T01:53:45.162Z",
       "items": [
         {
-          "title": "How Putin’s Phantom Victories Keep Peace out of Reach",
+          "title": "Poland detains four suspected of Russia-linked arson plots",
+          "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+          "publishedAt": "2026-12-22T01:12:23.000Z"
+        },
+        {
+          "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTN0dDRtaVJ2RFBObE9xLVBDRkFPblZhb0dweXdGQzNEUHVfblpYcGRrOUYwV2FqRmczLW81Z0ZtdlJMZXBRTS1CWnRDd2dJMl9CVzhHRDJlTlFIeDVLcVA3WGE4OC1sUllwT1RadHBWV1FXR3JrYWhqbmdQR29ZTU5MQWFZNk1vc3FCN2dweTEtRFBQbmppeG1UeURWX0U?oc=5",
+          "publishedAt": "2026-12-22T00:09:00.000Z"
+        },
+        {
+          "title": "Russia Seeks to Annex Eastern Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEplaldJYnVTMWdvY3prZHctenFmNDJ5Q1AxM21OREdoN0hqeGhzUnZlNTAtZDR1NG80d3U5Vk5taVRfZmhjOWJIYTVMRDF6UjN4NVZMVGtZMW9UMG52dUk4WDFxQXh5QXRTREJTS2NiU0pCdTFxWW90N2o4RE1kdDhn?oc=5",
+          "publishedAt": "2026-12-21T21:00:28.000Z"
+        },
+        {
+          "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalBHV2FaRWxiZjVReHJ1Ml9lODhwRmJSZHhRUmRVNlpCSkFnelNXMHZHZ09RbzFQY1FXN2lVaVRhZjNaY25pc3hfLUdsN1ZTalNSN3U4RWNRMWVIRVppdEthWm5KVlprMHBzTW53akM5RjJCZWNwZkhGdXJ0MC1RMzVsTEc0bndOTW1YbUk2eFNVM3VpUVNWRk5EQUw0RERSbVE?oc=5",
+          "publishedAt": "2026-12-21T21:00:00.000Z"
+        },
+        {
+          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5",
+          "publishedAt": "2026-12-21T19:12:00.000Z"
+        },
+        {
+          "title": "Pope welcomes Christmas ceasefires in Ukraine, release of Cuban prisoners",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlVYSW16RkJIcGlmRHF0d3RNelM0VU9EcGhqcEFrUkdPa1pDbGhhNU9hYV85bkZDRW5zSEJLellCTFc0UW9lUmpLYjZLYXQtWGVHR0FaczlnU092Q0JsUkpqX0p4dG94NEJFUXNvanlVelRISXJPVWFlUThNWHhQNTZpWWFaLW5hVDlPdjRhc2NNSGluNTlzMF9OSmJ6QQ?oc=5",
+          "publishedAt": "2026-12-21T18:38:00.000Z"
+        },
+        {
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T18:35:49.000Z"
+        },
+        {
+          "title": "How Putin’s Imaginary Victories Are Blocking Peace in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGdwUkpQMXE0YW9aYjJwQ1JZcklsUjA4MzJNczNqUGlURmZMZmdEdHI0QjVXTnZOUi1PWF9FQU1WaV96WnVjem5qWFhrNTF2d3ZORU0tdWQxN1RjeDZLNjA0SURUNWZnQVZRTG9aTkpZeFZDS3N0LV9xU2VxRThGOWVFZUY?oc=5",
           "publishedAt": "2026-12-21T17:49:57.000Z"
         },
@@ -177,62 +212,23 @@
           "title": "Russia accused of involvement in deadly Serbia factory blasts",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
           "publishedAt": "2026-12-21T17:08:05.000Z"
-        },
-        {
-          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
-          "publishedAt": "2026-12-21T16:47:27.000Z"
-        },
-        {
-          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFZ5NEI3VFV0YTQzbTNCUndkVmxiOG5qRVdmSFlWd19ERS1xanJjVUp1VEFMS29ibkVwMkZHTklCV1YxcFpIYThvM085OUhqS0FjRmlLOGdMcXZQbjFIdFRhVjZjWDlHVmY0TWc2ZTM0UGsxUWVka0pXc3NsaFdxSUV1U1dtZmVMWDVlOTk2UUxyNTMwamRuakppNl9EbGozYTExVXJoekc4cElmR3RWUXVENG9TbG9Lb1hPVEZLMjJ3enBxM1ZRRXdB?oc=5",
-          "publishedAt": "2026-12-21T15:38:54.000Z"
-        },
-        {
-          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5",
-          "publishedAt": "2026-12-21T14:44:00.000Z"
-        },
-        {
-          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-          "publishedAt": "2026-12-21T14:34:22.000Z"
-        },
-        {
-          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-          "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-          "publishedAt": "2026-12-21T13:49:18.000Z"
-        },
-        {
-          "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-          "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-          "publishedAt": "2026-12-21T13:24:24.000Z"
-        },
-        {
-          "title": "Russia says unaware of Ukrainian request to extend holiday ceasefires",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHlBOG9ybExnVThmLXNLVFBxS3pWQmJTUW1JV2xKMVplSEJlUDJSSUF4RUFSdHlUVGtNNm5TNHhGck1OLUlCUGYwWkNnRTdmTEZsb2Q3dEdfbUNoc3BTWjFIWHZpMmxERVIwdGdlaFlTQk83U2NmQTdaWlUwbWtWRFhLZUd4azNVLTl2TWVJYUJtZjhZLW9fdFc0UlZ3Q01ZaEttN2tvUUk1UllCdGpfNC1WVzB2ZFJqTWxWei1n?oc=5",
-          "publishedAt": "2026-12-21T13:21:53.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-21T19:32:10.033459+00:00",
-      "date": "2026-12-21",
+      "asOf": "2026-12-22T01:53:45.310439+00:00",
+      "date": "2026-12-22",
       "entries": [
         {
-          "name": "ΑΧΕΠΑ",
+          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         }
       ],

@@ -1,168 +1,183 @@
 {
-  "generatedAt": "2026-12-22T01:53:51.305522+00:00",
+  "generatedAt": "2026-12-22T09:00:13.668237+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-22T01:53:46.349Z",
+      "asOf": "2026-12-22T09:00:08.805Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 30.1,
-          "wins": 60.5
+          "champion": 29.9,
+          "wins": 60.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 20.4,
-          "wins": 56.7
+          "champion": 20.9,
+          "wins": 56.8
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.9,
-          "wins": 55.2
+          "champion": 10.6,
+          "wins": 55
         },
         {
           "name": "Miami Heat",
-          "champion": 8.2,
-          "wins": 52.3
+          "champion": 8.3,
+          "wins": 52.5
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.9,
-          "wins": 55.5
+          "champion": 7.8,
+          "wins": 56
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-22T01:53:44.045Z",
+      "asOf": "2026-12-22T09:00:05.659Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 52
-        },
-        {
-          "name": "RUS / NATO",
-          "score": 76
-        },
-        {
-          "name": "ISR / IRN",
-          "score": 75
-        },
-        {
-          "name": "IND / PAK",
-          "score": 79
-        },
-        {
-          "name": "CHN / TWN",
           "score": 50
         },
         {
+          "name": "RUS / NATO",
+          "score": 69
+        },
+        {
+          "name": "ISR / IRN",
+          "score": 65
+        },
+        {
+          "name": "IND / PAK",
+          "score": 92
+        },
+        {
+          "name": "CHN / TWN",
+          "score": 55
+        },
+        {
           "name": "CHN / JPN",
-          "score": 33
+          "score": 27
         },
         {
           "name": "KOR / PRK",
-          "score": 41
+          "score": 44
         },
         {
           "name": "USA / VEN",
-          "score": 85
+          "score": 89
         },
         {
           "name": "GRC / TUR",
-          "score": 39
+          "score": 41
         },
         {
           "name": "RUS / UKR",
-          "score": 86
+          "score": 80
         },
         {
           "name": "USA / IRN",
-          "score": 67
+          "score": 53
         },
         {
           "name": "CHN / PHL",
-          "score": 25
+          "score": 40
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-22T01:53:51.287Z",
+      "asOf": "2026-12-22T09:00:13.665Z",
       "headline": {
-        "score": 7,
-        "system": "Ηπειρωτική Ευρώπη",
-        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
-        "tone": "calm"
+        "score": 33,
+        "system": "Διαστημικός καιρός",
+        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
+        "tone": "watch"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 7,
+          "score": 11,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "10 mHz",
-              "s": 7
+              "v": "15 mHz",
+              "s": 11
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 43,
+          "score": 46,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "61.4%",
-              "s": 43
+              "v": "63%",
+              "s": 46
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-22T01:53:44.085Z",
+      "asOf": "2026-12-22T09:00:06.337Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 65
+      "ongoing": 7
     },
     "science": {
-      "asOf": "2026-12-22T01:53:43.775Z",
+      "asOf": "2026-12-22T09:00:06.284Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.31357v1",
-          "title": "Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action",
-          "url": "https://arxiv.org/abs/2612.31357v1",
-          "published": "2026-12-18T18:58:35.000Z"
+          "id": "arxiv:2612.35339v1",
+          "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
+          "url": "https://arxiv.org/abs/2612.35339v1",
+          "published": "2026-12-21T17:51:41.000Z"
         },
         {
-          "id": "arxiv:2612.31355v1",
-          "title": "Stasis in the string landscape",
-          "url": "https://arxiv.org/abs/2612.31355v1",
-          "published": "2026-12-18T18:58:09.000Z"
+          "id": "arxiv:2612.35330v1",
+          "title": "Constraints of Top Quark Flavour-Changing Neutral Currents from Scalar and Pseudoscalar Interactions",
+          "url": "https://arxiv.org/abs/2612.35330v1",
+          "published": "2026-12-21T17:46:26.000Z"
         },
         {
-          "id": "arxiv:2612.31354v1",
-          "title": "Bypassing slow metastable relaxation by shaping quantum fluctuations",
-          "url": "https://arxiv.org/abs/2612.31354v1",
-          "published": "2026-12-18T18:57:54.000Z"
+          "id": "arxiv:2612.35322v1",
+          "title": "Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators",
+          "url": "https://arxiv.org/abs/2612.35322v1",
+          "published": "2026-12-21T17:43:02.000Z"
         },
         {
-          "id": "arxiv:2612.31353v1",
-          "title": "The generalized Landau paradigm for quasi-local algebras",
-          "url": "https://arxiv.org/abs/2612.31353v1",
-          "published": "2026-12-18T18:56:00.000Z"
+          "id": "arxiv:2612.35308v1",
+          "title": "Symmetry-protected entanglement in quantum registers: global versus independent local Markovian noise",
+          "url": "https://arxiv.org/abs/2612.35308v1",
+          "published": "2026-12-21T17:35:53.000Z"
         },
         {
-          "id": "arxiv:2612.31351v1",
-          "title": "Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations",
-          "url": "https://arxiv.org/abs/2612.31351v1",
-          "published": "2026-12-18T18:55:27.000Z"
+          "id": "arxiv:2612.35303v1",
+          "title": "Relativistic Navier-Stokes description of heavy-ion collisions",
+          "url": "https://arxiv.org/abs/2612.35303v1",
+          "published": "2026-12-21T17:34:46.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-22T01:53:45.162Z",
+      "asOf": "2026-12-22T09:00:06.876Z",
       "items": [
+        {
+          "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+          "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+          "publishedAt": "2026-12-22T07:00:59.000Z"
+        },
+        {
+          "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+          "publishedAt": "2026-12-22T05:35:48.000Z"
+        },
+        {
+          "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSUQ0QVNLN244emVtcFJZOWlYTjFBbzhwNkMtajZSLXhmejF0ZzRaalJDZEQyUnZaQVBhLW50cnhpZm54Um9DczRMd3NBNzJfUGV2NzZ3X3lSeVhnMl9kQTg0bUJIckZUMTBueWVRVWQ1dzFzOXRKUjR2N2dFVmtUc1gyeGxSb3NEaGdKWERoX09ERjQ2WXZjNUZpRkZka2s0dGhNTnA2UDRlSldOeWZFQTJWWjJGZU1FcWJ2eEd1Y19VR2xiRTFicUlIdEtPSmJva01YN2d5c0k?oc=5",
+          "publishedAt": "2026-12-22T05:24:00.000Z"
+        },
         {
           "title": "Poland detains four suspected of Russia-linked arson plots",
           "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
@@ -184,6 +199,11 @@
           "publishedAt": "2026-12-21T21:00:00.000Z"
         },
         {
+          "title": "Zelensky approves new long-range strikes against Russia",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmh2LW5pQWgxVEhvWFlyQ09MNU1YcEI2M2dTSEpLdzBISC1GaEs3b0traVRnZkw5blZYWUhuQWRMNlRJSlNiOF96N2tmaXBUb3NEay0xOGZ3cHZmaXdudHlMMW5jcFg3RHNSNjRNaE9wWHBWbklKM1MyU3FuR1BqTVdhbU13dGJTdUh0NA?oc=5",
+          "publishedAt": "2026-12-21T19:43:47.000Z"
+        },
+        {
           "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5",
           "publishedAt": "2026-12-21T19:12:00.000Z"
@@ -192,31 +212,11 @@
           "title": "Pope welcomes Christmas ceasefires in Ukraine, release of Cuban prisoners",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlVYSW16RkJIcGlmRHF0d3RNelM0VU9EcGhqcEFrUkdPa1pDbGhhNU9hYV85bkZDRW5zSEJLellCTFc0UW9lUmpLYjZLYXQtWGVHR0FaczlnU092Q0JsUkpqX0p4dG94NEJFUXNvanlVelRISXJPVWFlUThNWHhQNTZpWWFaLW5hVDlPdjRhc2NNSGluNTlzMF9OSmJ6QQ?oc=5",
           "publishedAt": "2026-12-21T18:38:00.000Z"
-        },
-        {
-          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T18:35:49.000Z"
-        },
-        {
-          "title": "How Putin’s Imaginary Victories Are Blocking Peace in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGdwUkpQMXE0YW9aYjJwQ1JZcklsUjA4MzJNczNqUGlURmZMZmdEdHI0QjVXTnZOUi1PWF9FQU1WaV96WnVjem5qWFhrNTF2d3ZORU0tdWQxN1RjeDZLNjA0SURUNWZnQVZRTG9aTkpZeFZDS3N0LV9xU2VxRThGOWVFZUY?oc=5",
-          "publishedAt": "2026-12-21T17:49:57.000Z"
-        },
-        {
-          "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
-          "publishedAt": "2026-12-21T17:19:01.000Z"
-        },
-        {
-          "title": "Russia accused of involvement in deadly Serbia factory blasts",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-          "publishedAt": "2026-12-21T17:08:05.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-22T01:53:45.310439+00:00",
+      "asOf": "2026-12-22T09:00:07.720714+00:00",
       "date": "2026-12-22",
       "entries": [
         {

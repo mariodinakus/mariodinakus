@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-22T09:00:13.668237+00:00",
+  "generatedAt": "2026-12-22T16:52:38.829548+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-22T09:00:08.805Z",
+      "asOf": "2026-12-22T16:52:35.506Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.9,
+          "champion": 29.7,
           "wins": 60.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 20.9,
-          "wins": 56.8
+          "champion": 20.7,
+          "wins": 56.9
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.6,
-          "wins": 55
-        },
-        {
-          "name": "Miami Heat",
-          "champion": 8.3,
-          "wins": 52.5
+          "champion": 10.7,
+          "wins": 55.2
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.8,
-          "wins": 56
+          "champion": 8.3,
+          "wins": 55.9
+        },
+        {
+          "name": "Miami Heat",
+          "champion": 8,
+          "wins": 52.4
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-22T09:00:05.659Z",
+      "asOf": "2026-12-22T16:52:33.002Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 50
+          "score": 67
         },
         {
           "name": "RUS / NATO",
-          "score": 69
+          "score": 56
         },
         {
           "name": "ISR / IRN",
-          "score": 65
+          "score": 64
         },
         {
           "name": "IND / PAK",
-          "score": 92
+          "score": 90
         },
         {
           "name": "CHN / TWN",
-          "score": 55
-        },
-        {
-          "name": "CHN / JPN",
-          "score": 27
-        },
-        {
-          "name": "KOR / PRK",
           "score": 44
         },
         {
+          "name": "CHN / JPN",
+          "score": null
+        },
+        {
+          "name": "KOR / PRK",
+          "score": 50
+        },
+        {
           "name": "USA / VEN",
-          "score": 89
+          "score": 86
         },
         {
           "name": "GRC / TUR",
-          "score": 41
+          "score": null
         },
         {
           "name": "RUS / UKR",
-          "score": 80
+          "score": null
         },
         {
           "name": "USA / IRN",
-          "score": 53
+          "score": 42
         },
         {
           "name": "CHN / PHL",
-          "score": 40
+          "score": 42
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-22T09:00:13.665Z",
+      "asOf": "2026-12-22T16:52:38.687Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,127 +96,127 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 11,
+          "score": 5,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "15 mHz",
-              "s": 11
+              "v": "-4 mHz",
+              "s": 5
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 46,
+          "score": 18,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "63%",
-              "s": 46
+              "v": "48.8%",
+              "s": 18
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-22T09:00:06.337Z",
+      "asOf": "2026-12-22T16:52:32.899Z",
       "down": 1,
-      "degraded": 2,
-      "ongoing": 7
+      "degraded": 3,
+      "ongoing": 64
     },
     "science": {
-      "asOf": "2026-12-22T09:00:06.284Z",
+      "asOf": "2026-12-22T16:52:32.673Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.35339v1",
-          "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
-          "url": "https://arxiv.org/abs/2612.35339v1",
-          "published": "2026-12-21T17:51:41.000Z"
+          "id": "arxiv:2612.35526v1",
+          "title": "Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers",
+          "url": "https://arxiv.org/abs/2612.35526v1",
+          "published": "2026-12-21T18:59:57.000Z"
         },
         {
-          "id": "arxiv:2612.35330v1",
-          "title": "Constraints of Top Quark Flavour-Changing Neutral Currents from Scalar and Pseudoscalar Interactions",
-          "url": "https://arxiv.org/abs/2612.35330v1",
-          "published": "2026-12-21T17:46:26.000Z"
+          "id": "arxiv:2612.35521v1",
+          "title": "Peccei-Quinn Symmetry Restoration During Inflation",
+          "url": "https://arxiv.org/abs/2612.35521v1",
+          "published": "2026-12-21T18:59:40.000Z"
         },
         {
-          "id": "arxiv:2612.35322v1",
-          "title": "Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators",
-          "url": "https://arxiv.org/abs/2612.35322v1",
-          "published": "2026-12-21T17:43:02.000Z"
+          "id": "arxiv:2612.35515v1",
+          "title": "Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing",
+          "url": "https://arxiv.org/abs/2612.35515v1",
+          "published": "2026-12-21T18:59:17.000Z"
         },
         {
-          "id": "arxiv:2612.35308v1",
-          "title": "Symmetry-protected entanglement in quantum registers: global versus independent local Markovian noise",
-          "url": "https://arxiv.org/abs/2612.35308v1",
-          "published": "2026-12-21T17:35:53.000Z"
+          "id": "arxiv:2612.35505v1",
+          "title": "Cosmic isotropy and the dipole in the distribution of Quaia quasars",
+          "url": "https://arxiv.org/abs/2612.35505v1",
+          "published": "2026-12-21T18:57:51.000Z"
         },
         {
-          "id": "arxiv:2612.35303v1",
-          "title": "Relativistic Navier-Stokes description of heavy-ion collisions",
-          "url": "https://arxiv.org/abs/2612.35303v1",
-          "published": "2026-12-21T17:34:46.000Z"
+          "id": "arxiv:2612.35499v1",
+          "title": "Why the Milky Way-M31 orbit is nearly radial",
+          "url": "https://arxiv.org/abs/2612.35499v1",
+          "published": "2026-12-21T18:56:00.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-22T09:00:06.876Z",
+      "asOf": "2026-12-22T16:52:34.409Z",
       "items": [
         {
-          "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
-          "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
-          "publishedAt": "2026-12-22T07:00:59.000Z"
+          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+          "publishedAt": "2026-12-22T16:25:44.000Z"
+        },
+        {
+          "title": "Jared Kushner says Europe and Kyiv must make security compromise with Russia, or U.S. won't guarantee Ukraine's security",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVlhZSXh6dVJ0U2otS2xPN1FiaVVlalVPcFJqTlFaLWttOXpRTFRXY3BBZmYzLW1HTHBaNFhOWkN4Z2hEcGVNUjRCWnZKYldiTW4wVUJMWTJtOU5RUjRBSGFQakN1aHZWU1htSnd2T0Q1OVBPblFoWWVERXFvT1JsdElkSGZndVZpYVE?oc=5",
+          "publishedAt": "2026-12-22T15:38:56.000Z"
+        },
+        {
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T15:18:27.000Z"
+        },
+        {
+          "title": "Europe must agree to Russian demands before US can protect Ukraine: peace envoy",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeS1Lc19DSDBiV0lDWndIUldLbi0xUGtkX2tBeDk1NUJBSVRJTzZ5QnpNa0VSUlFPM3diaWppNVNyMmlvenVPUEVveFI3Smd4QTloa0dfazdNaHhXNTlDcngtdTZJRmFGTXJnOUNxVkZzXzctVjhWaXBJMVNod25xMnRPMWxGSWFjelVtbU9aUjlaWTJ4eVN3?oc=5",
+          "publishedAt": "2026-12-22T14:12:00.000Z"
+        },
+        {
+          "title": "Ukraine Pauses Push to Tap Frozen Russia Assets in EU Aid Talks",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUEdNWFh1N0E0M2p5U0tqTUE0WW5OcUFOWGJuSFBhWUlFNjBzSlVUV1VmV3VsYlplcnU3aUYxVmpPdjJwYzdBT3pHWUxrWjNWSmVDazMwY2hqVUNSZlE5T3JzbUQwQkdGa0ktZ3ZJUm1DNHRwcWF3bUlGajl4Q0V6aWNSaFRWZmxIOUFRcTg4NDVCbzczZmF1R2VqTVNUYlI2NHVGRk5YSDJ1amVuU3ZIM3RJV3c?oc=5",
+          "publishedAt": "2026-12-22T13:58:30.000Z"
+        },
+        {
+          "title": "Brussels completes €45B payout to cash-strapped Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSE1vc2FnQzhXbk9JVUh6dUM2YUxhZVRxMzBJMnZDWEFxOFFDWlVZVXA0c3JiOTRmSDRoRVVYb2pRZXBSemlnSWhKVFhWSWtoV1U0UllYWlhmMWZtOEtsVmJCdDBpTTltSUdkSEVLbEtJbFVlN2NnVU1QTnk3ZTgxdnJ6MElPY2ROcHlWbUN3MU9DZw?oc=5",
+          "publishedAt": "2026-12-22T13:03:00.000Z"
+        },
+        {
+          "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+          "publishedAt": "2026-12-22T12:58:29.000Z"
+        },
+        {
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T12:57:35.000Z"
         },
         {
           "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
-          "publishedAt": "2026-12-22T05:35:48.000Z"
+          "publishedAt": "2026-12-22T12:42:34.000Z"
         },
         {
-          "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSUQ0QVNLN244emVtcFJZOWlYTjFBbzhwNkMtajZSLXhmejF0ZzRaalJDZEQyUnZaQVBhLW50cnhpZm54Um9DczRMd3NBNzJfUGV2NzZ3X3lSeVhnMl9kQTg0bUJIckZUMTBueWVRVWQ1dzFzOXRKUjR2N2dFVmtUc1gyeGxSb3NEaGdKWERoX09ERjQ2WXZjNUZpRkZka2s0dGhNTnA2UDRlSldOeWZFQTJWWjJGZU1FcWJ2eEd1Y19VR2xiRTFicUlIdEtPSmJva01YN2d5c0k?oc=5",
-          "publishedAt": "2026-12-22T05:24:00.000Z"
-        },
-        {
-          "title": "Poland detains four suspected of Russia-linked arson plots",
-          "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-          "publishedAt": "2026-12-22T01:12:23.000Z"
-        },
-        {
-          "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTN0dDRtaVJ2RFBObE9xLVBDRkFPblZhb0dweXdGQzNEUHVfblpYcGRrOUYwV2FqRmczLW81Z0ZtdlJMZXBRTS1CWnRDd2dJMl9CVzhHRDJlTlFIeDVLcVA3WGE4OC1sUllwT1RadHBWV1FXR3JrYWhqbmdQR29ZTU5MQWFZNk1vc3FCN2dweTEtRFBQbmppeG1UeURWX0U?oc=5",
-          "publishedAt": "2026-12-22T00:09:00.000Z"
-        },
-        {
-          "title": "Russia Seeks to Annex Eastern Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEplaldJYnVTMWdvY3prZHctenFmNDJ5Q1AxM21OREdoN0hqeGhzUnZlNTAtZDR1NG80d3U5Vk5taVRfZmhjOWJIYTVMRDF6UjN4NVZMVGtZMW9UMG52dUk4WDFxQXh5QXRTREJTS2NiU0pCdTFxWW90N2o4RE1kdDhn?oc=5",
-          "publishedAt": "2026-12-21T21:00:28.000Z"
-        },
-        {
-          "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalBHV2FaRWxiZjVReHJ1Ml9lODhwRmJSZHhRUmRVNlpCSkFnelNXMHZHZ09RbzFQY1FXN2lVaVRhZjNaY25pc3hfLUdsN1ZTalNSN3U4RWNRMWVIRVppdEthWm5KVlprMHBzTW53akM5RjJCZWNwZkhGdXJ0MC1RMzVsTEc0bndOTW1YbUk2eFNVM3VpUVNWRk5EQUw0RERSbVE?oc=5",
-          "publishedAt": "2026-12-21T21:00:00.000Z"
-        },
-        {
-          "title": "Zelensky approves new long-range strikes against Russia",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmh2LW5pQWgxVEhvWFlyQ09MNU1YcEI2M2dTSEpLdzBISC1GaEs3b0traVRnZkw5blZYWUhuQWRMNlRJSlNiOF96N2tmaXBUb3NEay0xOGZ3cHZmaXdudHlMMW5jcFg3RHNSNjRNaE9wWHBWbklKM1MyU3FuR1BqTVdhbU13dGJTdUh0NA?oc=5",
-          "publishedAt": "2026-12-21T19:43:47.000Z"
-        },
-        {
-          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5",
-          "publishedAt": "2026-12-21T19:12:00.000Z"
-        },
-        {
-          "title": "Pope welcomes Christmas ceasefires in Ukraine, release of Cuban prisoners",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlVYSW16RkJIcGlmRHF0d3RNelM0VU9EcGhqcEFrUkdPa1pDbGhhNU9hYV85bkZDRW5zSEJLellCTFc0UW9lUmpLYjZLYXQtWGVHR0FaczlnU092Q0JsUkpqX0p4dG94NEJFUXNvanlVelRISXJPVWFlUThNWHhQNTZpWWFaLW5hVDlPdjRhc2NNSGluNTlzMF9OSmJ6QQ?oc=5",
-          "publishedAt": "2026-12-21T18:38:00.000Z"
+          "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+          "publishedAt": "2026-12-22T11:56:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-22T09:00:07.720714+00:00",
+      "asOf": "2026-12-22T16:52:34.459424+00:00",
       "date": "2026-12-22",
       "entries": [
         {

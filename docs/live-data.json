@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-23T09:10:59.126935+00:00",
+  "generatedAt": "2026-12-23T16:41:12.594932+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-23T09:10:51.457Z",
+      "asOf": "2026-12-23T16:41:05.039Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 30.8,
-          "wins": 60.9
+          "champion": 29.7,
+          "wins": 60.8
         },
         {
           "name": "Boston Celtics",
-          "champion": 20.8,
+          "champion": 20.4,
           "wins": 56.8
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.1,
-          "wins": 55.1
+          "champion": 10.5,
+          "wins": 55
         },
         {
           "name": "Miami Heat",
-          "champion": 7.9,
-          "wins": 52.5
+          "champion": 8.5,
+          "wins": 52.6
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.6,
+          "champion": 7.7,
           "wins": 55.9
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-23T09:10:48.935Z",
+      "asOf": "2026-12-23T16:41:02.587Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 62
+          "score": 53
         },
         {
           "name": "RUS / NATO",
-          "score": 56
+          "score": 54
         },
         {
           "name": "ISR / IRN",
-          "score": 57
+          "score": 54
         },
         {
           "name": "IND / PAK",
-          "score": 84
-        },
-        {
-          "name": "CHN / TWN",
-          "score": 50
-        },
-        {
-          "name": "CHN / JPN",
-          "score": 33
-        },
-        {
-          "name": "KOR / PRK",
-          "score": 44
-        },
-        {
-          "name": "USA / VEN",
           "score": 85
         },
         {
+          "name": "CHN / TWN",
+          "score": 45
+        },
+        {
+          "name": "CHN / JPN",
+          "score": 32
+        },
+        {
+          "name": "KOR / PRK",
+          "score": 42
+        },
+        {
+          "name": "USA / VEN",
+          "score": 82
+        },
+        {
           "name": "GRC / TUR",
-          "score": 44
+          "score": 50
         },
         {
           "name": "RUS / UKR",
-          "score": 67
+          "score": 68
         },
         {
           "name": "USA / IRN",
-          "score": 41
+          "score": 47
         },
         {
           "name": "CHN / PHL",
-          "score": 31
+          "score": 29
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-23T09:10:59.116Z",
+      "asOf": "2026-12-23T16:41:12.561Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,19 +96,25 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": null,
-          "components": []
+          "score": 9,
+          "components": [
+            {
+              "k": "Απόκλιση συχνότητας",
+              "v": "-14 mHz",
+              "s": 9
+            }
+          ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-23T09:10:49.198Z",
+      "asOf": "2026-12-23T16:41:02.641Z",
       "down": 1,
-      "degraded": 3,
-      "ongoing": 66
+      "degraded": 2,
+      "ongoing": 65
     },
     "science": {
-      "asOf": "2026-12-23T09:10:48.858Z",
+      "asOf": "2026-12-23T16:41:02.261Z",
       "count": 45,
       "items": [
         {
@@ -144,62 +150,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-23T09:10:50.236Z",
+      "asOf": "2026-12-23T16:41:03.676Z",
       "items": [
         {
-          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-          "publishedAt": "2026-12-23T09:06:21.000Z"
+          "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
+          "publishedAt": "2026-12-23T16:12:32.000Z"
         },
         {
-          "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-          "publishedAt": "2026-12-23T07:39:44.000Z"
+          "title": "Massive Russian strikes across Ukraine kill at least 16, hours before Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5",
+          "publishedAt": "2026-12-23T15:57:45.000Z"
         },
         {
-          "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+          "publishedAt": "2026-12-23T15:03:08.000Z"
+        },
+        {
+          "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefires prepare to take effect",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+          "publishedAt": "2026-12-23T15:00:42.000Z"
+        },
+        {
+          "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjhzRHFDc0ZPV2FETzhTcmpob1JhdXVOUkFoczZVVWIyU1NKNWNkZnJWR3BZbE9aVmVIekpKcFRtbGFZdDAyYzRob2N4c1REcXVZaVNZejJtU0RraDJZOXEwSm95YlJOc0lpYUhpeHplNC1zMVJOZzNCTU1xLTdzUUw0SkQ2ZmRP?oc=5",
+          "publishedAt": "2026-12-23T14:55:00.000Z"
+        },
+        {
+          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T14:08:12.000Z"
+        },
+        {
+          "title": "Russia ready to honour holiday ceasefire if Ukraine reciprocates as deadly strikes continue",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYUlVtOWZMRUlrWG9FUXRscVNPeWVWdE42ZUpPRlFQdlNKeGFjQWJSREQyX0c0RVVFUTd4al9tTnZfTEJPOTBQSWhsZUp0RHpqS1ZwYm04YVE?oc=5",
+          "publishedAt": "2026-12-23T13:53:27.000Z"
+        },
+        {
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
-          "publishedAt": "2026-12-23T07:21:26.000Z"
+          "publishedAt": "2026-12-23T13:37:26.000Z"
         },
         {
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T07:21:26.000Z"
+          "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "publishedAt": "2026-12-23T13:17:47.000Z"
         },
         {
-          "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-          "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-          "publishedAt": "2026-12-23T06:18:09.000Z"
-        },
-        {
-          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-23T06:02:00.000Z"
-        },
-        {
-          "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZlVWFlUjYtT0pEU29QbnZzNGV2MWVWQnNzN2tNeWdSMUpqNWs0dExlZ20yZ3kza2R0X1MwcERQdHljWVp1d1A3amJ5by1mdVZVMkZ5Wi1IZ2JHSUpnU08yeG50bDZlVGhYVVZZZ2w2VXZ3TGRkUzZHQUFmRHdORXJUWF8xa0txemFiV2JRVm5jbUN1NXFmUzk5QXRBS1JUbGNqOHIySFYyR3ppeE1RX29XcjlMYUdyQ3pVcEwyMG9RMmE5dFdVVDdZc0piTDNCT0JiSG9GTVZSYmI3cFYtZVc2MFJkeFl6cDlz?oc=5",
-          "publishedAt": "2026-12-23T04:59:00.000Z"
-        },
-        {
-          "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
-          "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-23T04:04:00.000Z"
-        },
-        {
-          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
-          "publishedAt": "2026-12-23T01:07:10.000Z"
-        },
-        {
-          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
-          "publishedAt": "2026-12-23T00:18:38.000Z"
+          "title": "Kremlin vows immediate response to Christmas ceasefire violations in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0c5YXJyZTBEWlEwcmpaZU9tSmVoY0FiRUZ6YWtPRjNsWHVhUlJZdDZESGFlLVlRaE1VOEt3WFNsOGRiOTVSNGtSaWRSbDZCeFFyLUhZOVJsZW51bXl1SGZtZ25abjhSazQ4eW5TVWtzcUcxZ1ZKOU90Q1RyeGFsV3NCbGJDWVgyWGxLU1R4RUZJX0I2U1ZFZUlBMXQzQ3g4ZmVpVmFqcEtjVHdUTHpxTzE1amRnMFpTbGc?oc=5",
+          "publishedAt": "2026-12-23T13:01:58.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-23T09:10:50.334170+00:00",
+      "asOf": "2026-12-23T16:41:04.167113+00:00",
       "date": "2026-12-23",
       "entries": [
         {

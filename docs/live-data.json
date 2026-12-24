@@ -1,97 +1,97 @@
 {
-  "generatedAt": "2026-12-24T08:56:05.367440+00:00",
+  "generatedAt": "2026-12-24T16:34:12.559591+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-24T08:55:57.402Z",
+      "asOf": "2026-12-24T16:34:12.502Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 31.4,
-          "wins": 61.2
+          "champion": 31.9,
+          "wins": 61.4
         },
         {
           "name": "Boston Celtics",
-          "champion": 21.2,
-          "wins": 57.2
+          "champion": 21,
+          "wins": 57
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.4,
-          "wins": 55.6
+          "champion": 11.5,
+          "wins": 55.8
         },
         {
           "name": "Miami Heat",
-          "champion": 6.5,
-          "wins": 51.1
+          "champion": 7,
+          "wins": 51.4
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.2,
-          "wins": 54.5
+          "champion": 6.4,
+          "wins": 54.6
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-24T08:55:55.286Z",
+      "asOf": "2026-12-24T16:34:10.382Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 23
+          "score": 19
         },
         {
           "name": "RUS / NATO",
-          "score": 60
+          "score": 52
         },
         {
           "name": "ISR / IRN",
-          "score": 61
+          "score": 67
         },
         {
           "name": "IND / PAK",
-          "score": 88
+          "score": 82
         },
         {
           "name": "CHN / TWN",
-          "score": null
+          "score": 38
         },
         {
           "name": "CHN / JPN",
-          "score": 28
+          "score": 26
         },
         {
           "name": "KOR / PRK",
-          "score": null
+          "score": 33
         },
         {
           "name": "USA / VEN",
-          "score": 74
+          "score": 72
         },
         {
           "name": "GRC / TUR",
-          "score": 48
-        },
-        {
-          "name": "RUS / UKR",
           "score": 53
         },
         {
+          "name": "RUS / UKR",
+          "score": 38
+        },
+        {
           "name": "USA / IRN",
-          "score": 57
+          "score": 67
         },
         {
           "name": "CHN / PHL",
-          "score": null
+          "score": 33
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-24T08:56:05.343Z",
+      "asOf": "2026-12-24T16:34:10.456Z",
       "headline": {
-        "score": 50,
+        "score": 33,
         "system": "Διαστημικός καιρός",
-        "label": "ΠΙΕΣΗ",
-        "tone": "stress"
+        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
+        "tone": "watch"
       },
       "systems": [
         {
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-24T08:55:55.432Z",
+      "asOf": "2026-12-24T16:34:10.475Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 63
+      "ongoing": 65
     },
     "science": {
-      "asOf": "2026-12-24T08:55:55.144Z",
+      "asOf": "2026-12-24T16:34:10.190Z",
       "count": 45,
       "items": [
         {
@@ -144,62 +144,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-24T08:55:56.487Z",
+      "asOf": "2026-12-24T16:34:11.598Z",
       "items": [
         {
-          "title": "Zelenskyy proposes extension of Russia-Ukraine ceasefire beyond Jan. 8: Report",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXlSdHZiSGlvUU9GSkh4Y29GVDZ0TkRuVG9DVlJueW5VQU9KbjlpUGxXRktIdzF3Vkh3SmY1N1NUOTFEaTBzbEJfSlA0RmpVcTdsUFg3TFdZeWZ1bVZSaW1HWE4yUVVqV0dkd1VXYV93c1l6bDlPdXd0WUxZZ2U2RUZyQzFOaUpyNlpYRU04UmpFWWJqaWhkdjRhempmVmlLZ1RTa0xDTUd0NDB4eU5fU3U2d0pZNWIyb00wZG96MFVHZw?oc=5",
-          "publishedAt": "2026-12-24T08:48:29.000Z"
+          "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9YTVpRcDR2eTZRY1JOV1BJZDJNMllLemhqZllxOU1DcGFweFpRTWctVGozYjJTTlNCTmFRa2VYWQ?oc=5",
+          "publishedAt": "2026-12-24T15:53:56.000Z"
         },
         {
-          "title": "Russia and Ukraine begin ceasefire as Starlink admits limiting drone speeds",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdU12ek83dU1GNjJMbjFTQXRvVXFmaS1NcUxHUER5bXRpenFGNG5Tbi0wQjdWenF2aU5nb2RKU3JSdWlueTNkSjhzQ25CeGlPcjZlRmZJdi1sYjY1cGFObHg1dHNyUHM1SmdnYVZBZXFPZVNvNU1XeE5PakJERFVhanBGdjhIV0p5VWF6bllzMldTMzJxaVphbmVpa2FIemtjOEt4cmRLRFhKWUt4Qjg3UXZNeFJsQk95R3lF?oc=5",
+          "publishedAt": "2026-12-24T15:53:55.000Z"
+        },
+        {
+          "title": "Russia and Ukraine accuse each other of breaking holiday truce",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXNNU0IySlZ0WWRrOTE4OVRJNkNUV2NXalljWng4Qm1wMDhBTHJOeEQ0TlhFMEotZDJTQWF4TmxwUG9oRHZOZnpVZ2F2WjhnZm9BbHZHQ0RCVlVEWDBrMzFxSEZVSVhNR0RSRDFJMmdPbm1wbVgwdHFSNGJjM0dRYy1DLUZaMk1xeWc?oc=5",
+          "publishedAt": "2026-12-24T15:32:00.000Z"
+        },
+        {
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNFB6ckUzblNZX3c4QzY1N0p3WHpaNjAtTDVDZGhLdnhVVWVlb3hMYUFVVC02Zl9PTEZRQXk5UzZWcWZpeEpPdm1xTkRZNlA0N0hfYW95M3JDTXp4QU51OW4wRjBsRURocTBJb01PZTQ4eXgtSkthUkY2amtMMXplR3ZFM2U5WlYzbm03MzcyWjhTbVpPeUJQQ19ZRWJoXzZMMlJXMm1fMzREUWQ4aTBPRmhUU0pxV3lIczUyQTItcDA5R2ZIWU5LU1RxMTZJQ001Y3VRd3h3cDhhZU96UENVaTl4Z0hwcTdINHFhQlY3RnRVdW9heDU4TTJXSk13dHM4aWc?oc=5",
+          "publishedAt": "2026-12-24T15:32:00.000Z"
+        },
+        {
+          "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSS1VeGY3bG9EcE1fYU9zTk5TZlVRX05wMmJXOWU1dFV3elpCcFRkZ2szM19mRHI4X1E1ZkUydzBIY3NqcnZaeGlYRXdiX0pMTGxyMGZfWmY5bWN2X3loMkQtT2xTNnhTMjNldnlWSVBNbnNRR3B2emNDVjBScDNGNU94cF9hVWdZQ3Y1SnlPVFE5QXZfZ2h0c3dTa1lQaGpHd3pyTy1UcDlkeDg?oc=5",
+          "publishedAt": "2026-12-24T15:22:50.000Z"
+        },
+        {
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+          "publishedAt": "2026-12-24T15:10:29.000Z"
+        },
+        {
+          "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVdaQUZ0NTdtSDZuak9tUUpCUl9meFpBU0NhajZmR2pRR2dCVHZrd1lPU05RdDNzeE5EUHFqbnRBTVIxSkNIdWJDaHZTdnpkdUhiSzlvT3pQX2t6OEVhT1VITXcwbGhHeXN2RW9HWW9PajdrVVFJM3VWRkJDdUFadWZYMUxkS0gtdEh1YWE0aEFnN0RLYWlPVU1TQkJjemktS3N6a1FBSUZvZWZ5cmxj?oc=5",
+          "publishedAt": "2026-12-24T15:02:46.000Z"
+        },
+        {
+          "title": "Ukraine, Russia Begin Fragile Christmas Truce",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0c3cU9PSTgxTFhhbE4wdlVnWkZ0WkJTSkQwLTNwOGV6cS1mTTFGZTc3UU9FTDRneGV3V3RhNS0xaWpxNjY3UGNFa0d6TENnYi1kMzEzMldEcFVQc1lkZnVwY1RQbzZrV21NN2dKMkh6ZzE2a2VhZnluOVdLNlY5MHBqeFBfRXI0MVRtRXFlYw?oc=5",
+          "publishedAt": "2026-12-24T14:58:00.000Z"
+        },
+        {
+          "title": "Ukraine's allies call for ceasefire with Russia to extend over holiday period",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcl8tdnVfaFptSm9ZbU5iTmF6SVNHSkdmeHlTMEIwcklLRkpTZW4yamt4blVOQjJzUEIzaEJoRnMyRWY0SS1kNlppT1l1M2VMYTFJSDBYeUlwc3p0UDBiY29MRV80OEp4bnJuSWNfdVFEVzM1emJzNGg5dFphMFRjNWFzZVNkMm9IVGc3US1mLVJHZGxEdHFmX3RRV0tjd01fcER2OHBydVZ3OUhfTGMyakkyUF9NUWsxbDRzWW1pSmluMXQ0UlJFNWNqaw?oc=5",
-          "publishedAt": "2026-12-24T08:48:08.000Z"
+          "publishedAt": "2026-12-24T14:50:00.000Z"
         },
         {
-          "title": "Ukraine says US launched mechanism to monitor compliance with Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeGFfVnBIdTgySHp5eVkzSWVIX19YalpLZll3a1BMbzhTaGRERi1VNXZCV0dWbDlRMkhWOWJ3cE9wdEF6Q0JrY3dpMG5MRTlSckl2WEg4bWNFUGNUcjFTS2hvY3ZCNFp0WVFoT2dQMkhBQ3NBTlN5enBjX2VWYVpLdjFTbEU0YkhxSU9jaGFmQ0hDVnFWZ2NHRDFaUGVVTUFuOGNQSWhnbmZ3cG9kTVFKUnM2bllUeXlTb09qV2h5SDlGd2dEbmwxVA?oc=5",
-          "publishedAt": "2026-12-24T08:41:35.000Z"
-        },
-        {
-          "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
-          "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-          "publishedAt": "2026-12-24T08:25:13.000Z"
-        },
-        {
-          "title": "Russia-Ukraine Christmas Cease-Fire Takes Effect Hours After Deadly Russian Barrage",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1NiN05vajdXNGMxSmNGMWRaTTNDM0J6eGtpTkdCWjdVaVY3NC1tTXFEd212Wm1BY1ZBYjFTcjNpRG9RZnlJZndIZ1FXXzZleGVYOEw3czJLb3piMGZXVFd1ampGVmdDUkZWd3pqSHREQzZUQzZmeUNocEhHRXZJdWpNZXoxOHZLOWxCNlJfSUQ5a05RQWQyck92c9IBngFBVV95cUxQUVF6SnpJUk04WVFOdk9FbFNNN2tscmN3RDJzemRQbkcwN2xfSDJTbjhXdXNvUTVWVzBMbFYyckJZOWRrWUFGS21FcmlDTzVFVE1HLTRfSFNVZkN0dmJlc3pPU3FzeG9lMWZ2aEFyNVRSbzdMTTFjUGRQbGtkeXFOdTRLdXNoSmY2X3hjSjBycUJfXzNNNFBMX3BYZndzUQ?oc=5",
-          "publishedAt": "2026-12-24T07:59:09.000Z"
-        },
-        {
-          "title": "Russia-Ukraine Christmas ceasefire takes effect as Trump urges both sides to honor it",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWhROW5NVndjbVdzMFUyRWVNai1ONzVWNVlkTkR1a1hBVUZROXVPZUhMbEtqcEpUSkZ1dVBjYjR4QkVjd3Fkb3BHZDBfYTFMVWZ6dE45Nkd2UWo0ZzhlelN4MDVoT1hfVGROZEN1aVFEV1FiakR4RWpZQUg4Z1BCV0xuRGtfQjJ5UkJTeFQ0UVBCYmtkZE5UR2N1R3gtNGtIUnZrTEZzNjdpd0U2YVhRUFRDZzc0T3F2T3k3Wk5oRGR0eGxtcVpJ?oc=5",
-          "publishedAt": "2026-12-24T07:05:31.000Z"
-        },
-        {
-          "title": "Why I find little comfort in the Christmas truce in Ukraine",
-          "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-          "publishedAt": "2026-12-24T06:46:27.000Z"
-        },
-        {
-          "title": "Ukraine, Russia Begin Christmas Ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU0JyS3RUbVNuMlJtTVRhLTNEQ0JBRjNCbWIyN2I4U09qSHNfMjhJRC1FSS1sZ2EwYjlFbkhXYm83OWh5SEE1SnNmQ05pYVhVV3VhdjJqQlN2b2RTQzQ3TFo0WG1xYUdpUWlqTVVqRzROdTZqci02bEpqeWZjYXhpMEhKRTJhYnRH?oc=5",
-          "publishedAt": "2026-12-24T06:30:00.000Z"
-        },
-        {
-          "title": "Two dead in Ukrainian drone strikes on Russia, governors say",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
-          "publishedAt": "2026-12-24T06:18:05.000Z"
-        },
-        {
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-          "publishedAt": "2026-12-24T06:16:12.000Z"
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUNZTG5UeVFMNFZIa1ZqN25lOFJDZ01KRUVBN3ZpS0c3VGpDYk5TemhZZTBubWpWWVlXV3dJSEU2RXhMLU54SVBjS05kdGd1SDVETzFPWW9zRFNIVUViRlhfNnp0SVpBaW1lVVJiYXdGNmdIU2ZsclM5cnpxVmdUR295QXNXbi10Z2E5SW9UWXU5TEJwUWstbjVsMjRVc3l1SXpHdjZPcFhRR1p1eXVyV1ZucS0?oc=5",
+          "publishedAt": "2026-12-24T14:40:34.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-24T08:55:56.760252+00:00",
+      "asOf": "2026-12-24T16:34:11.837023+00:00",
       "date": "2026-12-24",
       "entries": [
         {

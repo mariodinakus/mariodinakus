@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-23T21:37:50.776610+00:00",
+  "generatedAt": "2026-12-24T01:58:51.926632+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-23T21:37:47.599Z",
+      "asOf": "2026-12-24T01:58:44.368Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 30.3,
-          "wins": 60.8
+          "champion": 30.2,
+          "wins": 60.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 19.9,
-          "wins": 56.6
+          "champion": 20.1,
+          "wins": 56.7
         },
         {
           "name": "Houston Rockets",
           "champion": 10.8,
-          "wins": 55.1
+          "wins": 55
         },
         {
           "name": "Miami Heat",
-          "champion": 8.7,
+          "champion": 8.2,
           "wins": 52.6
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7.6,
-          "wins": 55.9
+          "champion": 7.9,
+          "wins": 55.8
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-23T21:37:45.265Z",
+      "asOf": "2026-12-24T01:58:41.833Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 50
+          "score": 19
         },
         {
           "name": "RUS / NATO",
-          "score": 57
+          "score": 56
         },
         {
           "name": "ISR / IRN",
-          "score": 57
+          "score": 61
         },
         {
           "name": "IND / PAK",
-          "score": 82
+          "score": 83
         },
         {
           "name": "CHN / TWN",
-          "score": 45
+          "score": 48
         },
         {
           "name": "CHN / JPN",
-          "score": 33
+          "score": 32
         },
         {
           "name": "KOR / PRK",
-          "score": 42
+          "score": 48
         },
         {
           "name": "USA / VEN",
-          "score": 77
+          "score": 76
         },
         {
           "name": "GRC / TUR",
@@ -73,20 +73,20 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 69
+          "score": 63
         },
         {
           "name": "USA / IRN",
-          "score": 53
+          "score": 57
         },
         {
           "name": "CHN / PHL",
-          "score": 27
+          "score": 25
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-23T21:37:50.753Z",
+      "asOf": "2026-12-24T01:58:51.885Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -96,36 +96,19 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 12,
-          "components": [
-            {
-              "k": "Απόκλιση συχνότητας",
-              "v": "17 mHz",
-              "s": 12
-            }
-          ]
-        },
-        {
-          "name": "Ελλάδα",
-          "score": 0,
-          "components": [
-            {
-              "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "14.7%",
-              "s": 0
-            }
-          ]
+          "score": null,
+          "components": []
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-23T21:37:45.326Z",
+      "asOf": "2026-12-24T01:58:42.093Z",
       "down": 1,
       "degraded": 2,
       "ongoing": 65
     },
     "science": {
-      "asOf": "2026-12-23T21:37:45.103Z",
+      "asOf": "2026-12-24T01:58:41.744Z",
       "count": 45,
       "items": [
         {
@@ -161,82 +144,74 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-23T21:37:46.448Z",
+      "asOf": "2026-12-24T01:58:43.149Z",
       "items": [
         {
-          "title": "First of Ukraine Christmas ceasefires goes into effect shortly after Russian barrage",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOE5FdTU1Y09nb1NyZV9ITFlad1E4NmRTNDM0cG5FLXFJUUNKMHF5RlV2cW4wZzlPZUdRODdxOElHMXJCQUtRdV82bFpXRS1yeHVhQ0lOT3FpQkVZeGFIbmRCajdOMGNGRmYyd2JHcEFvS2NxZVNPQ243aHRYWC1yOWhfTkUzZkhpQ2kzWHBIWnFwZw?oc=5",
-          "publishedAt": "2026-12-23T21:36:06.000Z"
+          "title": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5",
+          "publishedAt": "2026-12-24T01:21:04.000Z"
         },
         {
-          "title": "Ukraine: Christmas holiday ceasefire goes into effect",
-          "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-23T21:24:00.000Z"
+          "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlg0c2kyUkVKMVo0Y1dlQy10a3hnbVJRekF4bmJxd0FfRVpHeDl4ekdvMDZrblJRRVV6NTNqWWs1a1dlTlYtUkVObktjaS05dktORDBzc1FNUDR3ZU9ISnV4NkVWaW9jMWJfX0lSbDlpNUpSeUlmZ202M3BzTnlTbzJTU2VRUnFTZzZzT3diaEQ4WEVCdmRNY1ZvdGlLUFo3V3RweWlRU2t2VjhVd1dYZWZrOWhObzgzODFMU3h30gHDAUFVX3lxTE5Yd1p6ZzBkWmdDQWM1MHpPZ2JzRUhFa1ZuUmVSWnRjc0dFNUY2d2p4N3NfRFg1RURnRzdHUXhFUmU1ajlERXRyZHp0VmNiQWswM1AycGhvZUJaLWl3bUxfVHNPX0doTHBzVTJrOXgxMXJBdE9uZGp2U0xGLTRFZFZLZkdvdXVkLVdwOXcyMkg0QUxLSjExSTFFcHl1ZzBOd2xWdkIxLXJlNkRvOTQ2dzZVVHAzVlY1TjhnRF9qdDRjbkZEcw?oc=5",
+          "publishedAt": "2026-12-24T01:07:52.000Z"
         },
         {
-          "title": "Russia kills at least 19 in Ukraine hours before Christmas ceasefire begins",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3p2SXJHa2lmMXlrbWJqM1ZjWUJESHRxd0x0bE1JdHMtR2hXRGl6eEFIYTdybEFnczhIXy1pN0VsYmdnYmFKVVZxbGN3aG54d18yMWYweUs2Ml9xSXhTYl9pTjdzcmV3LW5EZ1Rtdl92ekhhQ0RkTWE1Y1RIeVZHMUoxZTM5STNvSWJCRWZISnNmRWVQV24xbVRkVlNpdVhOQ0FUYmZjeEU4VlBXaFlwdDh2ZENDc0kzTWhmSG5aQlZORFE?oc=5",
-          "publishedAt": "2026-12-23T21:15:31.000Z"
+          "title": "Christmas Ukraine-Russia Ceasefire Now In Effect, Says Trump",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEZNOGljbmtDNEZkbFRIdThQYTJma0M3NDBLNWROaGM2aDFVWHNqVzNtYkdIX3Nhcjc3RDNpR1dEOUkxbHhFc05sOGYxUHlOa2VKdU5CSzRDU2JRN2dtMllGckNycnlhM0lJSjQ3aFdiN1JLaUUxZmlNQUpwU2k3bGR4VGs5WjFlUkpvR2hlOXJmVEtVSGZOcw?oc=5",
+          "publishedAt": "2026-12-24T00:41:00.000Z"
         },
         {
-          "title": "Christmas ceasefire between Russia, Ukraine goes into effect",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkpKdjRpUFpJRHd1Q0xaSWhHdDQxbU9QZWgwcHJNbGtFSE55M3RwREJ4dDlpOGtvTURDOUk0R3dhRnpXalppQWNlXy1rUTRYeXgzV2c2U1hmU04xa3V1WnRjNWpMXzlFNWZUcHRtZnhNdUwtN25IVlpzQTE3aGpVVVIzQ0ozdjFyTHp3OFVjbnJtckNIN2tmTDFobHJFazVfVUk2Nl9WTkRPWm8?oc=5",
-          "publishedAt": "2026-12-23T21:10:42.000Z"
+          "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc25tUzdYYXRsbHpXWHREX1FqQ1pHNnJuRWdjb1VFVjNmZzh1R3pMYWpxdUtHZ3BiOTNOYXhOdy1nYlUyT1BBVGdqNWNBb212UC1pdDduSHliQ2tTM0M2Zmo3WF9iMjhCaGwyQTFNVmhEUnhaTlAxMGo3TkZ1dWJhdVhGVHhpQ0VPRU9fanNKTmJQU2ZFYjltZ2pqZWxrdGlpbklzN2c1Q1BJbEFDZWtNOVI4UWxNQl9pTXUtbk13?oc=5",
+          "publishedAt": "2026-12-24T00:18:18.000Z"
         },
         {
-          "title": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmZ2Q21OaWZoT0lrVlB0V1RiTXRiMFMtUl9USkFPSE8wVXpoY0RqRUZkYlVCMUhLR3JVTDJUbzlKZXJLamhIWTd1Yk1NcXFlb1BmVTktWWlZdU1DUTE1dmdheTZaWElHYkJWOEtuVnBSVmlMcFJKN2dZZkh3YzlsbFJ5aWVUREF1R0R3c1hFRjZFVkd0Wnd5Z0RHTkI1MWY1eldsT1pNVi1KM1ptRmtUWV9UemVhZVdEWEJV?oc=5",
-          "publishedAt": "2026-12-23T21:03:28.000Z"
+          "title": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNemIxaDFQajFJNWFVTGw5bTlxa092SXNYTVI3N1pnTUNLeTJKOFN5bmVGWGRoOFduajQ5N054aktUd0huWkk2VmlrMWM3S3d2VkMzc2dkbFM2ZVRHWkpONG54R05MTkN6cVZxY0N6MC1HTWNmZENqVi1iS2lGdVhpZTRGTkFEQ0hvbWEwQjIzamc3VGxSMGRYU1UwMVd6a0FZLTh0Zm9BYU9qaHA4aXVBaE84TQ?oc=5",
+          "publishedAt": "2026-12-24T00:10:00.000Z"
         },
         {
-          "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
-          "publishedAt": "2026-12-23T20:48:45.000Z"
+          "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "publishedAt": "2026-12-24T00:00:28.000Z"
         },
         {
-          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-          "publishedAt": "2026-12-23T20:45:07.000Z"
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T23:54:02.000Z"
+        },
+        {
+          "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkltdm9YY3M0bmNEX2xydlpKZWdseUFGS0NTNGdiTXRiYlh2S2ZfNDJPanFLUkJFUjltbGJhSmI2YzdVNTdUalktSUZCSkNBZXQ5TTlFNXI3X0RUZEpxRHNqZEM4a3dCWTJGV2Faa2hjelQxNVRBZDh2dDhzTmVfUE5mbllrZmxVb01mYzdGbw?oc=5",
+          "publishedAt": "2026-12-23T23:50:00.000Z"
         },
         {
           "title": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
-          "publishedAt": "2026-12-23T20:32:56.000Z"
+          "publishedAt": "2026-12-23T23:48:04.000Z"
         },
         {
-          "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-          "publishedAt": "2026-12-23T19:34:48.000Z"
-        },
-        {
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-          "publishedAt": "2026-12-23T19:28:27.000Z"
+          "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRmNIWW5OQWVTcHFJTUw5TVIzMXlzNEMtZFl4RlFZQm1wR3VCaXQ5Ry16N2lsUGVoWWJmeXZ6cVRGX0t6dXFnUWU1UVFxTGJaNEN3ZE5kRTRGb2xPTWNzLTFZUldHV1gwTTR1eHE2Ni1iY1ZnaHM0d3BqREZhUFEyZg?oc=5",
+          "publishedAt": "2026-12-23T23:30:14.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-23T21:37:46.635163+00:00",
-      "date": "2026-12-23",
+      "asOf": "2026-12-24T01:58:43.348805+00:00",
+      "date": "2026-12-24",
       "entries": [
-        {
-          "name": "ΑΧΕΠΑ",
-          "hours": "08:00–08:00 επομένης"
-        },
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
+          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-25T16:38:46.565856+00:00",
+  "generatedAt": "2026-12-25T21:39:21.378543+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-25T16:38:46.552Z",
+      "asOf": "2026-12-25T21:39:21.267Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 32.3,
-          "wins": 61.3
+          "champion": 32.5,
+          "wins": 61.6
         },
         {
           "name": "Boston Celtics",
           "champion": 20.3,
-          "wins": 57
+          "wins": 57.1
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.8,
+          "champion": 11.2,
           "wins": 55.9
         },
         {
           "name": "Miami Heat",
-          "champion": 7.1,
+          "champion": 7.2,
           "wins": 51.4
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.5,
-          "wins": 54.4
+          "champion": 6.6,
+          "wins": 54.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-25T16:38:44.251Z",
+      "asOf": "2026-12-25T21:39:19.013Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 32
+          "score": 34
         },
         {
           "name": "RUS / NATO",
-          "score": 63
-        },
-        {
-          "name": "ISR / IRN",
           "score": 67
         },
         {
+          "name": "ISR / IRN",
+          "score": 68
+        },
+        {
           "name": "IND / PAK",
-          "score": 84
+          "score": 83
         },
         {
           "name": "CHN / TWN",
-          "score": 50
+          "score": 55
         },
         {
           "name": "CHN / JPN",
@@ -61,23 +61,23 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 39
+          "score": 44
         },
         {
           "name": "USA / VEN",
-          "score": 60
+          "score": 57
         },
         {
           "name": "GRC / TUR",
-          "score": 47
-        },
-        {
-          "name": "RUS / UKR",
           "score": 41
         },
         {
+          "name": "RUS / UKR",
+          "score": 43
+        },
+        {
           "name": "USA / IRN",
-          "score": 71
+          "score": 76
         },
         {
           "name": "CHN / PHL",
@@ -86,7 +86,7 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-25T16:38:44.499Z",
+      "asOf": "2026-12-25T21:39:19.229Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-25T16:38:44.329Z",
+      "asOf": "2026-12-25T21:39:18.986Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 62
+      "ongoing": 63
     },
     "science": {
-      "asOf": "2026-12-25T16:38:44.226Z",
+      "asOf": "2026-12-25T21:39:18.999Z",
       "count": 45,
       "items": [
         {
@@ -144,62 +144,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-25T16:38:45.375Z",
+      "asOf": "2026-12-25T21:39:20.443Z",
       "items": [
         {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T16:09:00.000Z"
+          "title": "Russia-Ukraine Christmas ceasefire expires",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOay1SOW9VS3R3NHR6dHMtTHRwa3hlOC1aNkJNaEt4X0Z2UThFUUQzb05ld0lJQ0VtMzdRS0p3djJ5TVZPWUdVZHVLUmdoX3dDOG44S3JfRGw1WkhGWEE4SEdZcjhodDVPazJNa1NnRXFCU2RqWURuX3NMdnJ6QVhjd1ViMmg2TTF5?oc=5",
+          "publishedAt": "2026-12-25T21:19:40.000Z"
         },
         {
-          "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG1Oa0VFZjZxVElaNmhXa0wxWnZfMHR6Q1FZNzQwWEgxM0VaVjlUMmt1ODVGY2owLWd5NjlsN1d4czdBUC1sWE1RM3JFN01tNmVpSm1RY1ZmakpZSFVoQzFKY28zLWxTcWxYMHZHUHlBNmhwWDRYNTEyeVhMbmJDVmkyd25mZ0dER2pSZG9MSUR3S3B3cENYYjdxZktMMFdJWjhFdmJIaGvSAa4BQVVfeXFMTUFBWmpUZUlRTFNQX2FNUVFHbTNrU0d2U19ubk9CVHBTNkxYVnkzR2NzdG9KOE95VEcxZ2RzM21pa0FoR21vRXJTdzNDekFQdlZxUS1Ka1duQV93aHNvZmdta1hGNC1xdXVSZWczcFZ6QUU4bjNhS0Uzalp0X2d2ZGpFLVJRT043QWFvRzVXQ3hJQXFlOTFVRDg4c0ZCQlV5US14MUNMRlc4aTN4UTRB?oc=5",
-          "publishedAt": "2026-12-25T15:27:46.000Z"
+          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T21:14:34.000Z"
         },
         {
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
-          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-          "publishedAt": "2026-12-25T15:10:00.000Z"
+          "title": "Russia-Ukraine Christmas truce ends despite requests for an extension",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5",
+          "publishedAt": "2026-12-25T21:07:19.000Z"
         },
         {
-          "title": "Allies condemn Russia over 'violation' of Finland's airspace",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRod2NOakRQUHFMLV9SV2Fub1pFTWROSDZwbDhDeE1JWjIxdXI5UExIR09ZNVJuSGlqNUZETUFxSFlhS3Y4Q0JORmh2bWJzbGhBQjY0c2x1bC1rMUxSeXFUZjVSUnFUT3ZERDY1TkI2TXNQUE1qVmhpekNlSTJzbHlyZ2pZWDV1NndfbHZCS1lkWnU0S25BajJ3?oc=5",
-          "publishedAt": "2026-12-25T14:51:03.000Z"
+          "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
+          "publishedAt": "2026-12-25T20:49:29.000Z"
         },
         {
-          "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWU1RXR6V3RXM1ZWU3V6UXJXTzRoQ2lacjFVaEZvMlN3dDRxc01lNnE4QkRvbVU4X3VDd0JSdFVqY0EtbzVNS2dFTE9GUnhDNjJseG1WYlVXSlE4YzJQdnFWbGlOS1lvSTlINWtYdnVzTks0dTROci12ZFVQR2RoUzU4WmhHTGdaNWxhNnZSNHVLMW9lUlJNVjQ3ZFlBb2xrbW82bGk1TE1LQzVCOUJnRGE1VDFUZmROTDFHZmpiUmhZRXhLbWluZ3pxNnFkSDd2Z1ZzSG51OA?oc=5",
-          "publishedAt": "2026-12-25T14:42:36.000Z"
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+          "publishedAt": "2026-12-25T20:18:38.000Z"
         },
         {
-          "title": "EU and NATO rally behind Finland after it shot down Russian missile",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV2RXOWJDeXZjb1JQZEphRGJ5Vko0OV9pOWhldWJNT21Zd29wcjZpZ0FUN25lSW5zWHVzeGNjR3pwNHV1cmRZVXNuWlhCdkowc1ZZMm0xRFZiQlc1ZW93NGVlNGlYRzhlVnEwbkE1dGJSOVR0SzBxTmQyc1huSFZ6bVVpTUY4NW56S2xhYUV0bXFJMVZDLTd6ZmxZSDdueE41VjMtZmh1VWROb0FsSTNVUFVSNk1ieGt6algwWDZGcw?oc=5",
-          "publishedAt": "2026-12-25T14:31:00.000Z"
+          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RW84cWp0bG5Ba3FnVGVxcGxFOVZTSnd4VFNIMElTdllqM05pQkZ3amNFR19wMHplQTRtT1JkMTJ3VzZYOWFyMFdoVTdEdWxyeTNfWS1MZDhzcDlOSjZlYUg4ZzRTbGJDUGszTFUtNmhSNklQXy1jWlJOSXlRd2M?oc=5",
+          "publishedAt": "2026-12-25T19:48:56.000Z"
         },
         {
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-          "publishedAt": "2026-12-25T14:29:32.000Z"
+          "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdkE4UGg3bkIxZkRIb2dPeHpmanYxV0dHb1ZjaHVlM2xFT2RtSVE4Sm1KdGdpTjRQVGdYaWU3ZzBXTVY3MVRLYkczbF9rZkxlS2l4UTNmX19XX2VQdnQ3amNzVHJLU3JBd0k1QUgwaGZLbkJ5M0Y2WkNSRVZQcmZUSDdnOXEyUnVwdUZTMTVyRGw1TzZxeHN5RVZlLTZoYk4yR181b29WeEZkcU4tYk5ldS1aU0hneVQxWlgwblhrNU5IMnRUN0pHeg?oc=5",
+          "publishedAt": "2026-12-25T18:32:00.000Z"
         },
         {
-          "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2V4c2laZkp5R0c0d0ZCQktvR1ZsYUdWS1I3Sjd1MW1iWG9BNlpCUFJrc2pHWlJwNWppcVJ0VUtLMXdZVUUzVERTcEJnUnBsUjI2SEFRMDl4OWUzVHlGa3Rab3NkMnRXQ2tFeTZZdXY4SDZXX0ZHVTIyNDlpZ0hpS2dmRDZoeGdCWmM3M1NXeF9SWWFseHFiZ3FoUng?oc=5",
-          "publishedAt": "2026-12-25T14:25:00.000Z"
+          "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+          "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-25T18:28:00.000Z"
         },
         {
           "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "publishedAt": "2026-12-25T13:56:40.000Z"
+          "publishedAt": "2026-12-25T18:11:14.000Z"
         },
         {
-          "title": "Finland downed suspected Russian cruise missile, Stubb says",
-          "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-25T13:45:00.000Z"
+          "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+          "publishedAt": "2026-12-25T17:15:02.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-25T16:38:45.451755+00:00",
+      "asOf": "2026-12-25T21:39:20.453659+00:00",
       "date": "2026-12-25",
       "entries": [
         {

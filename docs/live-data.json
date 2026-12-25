@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-24T21:37:20.803582+00:00",
+  "generatedAt": "2026-12-25T01:54:13.527100+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-24T21:37:20.760Z",
+      "asOf": "2026-12-25T01:54:13.418Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 31.1,
-          "wins": 61.2
+          "champion": 31.6,
+          "wins": 61.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 20.6,
-          "wins": 57.1
+          "champion": 20.5,
+          "wins": 57
         },
         {
           "name": "Houston Rockets",
-          "champion": 10.8,
+          "champion": 11.6,
           "wins": 55.9
         },
         {
           "name": "Miami Heat",
-          "champion": 7.6,
+          "champion": 7.2,
           "wins": 51.4
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.6,
+          "champion": 6.9,
           "wins": 54.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-24T21:37:17.847Z",
+      "asOf": "2026-12-25T01:54:11.314Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 21
+          "score": 26
         },
         {
           "name": "RUS / NATO",
-          "score": 54
+          "score": 51
         },
         {
           "name": "ISR / IRN",
@@ -49,44 +49,44 @@
         },
         {
           "name": "IND / PAK",
-          "score": 76
+          "score": 80
         },
         {
           "name": "CHN / TWN",
-          "score": 33
+          "score": 36
         },
         {
           "name": "CHN / JPN",
-          "score": 23
+          "score": 26
         },
         {
           "name": "KOR / PRK",
-          "score": 35
+          "score": 33
         },
         {
           "name": "USA / VEN",
-          "score": 67
+          "score": 65
         },
         {
           "name": "GRC / TUR",
-          "score": 43
+          "score": 63
         },
         {
           "name": "RUS / UKR",
-          "score": null
+          "score": 41
         },
         {
           "name": "USA / IRN",
-          "score": 68
+          "score": 67
         },
         {
           "name": "CHN / PHL",
-          "score": 32
+          "score": 30
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-24T21:37:18.054Z",
+      "asOf": "2026-12-25T01:54:11.412Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-24T21:37:18.000Z",
+      "asOf": "2026-12-25T01:54:11.362Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 65
+      "ongoing": 64
     },
     "science": {
-      "asOf": "2026-12-24T21:37:17.657Z",
+      "asOf": "2026-12-25T01:54:11.296Z",
       "count": 45,
       "items": [
         {
@@ -144,74 +144,82 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-24T21:37:18.969Z",
+      "asOf": "2026-12-25T01:54:12.732Z",
       "items": [
+        {
+          "title": "Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2RzTEVCY2x5NkZhcGJUQS1BUzlFV09fdFk1T0xhaTY3Qm5ZeUhuejVWVWlMYnUzTGdfdEdDMTItd0FTMmtkaFpxb09JR0FBM1lmLV9WMEpQdl8wVTk3MUFybHhnZ3NDRjBKMkprcU1PZXJpZGRiRU5EV1l0bDliWXgwOWdhbHloTjlXVmZ0Y1VQNmR6ZEllSnpMMTZnSWxzMnpIT1B2bklmTWxYamFUSW1aYW1VY2FIUlFMLXQ2OXFOanRzNWV5Z0NqanQ3VWJyeThtUF9LX09kLTlOVWhJcVRHQ3pYUkhkblNyXw?oc=5",
+          "publishedAt": "2026-12-25T01:48:00.000Z"
+        },
+        {
+          "title": "Temporary Christmas ceasefire in effect for Ukraine, Russia",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcVRlZnR4YlU4WGdLX3NWeHAxUktmb3lPbHVXOW1CN2pUVUgyZ2xodE84YXpIU2F0X1JpdllZREpTOWFxOEVlemNNUFZWcW02RWNUZWprX1NGYWE3QmZJdEwxa1VfLUpiTEJZQkxtbFB4S3BrTUN2RXNHOGhNaFZOSnNOZU5wdnBMZ3VxUko4M202TGNJ?oc=5",
+          "publishedAt": "2026-12-25T00:03:00.000Z"
+        },
+        {
+          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5",
+          "publishedAt": "2026-12-24T23:50:41.000Z"
+        },
+        {
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+          "publishedAt": "2026-12-24T23:41:37.000Z"
+        },
+        {
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+          "publishedAt": "2026-12-24T23:03:00.000Z"
+        },
+        {
+          "title": "Christmas ceasefire in Russia-Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDNnZW1XTW5RQmtOckJrV1l2dGVobmlFT0RidUc4bFJCUXpZYW80MXA4MFp6dFJ3cngxNWUxN1RaVEw5YlN5dVE0X2M3bUhhMkUyVkdObmZiLTJnWklHVWx0aEszTmVnR2FDVldlZWJkTThEYXBtd3dpSjA4c0thSVdQVzZJNWlMVWd1RkwwZXlSOHIxYXRGQmhFTGxteEItTkU0MTdFaHN0S3hpamNXUzVvN0I3Z3FvTVVTOXNZbUdUd2xmQUE?oc=5",
+          "publishedAt": "2026-12-24T22:41:22.000Z"
+        },
+        {
+          "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1lVeC1NUzRhdmQ0VXFubTJjSjliT3NwTXNGUmtHcFpWc0NNam5GcDhQdGE3SnQ2V3lMVVJoTmp0bERzRV9WQV96NkRzZXlhTWZJbXE3dHZWT0g1STRUVHUwRXRPRTFxakptcjRJUHkyMzBxdlQwZ2JhVDdBLWlfZ2ktSjI3UFo3RTlDUXhIZHktS0piQnc2NHdDUzFNdTFkQmNENGJ4NmJNMlVI?oc=5",
+          "publishedAt": "2026-12-24T22:39:02.000Z"
+        },
+        {
+          "title": "Russia, Ukraine begin Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcS0wOTF3ZXBCN1lraTlDaGx4OC0zbnpyWnZ6YkF6cGhxMVZVbmlNcUo1Z3NlSGozLTJMdmc2LTNHR0RvRG1faVZIM2FMaC10S2V1RUJoMTd1RVZGQXZLZ1hQQUlCQ1ktOWdhU1ZkdUJxSEFCUDZPUEN0NGpFaGVoWXdPUEkxMTNTcGp6cHVDbUtQZVVIYnBsY3hLdWpnTmNxWnBxeFNZc0R2Z29ITnlYbzB4OHpPenZvVXVsMm9XWU05Q2gxblQ4OVktQ2dueHg4V1dFVkp0bU1fdw?oc=5",
+          "publishedAt": "2026-12-24T22:29:00.000Z"
+        },
         {
           "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
           "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-24T20:56:02.000Z"
         },
         {
-          "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDZpbUZWS19OVHlIUnBYYURYTzJEVENaU1hvSXlLTXowZHRRLVcxNGhTdmREVzBKMlFVMjZEeEV5WVgtdGNoUHFJX1J1MXpldnNzdjR2VmVNQ0lObUFaR0V3dmNSdmt6Y3QwQzBxaWtmWFZFUWV4cXl2amJhZGF5OFNnMHh2dnktdmNXelRwX2QweEpNb3Q4NlhjN1ppcW9XN0RvZlBFeUZucWZ0WjZiMkhhTnVqQdIBuwFBVV95cUxOeFpiMFBieVZnZHRmWmVpWHBKWTVHUFE2enBkd3A2RzgyT25QelptOUU4NU1YM1NBWXdMYVhvLTl3THoxRmNTV0RrXzIzTHRaTjg2UVR2SEplQ3lGRHJYQm1WN1d1U0tYUzVITGZtOEVLWTU4SHNyc0Vocnl3dDNCRy1jeGdBNWxrS1dkX2FNRnA2T1BwRTJUcUtFQXhOQTJDNW55d3VLdnUtQ2hrVkhTN3RXRmNFcW50VUNZ?oc=5",
-          "publishedAt": "2026-12-24T20:19:59.000Z"
-        },
-        {
-          "title": "The New York Times. . Just before a U.S.-brokered two-day Christmas cease-fire between Russia and Ukraine began on Thursday, a group of Ukrainian carolers sang deep underground in a Kyiv subway station. The holiday truce mostly held on Thursday across the more than 700-mile front line, despite some violations with short-range weapons, in contrast to earlier declared cease-fires that quickly unraveled. https://nytimes.visitlink.me/pMz0L9",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQakF1S1E1U2UtWGZrMkJDR05WN2g2UTlidXhIbEtTTy1yODBNMV9RdUFDSDlEQ1l0ejBseHhURHZocGM2eFd3Y3RoNVFxcGtFRWZaem5qWTVrV2tGbEhsLVM3V3RaVlBwQWpVR1ZlNkh1UGJMLXZYVGlVMDk5TXZhM2F2TGh4aUt6OUtEYmVUa0taYzNaaDF0TmRJa3dYek5ReTV0YUpVcEkyQV9fWFZjeFVWY1I4dk5qSTFlRHBNOHJiNE12MlEzZ1dxQ3ZUMVFZendtdw?oc=5",
-          "publishedAt": "2026-12-24T19:30:02.000Z"
-        },
-        {
-          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-          "publishedAt": "2026-12-24T19:10:33.000Z"
-        },
-        {
-          "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-24T18:59:00.000Z"
-        },
-        {
-          "title": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
-          "publishedAt": "2026-12-24T18:04:22.000Z"
-        },
-        {
-          "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcF8tVWhkZmRHakxJNjhqZHZQT2RaU3NGNnE1TXUwNHg1dXlFNG5ucFBEdDZJMWd1UkVCdXFWaGstRmNsZE1UYXJhOVZQM2xzLW5XZU1fSmc0MXVRckdKYmJyeHVucVV6eER6VVlvNldsSWJHa0kwWEU4eE5mTzk1WjJYNEQ1bTJJSXd2WFBkc2NFa3g3STh2bFhQWUlhSlQ2aHBWS1V2bw?oc=5",
-          "publishedAt": "2026-12-24T17:58:17.000Z"
-        },
-        {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BMFZCVEZXVmlWWVRlMWNLOS1oUFZxTldvUEoza1JQODhzc3Q4bVg2VUhvOFRncUg5TDlHZ0Z6ZTAwSFdEXzVnMkZUdlVkMjhETjlOcVEtRHVBMjQ?oc=5",
-          "publishedAt": "2026-12-24T17:14:35.000Z"
-        },
-        {
-          "title": "Ukraine and Russia observe a Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3lyZnFDVGFhVUc3aXJRazZnMU82VG4xQ29OYkhSVW52ZVVaZEgzRnZaSVlzekJWeENpejI2OHJhdENTa1VZX0N6TE1rcHpWcDhIT3pyOEtVTmQ5bi1oRHFjZS1yaXYyaE1yRXh5OWk1TncxZFF4YlZQMkNWcHphLU9Ibw?oc=5",
-          "publishedAt": "2026-12-24T16:58:28.000Z"
-        },
-        {
-          "title": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmZ2Q21OaWZoT0lrVlB0V1RiTXRiMFMtUl9USkFPSE8wVXpoY0RqRUZkYlVCMUhLR3JVTDJUbzlKZXJLamhIWTd1Yk1NcXFlb1BmVTktWWlZdU1DUTE1dmdheTZaWElHYkJWOEtuVnBSVmlMcFJKN2dZZkh3YzlsbFJ5aWVUREF1R0R3c1hFRjZFVkd0Wnd5Z0RHTkI1MWY1eldsT1pNVi1KM1ptRmtUWV9UemVhZVdEWEJV?oc=5",
-          "publishedAt": "2026-12-24T16:42:58.000Z"
+          "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+          "publishedAt": "2026-12-24T20:52:38.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-24T21:37:19.252298+00:00",
-      "date": "2026-12-24",
+      "asOf": "2026-12-25T01:54:12.797769+00:00",
+      "date": "2026-12-25",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
+          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Δημήτριος",
+          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

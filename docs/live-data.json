@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-12-26T08:43:54.497899+00:00",
+  "generatedAt": "2026-12-26T15:20:57.730410+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-26T08:43:54.396Z",
+      "asOf": "2026-12-26T15:20:57.710Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 32.1,
-          "wins": 61.7
+          "champion": 30.3,
+          "wins": 61.6
         },
         {
           "name": "Boston Celtics",
-          "champion": 22.1,
-          "wins": 57.8
+          "champion": 24.6,
+          "wins": 58.3
         },
         {
           "name": "Houston Rockets",
-          "champion": 11.6,
+          "champion": 11.1,
           "wins": 56
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 5.8,
+          "champion": 5.4,
           "wins": 53.5
         },
         {
           "name": "Miami Heat",
-          "champion": 5.7,
-          "wins": 50.4
+          "champion": 5,
+          "wins": 50
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-26T08:43:52.258Z",
+      "asOf": "2026-12-26T15:20:55.287Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 31
+          "score": 30
         },
         {
           "name": "RUS / NATO",
-          "score": 72
+          "score": 75
         },
         {
           "name": "ISR / IRN",
-          "score": 76
+          "score": 77
         },
         {
           "name": "IND / PAK",
-          "score": 82
+          "score": 75
         },
         {
           "name": "CHN / TWN",
-          "score": 59
+          "score": 61
         },
         {
           "name": "CHN / JPN",
-          "score": 38
+          "score": 39
         },
         {
           "name": "KOR / PRK",
-          "score": 50
+          "score": 60
         },
         {
           "name": "USA / VEN",
-          "score": 44
+          "score": 48
         },
         {
           "name": "GRC / TUR",
-          "score": 55
+          "score": 52
         },
         {
           "name": "RUS / UKR",
-          "score": 46
+          "score": 45
         },
         {
           "name": "USA / IRN",
-          "score": 78
+          "score": 83
         },
         {
           "name": "CHN / PHL",
-          "score": 31
+          "score": 28
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-26T08:43:52.389Z",
+      "asOf": "2026-12-26T15:20:55.515Z",
       "headline": {
-        "score": 10,
+        "score": 8,
         "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-26T08:43:52.526Z",
+      "asOf": "2026-12-26T15:20:55.382Z",
       "down": 1,
       "degraded": 2,
       "ongoing": 64
     },
     "science": {
-      "asOf": "2026-12-26T08:43:52.300Z",
+      "asOf": "2026-12-26T15:20:55.412Z",
       "count": 45,
       "items": [
         {
@@ -144,62 +144,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-26T08:43:53.568Z",
+      "asOf": "2026-12-26T15:20:56.500Z",
       "items": [
         {
-          "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5",
-          "publishedAt": "2026-12-26T08:17:00.000Z"
-        },
-        {
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5",
-          "publishedAt": "2026-12-26T08:02:00.000Z"
-        },
-        {
-          "title": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5",
-          "publishedAt": "2026-12-26T07:46:50.000Z"
-        },
-        {
-          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblNqTkdjd1FmaXRlbXNoZE43NEo5NFd0QXNvZTFfZk1CV2h1TEdZQmVFa3lacndFbHBfM3NsTlpWeUFWbEZLR2JRN2lnV2VBVU0xSnVXZGZpbTEwLXN0MGc1TzBSank3WlM0cW5XSTh0UzE3NlR6bXczNWE1TS1XOVJRRlhMWUxZalhjajNseGU3cG9odkRSTkVjNHpZZjlLbVBvUmZfRy0zMHFCQzJEMDhQekI1M3VvWUJKU1psamM?oc=5",
-          "publishedAt": "2026-12-26T07:46:15.000Z"
-        },
-        {
-          "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-          "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-26T07:40:00.000Z"
+          "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
+          "publishedAt": "2026-12-26T14:45:49.000Z"
         },
         {
           "title": "Russian missiles target Kyiv after Christmas truce ends",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORzVmcDFMWHRRZ1lTWnZEUVllekcyX2hiakhVaGN1ZUZaV0trVDZld3Znb3BoYUdMc0REWnpKWm1ySmU4NjFLeHZ2bHZvdHNqalQwZ0Rld3QxUmRJc0NfQUExMUhJaWdlTGJEODdlNjZvaHNfV3BkeV96cDRRSkh2Y0FObzYySVVfbm5GZ0JZVVFEai1uTUE?oc=5",
-          "publishedAt": "2026-12-26T06:58:51.000Z"
+          "publishedAt": "2026-12-26T14:26:13.000Z"
         },
         {
-          "title": "The World in Brief: Russia strikes Ukraine after ceasefire ends; festive warnings on AI",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEpZLVJCU0I0QzllMDhmaFAyNHUzVF84Y2V0SFdORGstMVZSamlwMldZZjRqUHpYVG5FZlRlSllQYTJ4OXZmLTJROFdKZTZFTVVVaGg5SWNSaXVJSFpINTNOSHNfVkhNbC13ZEVkcWJiZ2lpSi1NRktPUjMyd28xd3NOMmNmN29kZ2sybVk3bzlkZGxIQURR?oc=5",
-          "publishedAt": "2026-12-26T05:48:56.000Z"
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+          "publishedAt": "2026-12-26T14:16:00.000Z"
         },
         {
-          "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
-          "publishedAt": "2026-12-26T05:00:00.000Z"
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T13:50:26.000Z"
         },
         {
           "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-          "publishedAt": "2026-12-26T04:59:33.000Z"
+          "publishedAt": "2026-12-26T13:41:27.000Z"
         },
         {
-          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
-          "publishedAt": "2026-12-26T04:59:12.000Z"
+          "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWW11QmtJSHRBd2l5eWNqaGVyN3hTVmR1NmpEbklfd3kyUW9janljOEZnUzJnUHp0a0JrMjV5TFV2X0NPc1Zsc1RoRmVQTGhkaURlZ3J3UkdwUUJyWkN1aGhSMk9MVWoxTzIzZEtMSVAxdW1nazB0d3NrbklXdFhvQzZ0MktuRHd2NzZQbHdIX2tHd2VXSTBZRUY3cFM2OGk1Y01NaXpEUTY3a0hwbGMwMXoyaEFxWHR5NkJWXy1PbU9oRnFRcnJV0gHMAUFVX3lxTE1LQXU3WG9oU25kZ0FvbVVZanRZN0FWUjE5eUJTSjJGM3FfYU9pdURJUlNMcDN0WDZveHZyTGlBekIxaktnTE8xdjhac3FsSWRETnhCQ1A1WWh5Y2hjU2hXcHlyd0p3Rm0zUExiZjdIdU13VU5LdUUtR1JyY1ZnOGJlSXp5NVBHSDNaRzJnbmZod1huY1RxMHVkXzB3LTc4b0c1Y1Y3T1MzR2lXZ3kybHJTYXJ1QTRGMlpmblpKVUZTeEFrUkExNlZUY2ZLTg?oc=5",
+          "publishedAt": "2026-12-26T13:06:43.000Z"
+        },
+        {
+          "title": "Russia restarts strikes across Ukraine as Christmas ceasefire ends",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0pLRTdTWVdtd0R3QU1wX01iZWJuSWlSR3hQb1M2Q0ZZOWlSNXR6UERYckFhaDgxbVNRX0FiaDl2ZUo0MVA0UXEwQTYyMXZsU1ZMREREeUs1Q3pSVVI2RkF0S3pTZURKc19GMEpBN1Yxb1p5YVRraW5vVWFKZ1JUUGlGN3Y3a25yOTU4YU5DOA?oc=5",
+          "publishedAt": "2026-12-26T13:05:06.000Z"
+        },
+        {
+          "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "publishedAt": "2026-12-26T12:02:44.000Z"
+        },
+        {
+          "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
+          "publishedAt": "2026-12-26T11:17:00.000Z"
+        },
+        {
+          "title": "Russian missile attack kills one in Ukraine after Christmas truce ends",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
+          "publishedAt": "2026-12-26T10:35:17.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-26T08:43:53.916446+00:00",
+      "asOf": "2026-12-26T15:20:56.617705+00:00",
       "date": "2026-12-26",
       "entries": [
         {

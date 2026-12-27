@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-27T02:38:51.602513+00:00",
+  "generatedAt": "2026-12-27T09:29:59.566654+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-27T02:38:43.687Z",
+      "asOf": "2026-12-27T09:29:51.687Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 29.7,
-          "wins": 61.3
+          "champion": 30.3,
+          "wins": 61.4
         },
         {
           "name": "Boston Celtics",
-          "champion": 24.2,
+          "champion": 24,
           "wins": 58.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 12.2,
+          "champion": 11.8,
           "wins": 56.2
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 5.8,
-          "wins": 53.4
+          "champion": 5.5,
+          "wins": 53.1
         },
         {
           "name": "Miami Heat",
-          "champion": 5.2,
+          "champion": 5,
           "wins": 49.9
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-27T02:38:41.672Z",
+      "asOf": "2026-12-27T09:29:49.506Z",
       "pairs": [
         {
           "name": "USA / CHN",
@@ -45,27 +45,27 @@
         },
         {
           "name": "ISR / IRN",
-          "score": 87
+          "score": 86
         },
         {
           "name": "IND / PAK",
-          "score": 83
+          "score": 86
         },
         {
           "name": "CHN / TWN",
-          "score": 69
+          "score": 73
         },
         {
           "name": "CHN / JPN",
-          "score": 41
+          "score": 50
         },
         {
           "name": "KOR / PRK",
-          "score": 54
+          "score": 44
         },
         {
           "name": "USA / VEN",
-          "score": 67
+          "score": 71
         },
         {
           "name": "GRC / TUR",
@@ -73,42 +73,59 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 49
+          "score": 51
         },
         {
           "name": "USA / IRN",
-          "score": 86
+          "score": 89
         },
         {
           "name": "CHN / PHL",
-          "score": 33
+          "score": 42
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-27T02:38:51.549Z",
+      "asOf": "2026-12-27T09:29:59.556Z",
       "headline": {
-        "score": 10,
-        "system": "Μεγάλη Βρετανία",
+        "score": 6,
+        "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": null,
-          "components": []
+          "score": 6,
+          "components": [
+            {
+              "k": "Απόκλιση συχνότητας",
+              "v": "-7 mHz",
+              "s": 6
+            }
+          ]
+        },
+        {
+          "name": "Ελλάδα",
+          "score": 52,
+          "components": [
+            {
+              "k": "Ηλιακά + αιολικά (inverter-based)",
+              "v": "65.9%",
+              "s": 52
+            }
+          ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-27T02:38:41.771Z",
+      "asOf": "2026-12-27T09:29:49.589Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 63
+      "ongoing": 62
     },
     "science": {
-      "asOf": "2026-12-27T02:38:41.772Z",
+      "asOf": "2026-12-27T09:29:49.363Z",
       "count": 45,
       "items": [
         {
@@ -144,12 +161,22 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-27T02:38:43.151Z",
+      "asOf": "2026-12-27T09:29:50.483Z",
       "items": [
         {
-          "title": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5",
-          "publishedAt": "2026-12-27T02:05:49.000Z"
+          "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
+          "publishedAt": "2026-12-27T07:59:00.000Z"
+        },
+        {
+          "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
+          "publishedAt": "2026-12-27T07:27:12.000Z"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, December 26, 2026",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVBJalFITWc4YzB0WjM5OXNUUGpJVmtiLXhDNlI4ZmhqUks3VTlFOG9ObHE1ZTMxY3VyaDZuUF92dldLbEwzN0p4UlRINUtiRTdNU1JJQXNwNFowcmxqSTlvTUNLcVFGT3ZQbHhPZk1Obkxhd0JrMkVMVDBON3hwYkk3dnRrVml2eC11M2dGeS0wSkdKN2UtLVhyTGJjbHh6YzZFdGFTNVJnS01T?oc=5",
+          "publishedAt": "2026-12-27T03:28:12.000Z"
         },
         {
           "title": "Poland says Russian drone crashed on its territory",
@@ -157,14 +184,14 @@
           "publishedAt": "2026-12-26T21:40:08.000Z"
         },
         {
-          "title": "Poland and Finland report new Russian military airspace violations",
-          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-          "publishedAt": "2026-12-26T21:25:48.000Z"
-        },
-        {
           "title": "The New York Times. . Russia attacked Ukraine’s capital on Saturday after a Christmas cease-fire ended. The strikes in Kyiv killed one person and injured 13, rescuers said. https://nytimes.visitlink.me/n3Rrku",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOREpzS2x1Y1pnRjZ3NG13LTJyWFlQTWg0TFVKRzZkYURXRXVwcUhDdXN4M25PdWwtZ2sxdTRQdnBJSzdxVnp6RG1Edzc5bUVtX2tHMGdSNXFyMXZSbzdZM0N6WFMwMVFCUy1kR3g1TWV3c2dpamlqZ3dyY2tnSlVoVl9XMy1YQ1FnemFaNEhfclVGM01ndmswb0pmYmRNU0JHbUpfX1l6QjctNmxfaHFJM1QtNDN0UQ?oc=5",
           "publishedAt": "2026-12-26T20:50:04.000Z"
+        },
+        {
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+          "publishedAt": "2026-12-26T20:29:00.000Z"
         },
         {
           "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
@@ -185,21 +212,11 @@
           "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5",
           "publishedAt": "2026-12-26T16:51:00.000Z"
-        },
-        {
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T16:48:08.000Z"
-        },
-        {
-          "title": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1BMF9DVDVsZktKMDM4akdha0x5ZHNHbVk1VktHUVhkcUFIUXl6aEFwbWVjZjMzQ2FjeV80NWtVMmVha2gyUjZydjM5cDljVlFnNnNXNUt6blc0TWRCbEVlSzgwNmJPVW95cGhSc2xMWm50ZGF2R1hjYm1ZcWg4MFFEREF4Nm9uOG1mTFB1TGE5S1NnT0pr?oc=5",
-          "publishedAt": "2026-12-26T16:03:30.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-27T02:38:43.359483+00:00",
+      "asOf": "2026-12-27T09:29:50.622769+00:00",
       "date": "2026-12-27",
       "entries": [
         {

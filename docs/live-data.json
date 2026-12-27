@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-27T09:29:59.566654+00:00",
+  "generatedAt": "2026-12-27T16:40:00.021176+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-27T09:29:51.687Z",
+      "asOf": "2026-12-27T16:39:59.967Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 30.3,
-          "wins": 61.4
+          "champion": 29.8,
+          "wins": 61.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 24,
+          "champion": 24.5,
           "wins": 58.2
         },
         {
@@ -22,22 +22,22 @@
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 5.5,
-          "wins": 53.1
+          "champion": 5.8,
+          "wins": 53.2
         },
         {
           "name": "Miami Heat",
-          "champion": 5,
+          "champion": 5.2,
           "wins": 49.9
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-27T09:29:49.506Z",
+      "asOf": "2026-12-27T16:39:57.883Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 37
+          "score": 40
         },
         {
           "name": "RUS / NATO",
@@ -45,7 +45,7 @@
         },
         {
           "name": "ISR / IRN",
-          "score": 86
+          "score": 92
         },
         {
           "name": "IND / PAK",
@@ -53,42 +53,42 @@
         },
         {
           "name": "CHN / TWN",
-          "score": 73
+          "score": 82
         },
         {
           "name": "CHN / JPN",
-          "score": 50
+          "score": 52
         },
         {
           "name": "KOR / PRK",
-          "score": 44
+          "score": 45
         },
         {
           "name": "USA / VEN",
-          "score": 71
+          "score": 74
         },
         {
           "name": "GRC / TUR",
-          "score": 56
+          "score": 60
         },
         {
           "name": "RUS / UKR",
-          "score": 51
+          "score": 62
         },
         {
           "name": "USA / IRN",
-          "score": 89
+          "score": 90
         },
         {
           "name": "CHN / PHL",
-          "score": 42
+          "score": 33
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-27T09:29:59.556Z",
+      "asOf": "2026-12-27T16:39:59.110Z",
       "headline": {
-        "score": 6,
+        "score": 8,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,36 +96,36 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 6,
+          "score": 8,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-7 mHz",
-              "s": 6
+              "v": "17 mHz",
+              "s": 8
             }
           ]
         },
         {
           "name": "Ελλάδα",
-          "score": 52,
+          "score": 1,
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "65.9%",
-              "s": 52
+              "v": "40.4%",
+              "s": 1
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-27T09:29:49.589Z",
+      "asOf": "2026-12-27T16:39:57.855Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 62
+      "ongoing": 61
     },
     "science": {
-      "asOf": "2026-12-27T09:29:49.363Z",
+      "asOf": "2026-12-27T16:39:57.743Z",
       "count": 45,
       "items": [
         {
@@ -161,62 +161,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-27T09:29:50.483Z",
+      "asOf": "2026-12-27T16:39:59.129Z",
       "items": [
+        {
+          "title": "Russian attacks kill at least 12 across Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "publishedAt": "2026-12-27T16:30:35.000Z"
+        },
+        {
+          "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+          "publishedAt": "2026-12-27T15:05:16.000Z"
+        },
+        {
+          "title": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDh2dEFuaFF0bzY3Ty1nVlpSZXFWZVd1Si1SRV9iUXFVbTFpS0lwZGpOTEw2cXdsS0FJUEpZanp3cFhRYktWQjdMOENndk9jMUw4STN1SThCVzktbC1qeFlmTnRJdjJhd0loN3VvLU5mekczYlJVSEtRRGl1TGlnS1EzTmJGRmwwSmFDYlZsdDdsVERjUGo0QVc3MzlicldOS3diNVpkTVA4TDk1Y2xTeE96OA?oc=5",
+          "publishedAt": "2026-12-27T14:50:15.000Z"
+        },
+        {
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+          "publishedAt": "2026-12-27T13:27:00.000Z"
+        },
+        {
+          "title": "EA on LBC News: Ukraine — Russia Resumes Killing After Christmas Ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1hUVU8xTXhBTHFtcHp0SmZPamZhWXVMcUc5al9zd2ZuYmJ2ZWFyOU0wZmZWd3YydFJ6ckFQVkNuR051XzZzWWtUczU1c2xoMVdXWlBlZTJScGhvdThyb2xJNG9keUNSd21CbzJzWlo4eklCRkFYNEJxUmdESGZDOUFkd2JwZ1BWbWVkXzlYTTAyak0?oc=5",
+          "publishedAt": "2026-12-27T12:47:43.000Z"
+        },
+        {
+          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+          "publishedAt": "2026-12-27T12:44:01.000Z"
+        },
+        {
+          "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcEhDOVB4RHNUZUQyQmRVZUZHRXplZWFBUDJnc25IZUMxeXExb1Y2aExZTWY4Ti1zSTFqRWxEdGZYRVpkOElvTkpJT0ZZeTNpTDNFTHlocjc5TGsxWmowaU1ZaVNyRG9RUURuZm4yLXNhREE5SVdOTjZ0VjM0MWpzZjl1VGFUVE5RNHcweURCa3Y0bkZLeUpnX3RkVzd1SDB4NDJlay1EQ1g1ZFE?oc=5",
+          "publishedAt": "2026-12-27T12:40:21.000Z"
+        },
+        {
+          "title": "Burnham urges Europe to release frozen Russian assets for Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm9tc2ZwZkxuakVtR0pZejJyYlBYeGNGdlJudHFHeFFDazNRU0pOZ3Itdl9BVkprcVVISXR6WC03eWxlejJTa2dhaENxd1Q3cGJ1dGt2YXdPQUYtaHdJaXA2LTlBeW9lTUlBZFlUSjgtU2VWdjhtNndnSjdtdmZsMEU2SVdYSUFtZWJmY3ljNjMxZVU3eUhLUUtPWV9scGpsdGFCLU9B?oc=5",
+          "publishedAt": "2026-12-27T10:51:00.000Z"
+        },
+        {
+          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpJamFWcHA0WEhFd2dFcXpyNDkybkhZQy1SYko1NzRoTG9kZjlTeVphUnJ3ODF4S3dNbjl2MmMxcm52VkFnSmFKeGZ1anpwUzI2R3BLaGdPdkFjY3BSazVyTDF3bGxZRWNtVjV2ejZWY3lCYnMwcU9sbnc3a1VQQ0w1Wm5RNkhFT0dHR2RBcEFicDlvNUQ0bDg5blBYcVc0SUZwYzlVam0?oc=5",
+          "publishedAt": "2026-12-27T08:14:37.000Z"
+        },
         {
           "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
           "publishedAt": "2026-12-27T07:59:00.000Z"
-        },
-        {
-          "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
-          "publishedAt": "2026-12-27T07:27:12.000Z"
-        },
-        {
-          "title": "Russian Offensive Campaign Assessment, December 26, 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVBJalFITWc4YzB0WjM5OXNUUGpJVmtiLXhDNlI4ZmhqUks3VTlFOG9ObHE1ZTMxY3VyaDZuUF92dldLbEwzN0p4UlRINUtiRTdNU1JJQXNwNFowcmxqSTlvTUNLcVFGT3ZQbHhPZk1Obkxhd0JrMkVMVDBON3hwYkk3dnRrVml2eC11M2dGeS0wSkdKN2UtLVhyTGJjbHh6YzZFdGFTNVJnS01T?oc=5",
-          "publishedAt": "2026-12-27T03:28:12.000Z"
-        },
-        {
-          "title": "Poland says Russian drone crashed on its territory",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-          "publishedAt": "2026-12-26T21:40:08.000Z"
-        },
-        {
-          "title": "The New York Times. . Russia attacked Ukraine’s capital on Saturday after a Christmas cease-fire ended. The strikes in Kyiv killed one person and injured 13, rescuers said. https://nytimes.visitlink.me/n3Rrku",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOREpzS2x1Y1pnRjZ3NG13LTJyWFlQTWg0TFVKRzZkYURXRXVwcUhDdXN4M25PdWwtZ2sxdTRQdnBJSzdxVnp6RG1Edzc5bUVtX2tHMGdSNXFyMXZSbzdZM0N6WFMwMVFCUy1kR3g1TWV3c2dpamlqZ3dyY2tnSlVoVl9XMy1YQ1FnemFaNEhfclVGM01ndmswb0pmYmRNU0JHbUpfX1l6QjctNmxfaHFJM1QtNDN0UQ?oc=5",
-          "publishedAt": "2026-12-26T20:50:04.000Z"
-        },
-        {
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-          "publishedAt": "2026-12-26T20:29:00.000Z"
-        },
-        {
-          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2prcUtwQVJXRVRMbHBPbGVxSkw5a2FrSUJWQ2ZRNTZ2WF8ybFo3S19sM1IzZUxXTFNjZFFjVi0ybDctVC1UZ3p4dHZBMFNteGVkb25kdFpteWpodG4xT0NGXzdySHJXcUhVMmlvczZpOXdKRnhoUXZLSWtKSld2YzB1TnRsOFEzQ3NzcmNBWXZMRGxWckhJT1ZlLW13SUJpckdsczVHcm5vQ3g4VjFxclRhMjRuRjDSAbwBQVVfeXFMUExlOFE5cHFmd3lYaUNER1VzTlYyUEQ5VU13a1FseU5mQVNmcHhPMmVEc0NDdHJpbFBhTlQ1OVpfLUh2bWpsNjR5ajZrdW96aGZLRkNwVXBTS1ppU1c1YmM3TkM3S0wyaVBJckxiVGhpd2Rqd2ZyNUNiTjNCS2gyZHpiYmI5OU52NW5IUFc0cU95VTljV2tkRWp0RVZMd0kxY3Bla292NzRLNnAyX3JzRzVCdTZGTU5Qb2JjOXM?oc=5",
-          "publishedAt": "2026-12-26T18:50:04.000Z"
-        },
-        {
-          "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-26T17:10:00.000Z"
-        },
-        {
-          "title": "Ukraine War, Day 1,766: Russia Fires Missiles On Kyiv Immediately After End of Christmas Ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnlqQm1SUFhzaEt5QkR2WWUzSWRkNmExdDJuODNXc3FEZGppYXd6RVROUEhZQUpMSy15TlQ5b19zREJUT2NNbmgtUXJvTnIwS3JQbjdwOWphVzRJLU5CZjRiZC1xamM5aFdtMERTVEoxWXdGV3FFZlZXVkJiRnRJN21iSnVjdjBraDlPbUVKb3NtRl9MVG43Q1VaOGEtQQ?oc=5",
-          "publishedAt": "2026-12-26T17:00:45.000Z"
-        },
-        {
-          "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5",
-          "publishedAt": "2026-12-26T16:51:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-27T09:29:50.622769+00:00",
+      "asOf": "2026-12-27T16:39:59.265395+00:00",
       "date": "2026-12-27",
       "entries": [
         {

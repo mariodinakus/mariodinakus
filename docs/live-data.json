@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-27T21:05:57.875446+00:00",
+  "generatedAt": "2026-12-28T01:15:33.260307+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-27T21:05:56.775Z",
+      "asOf": "2026-12-28T01:15:33.146Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 30.5,
-          "wins": 61.2
+          "champion": 30.1,
+          "wins": 61.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 24.1,
+          "champion": 24.6,
           "wins": 58.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 12.1,
-          "wins": 56.3
+          "champion": 10.4,
+          "wins": 55
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 5.4,
+          "champion": 5.8,
           "wins": 53.2
         },
         {
           "name": "Miami Heat",
-          "champion": 5.3,
+          "champion": 5.2,
           "wins": 50
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-27T21:05:54.478Z",
+      "asOf": "2026-12-28T01:15:30.559Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 46
+          "score": 38
         },
         {
           "name": "RUS / NATO",
-          "score": 69
+          "score": 68
         },
         {
           "name": "ISR / IRN",
@@ -49,11 +49,11 @@
         },
         {
           "name": "IND / PAK",
-          "score": 82
+          "score": 78
         },
         {
           "name": "CHN / TWN",
-          "score": 83
+          "score": 75
         },
         {
           "name": "CHN / JPN",
@@ -61,11 +61,11 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 45
+          "score": 57
         },
         {
           "name": "USA / VEN",
-          "score": 73
+          "score": 76
         },
         {
           "name": "GRC / TUR",
@@ -73,11 +73,11 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 65
+          "score": 66
         },
         {
           "name": "USA / IRN",
-          "score": 85
+          "score": 79
         },
         {
           "name": "CHN / PHL",
@@ -86,9 +86,9 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-27T21:05:55.010Z",
+      "asOf": "2026-12-28T01:15:31.086Z",
       "headline": {
-        "score": 12,
+        "score": 8,
         "system": "Ηπειρωτική Ευρώπη",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -96,12 +96,12 @@
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 12,
+          "score": 8,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "5 mHz",
-              "s": 12
+              "v": "8 mHz",
+              "s": 8
             }
           ]
         },
@@ -111,7 +111,7 @@
           "components": [
             {
               "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "33%",
+              "v": "34.6%",
               "s": 0
             }
           ]
@@ -119,13 +119,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-27T21:05:57.779Z",
+      "asOf": "2026-12-28T01:15:30.716Z",
       "down": 1,
       "degraded": 2,
-      "ongoing": 62
+      "ongoing": 63
     },
     "science": {
-      "asOf": "2026-12-27T21:05:54.174Z",
+      "asOf": "2026-12-28T01:15:31.547Z",
       "count": 45,
       "items": [
         {
@@ -161,27 +161,47 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-27T21:05:55.492Z",
+      "asOf": "2026-12-28T01:15:31.839Z",
       "items": [
+        {
+          "title": "Russia-Ukraine Ceasefire Ends, Kyiv Gets Missile Alert",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0hadVRZU01HMFVRMUEtTW1qcU9fQzlndjFHNG9teHNqV2NkamhtMUxvMlRPckpKWUo3dzhFYkctZDIxenR0bDJHZWlFS0pKV3l0VGlVampRZlJ1RUJocm8wcXRPMWZPQTVzdjlnZUdKeGRBcmpZczN1QXF2Q0xMNkpFWG1lUlViM2tVWWxzUGE0QUJ1U0JNb1hrc0RROEFKYUE?oc=5",
+          "publishedAt": "2026-12-27T23:15:00.000Z"
+        },
+        {
+          "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa3pPdlk0TDJBNVlKZElSTXdlYVZ4NWdQVzZvT2VXVEFnTkk3Rld1ZjNhWDZzSE5EbWQ1Q3F0VXYxbU9QNzFESVZVSmc0SDVXVU1qaWl3ejBtUVJ1QWpsRlI4X2RncDV6eU52LUt4dzlwQVlfM2FiblVKcjRIM3hjcUdVbDVCWnI4OHI4WThFMDBoS0xxenNLSWRMczhMZTZjYVZIM18tVDlwMTFXYVpZelBVWWhhSm5mNXlxeDJOT2l4ZEhPRlFQNGFnNG5BOU1JQWVOUXV0Yw?oc=5",
+          "publishedAt": "2026-12-27T21:11:34.000Z"
+        },
+        {
+          "title": "Russian drone strikes on Ukraine's Kyiv kill one, four dead in other regions",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+          "publishedAt": "2026-12-27T21:11:15.000Z"
+        },
+        {
+          "title": "Russian attacks kill at least 13 across Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
+          "publishedAt": "2026-12-27T20:03:40.000Z"
+        },
+        {
+          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
+          "publishedAt": "2026-12-27T18:08:33.000Z"
+        },
         {
           "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDFPN1g1QnpmNHhKUlNaRE8xZ0NDUXpjZ2F3T1dkWlBXVllFZ1BkNlBsUmNwdFJ4Z29tSU5keU1XemNCV1J0VXdlRUpjTHBmT0JHVGQ2V1dSQkdOdVVYdHBPcDUwbGQyVXZ5Q0V0TWtMOEJPTVQ2WDIwTFl0RFJVTWM5dkd0dw?oc=5",
           "publishedAt": "2026-12-27T18:07:14.000Z"
         },
         {
-          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
-          "publishedAt": "2026-12-27T17:43:30.000Z"
+          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5",
+          "publishedAt": "2026-12-27T17:06:55.000Z"
         },
         {
           "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
           "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
           "publishedAt": "2026-12-27T17:00:00.000Z"
-        },
-        {
-          "title": "Russian attacks kill at least 13 across Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-          "publishedAt": "2026-12-27T16:30:35.000Z"
         },
         {
           "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
@@ -192,43 +212,19 @@
           "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5",
           "publishedAt": "2026-12-27T15:35:44.000Z"
-        },
-        {
-          "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
-          "publishedAt": "2026-12-27T15:05:16.000Z"
-        },
-        {
-          "title": "EA on LBC News: Ukraine — Russia Resumes Killing After Christmas Ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1hUVU8xTXhBTHFtcHp0SmZPamZhWXVMcUc5al9zd2ZuYmJ2ZWFyOU0wZmZWd3YydFJ6ckFQVkNuR051XzZzWWtUczU1c2xoMVdXWlBlZTJScGhvdThyb2xJNG9keUNSd21CbzJzWlo4eklCRkFYNEJxUmdESGZDOUFkd2JwZ1BWbWVkXzlYTTAyak0?oc=5",
-          "publishedAt": "2026-12-27T12:47:43.000Z"
-        },
-        {
-          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-          "publishedAt": "2026-12-27T12:44:01.000Z"
-        },
-        {
-          "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcEhDOVB4RHNUZUQyQmRVZUZHRXplZWFBUDJnc25IZUMxeXExb1Y2aExZTWY4Ti1zSTFqRWxEdGZYRVpkOElvTkpJT0ZZeTNpTDNFTHlocjc5TGsxWmowaU1ZaVNyRG9RUURuZm4yLXNhREE5SVdOTjZ0VjM0MWpzZjl1VGFUVE5RNHcweURCa3Y0bkZLeUpnX3RkVzd1SDB4NDJlay1EQ1g1ZFE?oc=5",
-          "publishedAt": "2026-12-27T12:40:30.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-27T21:05:55.945897+00:00",
-      "date": "2026-12-27",
+      "asOf": "2026-12-28T01:15:32.076956+00:00",
+      "date": "2026-12-28",
       "entries": [
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {
@@ -236,7 +232,7 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
+          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

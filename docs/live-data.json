@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-28T19:28:14.647585+00:00",
+  "generatedAt": "2026-12-29T02:37:38.992721+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-28T19:28:14.255Z",
+      "asOf": "2026-12-29T02:37:38.896Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 32.4,
-          "wins": 62.1
+          "champion": 32.3,
+          "wins": 62
         },
         {
           "name": "Boston Celtics",
-          "champion": 24.2,
+          "champion": 23.6,
           "wins": 58.2
         },
         {
           "name": "Houston Rockets",
-          "champion": 9,
-          "wins": 54.8
+          "champion": 9.5,
+          "wins": 54.9
         },
         {
           "name": "Los Angeles Lakers",
           "champion": 6,
-          "wins": 54.2
+          "wins": 54
         },
         {
           "name": "Miami Heat",
-          "champion": 4.4,
-          "wins": 49.1
+          "champion": 4.5,
+          "wins": 49.2
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-28T19:28:11.116Z",
+      "asOf": "2026-12-29T02:37:36.188Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 51
+          "score": 58
         },
         {
           "name": "RUS / NATO",
-          "score": 64
+          "score": 69
         },
         {
           "name": "ISR / IRN",
-          "score": 85
+          "score": 81
         },
         {
           "name": "IND / PAK",
-          "score": 76
+          "score": 65
         },
         {
           "name": "CHN / TWN",
-          "score": 70
+          "score": 65
         },
         {
           "name": "CHN / JPN",
-          "score": 52
+          "score": 47
         },
         {
           "name": "KOR / PRK",
@@ -65,108 +65,122 @@
         },
         {
           "name": "USA / VEN",
-          "score": 98
+          "score": 95
         },
         {
           "name": "GRC / TUR",
-          "score": 63
+          "score": 62
         },
         {
           "name": "RUS / UKR",
-          "score": 69
+          "score": 66
         },
         {
           "name": "USA / IRN",
-          "score": 73
+          "score": 80
         },
         {
           "name": "CHN / PHL",
-          "score": 42
+          "score": 41
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-28T19:28:14.603Z",
+      "asOf": "2026-12-29T02:37:36.318Z",
       "headline": {
-        "score": 11,
-        "system": "Διαστημικός καιρός",
+        "score": 5,
+        "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
       },
       "systems": [
         {
           "name": "Ηπειρωτική Ευρώπη",
-          "score": 10,
+          "score": 4,
           "components": [
             {
               "k": "Απόκλιση συχνότητας",
-              "v": "-3 mHz",
-              "s": 10
-            }
-          ]
-        },
-        {
-          "name": "Ελλάδα",
-          "score": 0,
-          "components": [
-            {
-              "k": "Ηλιακά + αιολικά (inverter-based)",
-              "v": "34.6%",
-              "s": 0
+              "v": "4 mHz",
+              "s": 4
             }
           ]
         }
       ]
     },
     "outages": {
-      "asOf": "2026-12-28T19:28:11.075Z",
+      "asOf": "2026-12-29T02:37:36.265Z",
       "down": 1,
       "degraded": 2,
       "ongoing": 62
     },
     "science": {
-      "asOf": "2026-12-28T19:28:10.702Z",
+      "asOf": "2026-12-29T02:37:36.840Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.41452v1",
-          "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
-          "url": "https://arxiv.org/abs/2612.41452v1",
-          "published": "2026-12-24T18:59:52.000Z"
+          "id": "arxiv:2612.41981v1",
+          "title": "Periodic orbits and their gravitational waveforms in a Kerr--MOG black hole",
+          "url": "https://arxiv.org/abs/2612.41981v1",
+          "published": "2026-12-25T09:19:21.000Z"
         },
         {
-          "id": "arxiv:2612.41451v1",
-          "title": "Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction",
-          "url": "https://arxiv.org/abs/2612.41451v1",
-          "published": "2026-12-24T18:59:43.000Z"
+          "id": "arxiv:2612.41979v1",
+          "title": "Towards Reliable Bosonic Quantum Error Correction: A Theory of Code Reliability",
+          "url": "https://arxiv.org/abs/2612.41979v1",
+          "published": "2026-12-25T09:14:28.000Z"
         },
         {
-          "id": "arxiv:2612.41438v1",
-          "title": "Quantum optics with native excitations of a quantum magnet",
-          "url": "https://arxiv.org/abs/2612.41438v1",
-          "published": "2026-12-24T18:58:18.000Z"
+          "id": "arxiv:2612.41974v1",
+          "title": "Nontrivial QCD Phases in the Early Universe with a Primordial Magnetic Field",
+          "url": "https://arxiv.org/abs/2612.41974v1",
+          "published": "2026-12-25T09:08:00.000Z"
         },
         {
-          "id": "arxiv:2612.41427v1",
-          "title": "Eikonals, Saddles and Observables",
-          "url": "https://arxiv.org/abs/2612.41427v1",
-          "published": "2026-12-24T18:55:15.000Z"
+          "id": "arxiv:2612.41968v1",
+          "title": "A Global Spin Threshold for the Collisional Penrose Process in Kerr Spacetime",
+          "url": "https://arxiv.org/abs/2612.41968v1",
+          "published": "2026-12-25T09:02:59.000Z"
         },
         {
-          "id": "arxiv:2612.41425v1",
-          "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
-          "url": "https://arxiv.org/abs/2612.41425v1",
-          "published": "2026-12-24T18:54:45.000Z"
+          "id": "arxiv:2612.41964v1",
+          "title": "Multicopy Activation of Device-Independent Key Rates by Local Parity Wiring",
+          "url": "https://arxiv.org/abs/2612.41964v1",
+          "published": "2026-12-25T08:57:49.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-28T19:28:12.201Z",
+      "asOf": "2026-12-29T02:37:37.611Z",
       "items": [
         {
+          "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+          "publishedAt": "2026-12-29T00:07:00.000Z"
+        },
+        {
+          "title": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
+          "publishedAt": "2026-12-28T20:01:25.000Z"
+        },
+        {
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-28T19:26:00.000Z"
+        },
+        {
+          "title": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5",
+          "publishedAt": "2026-12-28T19:21:40.000Z"
+        },
+        {
+          "title": "Putin admits missile in Finnish airspace was Russian",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTRVOUhYZ1RjSzd5WUhEOHM4NGt6bE9PY3VJRjdibGk5SF8yOGFHNnhyanBoTDFKYUV6c3F0OXlEemZlTFhURGlLUmpnelJEUGpaelFvdkRqQ0cxbGkwc0MyWURqNHRIaWIxTnNtT0thLTI1V2w1QWR3WUYyMUQzUEVMMlBuUDZQQU5Ia0xhRnpOdEZROHRzSnd3VQ?oc=5",
+          "publishedAt": "2026-12-28T18:53:00.000Z"
+        },
+        {
           "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGFsVm82MjBvaThrQzhfYjloSThFbWg2blJXd0ZpOHlXRUkzUDdiT2owdi1rMDBPcUloQXk4YjBRR2JvU3JlZjNuR2ZRTnBoX2xZcVFlbWdfYXRIRkVsSHZlZEtMRkgtMkZHQVBHcjNCSWdVWVNYdTIxc0RsLWpON18zZUVXVzVLeng0ZjFGYkFjNUY1YUxnX0hmVlBFMlNZdE9RbXk5dldSWGhuTmx5LXhRR1hKWjFr0gG-AUFVX3lxTE1FMmtXVFlVclpVTEFKeVlQYVdrbzl1cFhQQU41OTl1bUg1UV9nYnJ1VXRSMm5zNE5DdmppVVVjYmxJV1A4V1NLY3VpMnpkeVlDX3lNY285cGgycUJ2WDNkTURDeHFZdl9qa1ZoWi1jYVEyNkZjbUVlbHdfbmp4b3pIekhNRDZnQTFOWHZSUk9sVG41c01qRnZmRjdzTjhwLVRDNUZwZWt1d2hQQWpzXzZtWWo3TTBKNjREMFRTTHc?oc=5",
-          "publishedAt": "2026-12-28T18:26:55.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "publishedAt": "2026-12-28T18:15:48.000Z"
         },
         {
           "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
@@ -179,60 +193,35 @@
           "publishedAt": "2026-12-28T17:11:21.000Z"
         },
         {
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-          "publishedAt": "2026-12-28T16:03:00.000Z"
+          "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFROOWZ0VE1sa2dBMnRDM1JWMTFZaHpON2RzbDYzZDRBaFQydGJ2QXNuREx0eEtsSGZtVkw0R0ZOdXZBaDFLS0dyYjI2Z2JOTjR2SmZEQjJCMmd5V1Z6QThRejRPWFlvajBrWjZYSlliX1lhODJCMkxmeFJlN25XR3BBSnBORW9KcFVwc3I4Y3MtU1lfdHpXT0diMTFOcU9oOEZnU09BQl9xOXlpcFNiazl0Nkw0NXVoSUNkUzFhSkZnU2FrYTZmVU93?oc=5",
+          "publishedAt": "2026-12-28T17:07:01.000Z"
         },
         {
-          "title": "Russian strikes on Ukraine kill at least four and trigger blackout",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckIybkRUcFN3VjV2T1JiYmpGVDZYc196QmlieEpQSkVwbUNsR2MtU0ZVZVVZR0szRUJKcXlGbFhGUV8tY0xTcUdCSDNTUjVUWjFWWW8zY0NBQ3JjMVlYMXVFeVBuTlRJQl9Fb1RYQ01JODZoNUdlZjhOcURrejc0ZlZiZHlnRkZ5NkFtRmZ3QlQ0QlQ5czk4TlA4cENlb3NmTzNsSDBYaUo3MGhnZDRIZTRWT25ETHNKbENxUw?oc=5",
-          "publishedAt": "2026-12-28T14:56:56.000Z"
-        },
-        {
-          "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-          "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-          "publishedAt": "2026-12-28T14:25:55.000Z"
-        },
-        {
-          "title": "Lavrov: Russia will not accept lasting ceasefire in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXhVX28xV2RlNnJsZGRNY2JkSUlUNUVMaUdEbG9qSUQ4NTFIU21zdE9uX0JoNmR6Uk5nYmpTdGVGMEpYOW5MdkNDUDBFNkVfTHNMaUl1eHJsMTQwZXVkTERhejloNlgwME1hQnFwcC1vRW9FVWtOVXZkaFNLbkFvS2dsSjZjSWR4RjJ4emhoZVk4Y2dKNFlkRg?oc=5",
-          "publishedAt": "2026-12-28T14:01:01.000Z"
-        },
-        {
-          "title": "Russia denounces US strike on Cuba as 'act of unprovoked aggression'",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
-          "publishedAt": "2026-12-28T13:47:51.000Z"
-        },
-        {
-          "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIRDFFRjA2TE5VUXVEaXVER0Rxc3hKcnQ5UWh4ZXNSSW5zWG9VZ2N5LTM4ZWN4enE3OUVaWXdWUERjdGVNNlUyMWx1cEo0UHpKZEhWTkFoRVRqZEpzb3I1RGRXdmw5dlFFMlNKTGVqTGZITklkSVFBa0djZGlGbk5TNzl0eGV4akpHcVNweTYwOXdyNVF4VE5uQXFsdG94aS13Ug?oc=5",
-          "publishedAt": "2026-12-28T13:31:22.000Z"
-        },
-        {
-          "title": "Russia's Rosatom begins start-up of Turkey's Akkuyu nuclear plant",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmdKRk51RWI4NmRHbWxlMDB3X2VsazB0cU5tUXdHYVdzcnNKWnM2dml3NHZkWG9PRzJ3WnY3cm5DOU8yVXRReXY2WXBFSDEydExZNVFSYVJ1dDZhTnJtYjF4TGVlRG9Zc3Bkb0pUWTQ2VENrZnRMN05RRi1HVG52TkZ2TDRfSUFZbGVZU0tReV9jb1c3U2IwRVR4M1FrOHNhNnJfSS1QenFmd19iTmFZS2dn?oc=5",
-          "publishedAt": "2026-12-28T10:55:43.000Z"
+          "title": "Russia preparing massive strike on Ukraine within 48 hours, Kyiv says",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUV4Y2ZpTmRuUGFXR0VYMUVJNk9lbm1NWFVQWFhycGZWTGJndnRTYnJqdi1XZjd6WDRPeTk5VE1JVVJmQU9WRE5KbFRUVmh6QWJxakdrT2NPXzZOTFFfQno0eW9qMWlhY2VpXzZrNldKTVdISVE2UlA2eE9CMW9wT3F1WGJSeG8?oc=5",
+          "publishedAt": "2026-12-28T16:59:00.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-28T19:28:12.315442+00:00",
-      "date": "2026-12-28",
+      "asOf": "2026-12-29T02:37:37.643219+00:00",
+      "date": "2026-12-29",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
+        {
+          "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Ιπποκράτειο – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
           "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-12-29T10:05:09.882929+00:00",
+  "generatedAt": "2026-12-29T18:06:34.846903+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-29T10:05:01.821Z",
+      "asOf": "2026-12-29T18:06:27.415Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 33.3,
-          "wins": 62.1
+          "champion": 33.2,
+          "wins": 62
         },
         {
           "name": "Boston Celtics",
-          "champion": 23.5,
-          "wins": 58.5
+          "champion": 24.7,
+          "wins": 58.8
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.7,
+          "champion": 8.7,
           "wins": 54.9
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6,
+          "champion": 6.1,
           "wins": 53.9
         },
         {
           "name": "Miami Heat",
-          "champion": 4.4,
-          "wins": 49.1
+          "champion": 4.1,
+          "wins": 49.2
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-29T10:04:59.821Z",
+      "asOf": "2026-12-29T18:06:24.784Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 56
+          "score": 60
         },
         {
           "name": "RUS / NATO",
-          "score": 73
+          "score": 82
         },
         {
           "name": "ISR / IRN",
-          "score": 85
+          "score": null
         },
         {
           "name": "IND / PAK",
-          "score": 69
+          "score": null
         },
         {
           "name": "CHN / TWN",
-          "score": 71
+          "score": null
         },
         {
           "name": "CHN / JPN",
-          "score": 53
+          "score": null
         },
         {
           "name": "KOR / PRK",
-          "score": 71
+          "score": 83
         },
         {
           "name": "USA / VEN",
-          "score": 95
+          "score": 94
         },
         {
           "name": "GRC / TUR",
-          "score": 67
+          "score": 71
         },
         {
           "name": "RUS / UKR",
-          "score": 67
+          "score": 78
         },
         {
           "name": "USA / IRN",
-          "score": 80
+          "score": 72
         },
         {
           "name": "CHN / PHL",
-          "score": 49
+          "score": null
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-29T10:05:09.845Z",
+      "asOf": "2026-12-29T18:06:34.807Z",
       "headline": {
-        "score": 14,
+        "score": 6,
         "system": "Μεγάλη Βρετανία",
         "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
         "tone": "calm"
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-29T10:04:59.726Z",
+      "asOf": "2026-12-29T18:06:24.882Z",
       "down": 1,
-      "degraded": 2,
+      "degraded": 3,
       "ongoing": 62
     },
     "science": {
-      "asOf": "2026-12-29T10:04:59.511Z",
+      "asOf": "2026-12-29T18:06:24.711Z",
       "count": 45,
       "items": [
         {
@@ -144,62 +144,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-29T10:05:01.075Z",
+      "asOf": "2026-12-29T18:06:26.134Z",
       "items": [
+        {
+          "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "publishedAt": "2026-12-29T17:49:07.000Z"
+        },
+        {
+          "title": "Russia and Ukraine to swap POWs as Kyiv warns of missile strike before ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUh1ZDRIZEVHWlVLU0FJRXBRVmhoWklPbEJfbFh4RVptN2FUdEdfSTJHWWp0blBadkY4R1JFOXoyQVBCMFpiQVVoS293amZ1ZE1sZzBnbDFUSWZabk5GaVN1NzRXVS11WDN6RkxwUlJldzBZeWNRSVYzNGpGeGhadVhkdE5Ob1g4MmVkZFRrMHlxMUZvSUhiN1ZFdEFHSDRuYVFreUZtT04tSnp5V3BYa2ZTOFRLYXlJLUZHeUp2NS1GUVdLZHBsTWJnMDNzZl9CVzNIatIB1AFBVV95cUxPMUdXR2hqUXE1cTk2N0d1aGtwU0gxYUltWWpnVzVrb3pESktxV282dUdEQ0dMSncteVFQV3h0VEo5UG5iV1JKQ0l5M0JGWHJZZEtvOUVpN2J0VHh2Mk4xRGx3TWJISHRBdmJOaDM2dVp6SUdxSWRCa0xIZmliY0VLc3hVa2sxeUhpRXg0di1aRWFvM0lvTFE4VlFGaUdWQmt0bnpnZFZyQkJWc3ctUG9EWXhCWDFsRml0c2R4ejM0TF83MzhjSUIwUHo5ZkRiY1lmNEJtMQ?oc=5",
+          "publishedAt": "2026-12-29T16:51:25.000Z"
+        },
+        {
+          "title": "Russian attack on Ukraine kills three people",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+          "publishedAt": "2026-12-29T16:44:59.000Z"
+        },
+        {
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T16:44:33.000Z"
+        },
+        {
+          "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn?oc=5",
+          "publishedAt": "2026-12-29T16:28:47.000Z"
+        },
+        {
+          "title": "Finland boosts air defences after shooting down Russian missile",
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "publishedAt": "2026-12-29T15:53:32.000Z"
+        },
+        {
+          "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+          "publishedAt": "2026-12-29T15:53:00.000Z"
+        },
         {
           "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
           "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-29T09:13:04.000Z"
+          "publishedAt": "2026-12-29T13:52:30.000Z"
         },
         {
-          "title": "Russian strikes kill three in Ukraine's northeast, authorities say",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTmdnQ2JXSzV0cVhEMjd0azZ2T1BjZENVT0E4N2V4UTNvUkItbTVCYjFlWGlvS2tEb0ZSQnRUSjhubjVDckZFdWptaVBIWGRRZjJWRnp3MG5sWVFhbzhtTG9yVjRDQmQyTEhxM2RRZHZpWWtQZkREUUZta2VIeHJjZU9QdFI0LWxGSnJUUkJ2T1NEUTZtMGk3QXNBdXBCZFdfSWJLSWRYTFN4M2hldVZaUU1CRWhCaENETlRCaklydE4wR2s?oc=5",
-          "publishedAt": "2026-12-29T06:35:16.000Z"
+          "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+          "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+          "publishedAt": "2026-12-29T13:11:16.000Z"
         },
         {
-          "title": "Ukraine on track to connect most renewable energy in almost five years",
-          "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-          "publishedAt": "2026-12-29T06:00:42.000Z"
-        },
-        {
-          "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-          "publishedAt": "2026-12-29T05:19:52.000Z"
-        },
-        {
-          "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
-          "publishedAt": "2026-12-29T00:07:00.000Z"
-        },
-        {
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T20:03:17.000Z"
-        },
-        {
-          "title": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
-          "publishedAt": "2026-12-28T20:01:25.000Z"
-        },
-        {
-          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-28T19:26:00.000Z"
-        },
-        {
-          "title": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5",
-          "publishedAt": "2026-12-28T19:21:40.000Z"
-        },
-        {
-          "title": "Putin admits missile in Finnish airspace was Russian",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTRVOUhYZ1RjSzd5WUhEOHM4NGt6bE9PY3VJRjdibGk5SF8yOGFHNnhyanBoTDFKYUV6c3F0OXlEemZlTFhURGlLUmpnelJEUGpaelFvdkRqQ0cxbGkwc0MyWURqNHRIaWIxTnNtT0thLTI1V2w1QWR3WUYyMUQzUEVMMlBuUDZQQU5Ia0xhRnpOdEZROHRzSnd3VQ?oc=5",
-          "publishedAt": "2026-12-28T18:53:00.000Z"
+          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5",
+          "publishedAt": "2026-12-29T13:04:20.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-29T10:05:01.347796+00:00",
+      "asOf": "2026-12-29T18:06:26.556195+00:00",
       "date": "2026-12-29",
       "entries": [
         {

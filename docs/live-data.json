@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-30T11:21:50.395391+00:00",
+  "generatedAt": "2026-12-30T18:44:57.309269+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-30T11:21:50.378Z",
+      "asOf": "2026-12-30T18:44:57.290Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 33.2,
+          "champion": 33.7,
           "wins": 62.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 24.4,
-          "wins": 58.5
+          "champion": 24.1,
+          "wins": 58.6
         },
         {
           "name": "Houston Rockets",
-          "champion": 7.1,
+          "champion": 7.6,
           "wins": 53.7
         },
         {
           "name": "Los Angeles Lakers",
           "champion": 6.8,
-          "wins": 54.8
+          "wins": 55
         },
         {
           "name": "Miami Heat",
-          "champion": 4.1,
+          "champion": 4.2,
           "wins": 48.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-30T11:21:47.975Z",
+      "asOf": "2026-12-30T18:44:54.350Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 56
+          "score": 58
         },
         {
           "name": "RUS / NATO",
-          "score": 83
+          "score": 82
         },
         {
           "name": "ISR / IRN",
-          "score": 76
+          "score": null
         },
         {
           "name": "IND / PAK",
-          "score": 59
+          "score": 58
         },
         {
           "name": "CHN / TWN",
@@ -57,15 +57,15 @@
         },
         {
           "name": "CHN / JPN",
-          "score": 59
+          "score": 56
         },
         {
           "name": "KOR / PRK",
-          "score": 54
+          "score": 50
         },
         {
           "name": "USA / VEN",
-          "score": 92
+          "score": 89
         },
         {
           "name": "GRC / TUR",
@@ -73,11 +73,11 @@
         },
         {
           "name": "RUS / UKR",
-          "score": 61
+          "score": 46
         },
         {
           "name": "USA / IRN",
-          "score": 79
+          "score": 84
         },
         {
           "name": "CHN / PHL",
@@ -86,12 +86,12 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-30T11:21:47.985Z",
+      "asOf": "2026-12-30T18:44:54.450Z",
       "headline": {
-        "score": 6,
-        "system": "Μεγάλη Βρετανία",
-        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
-        "tone": "calm"
+        "score": 33,
+        "system": "Διαστημικός καιρός",
+        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
+        "tone": "watch"
       },
       "systems": [
         {
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-30T11:21:48.030Z",
+      "asOf": "2026-12-30T18:44:54.373Z",
       "down": 1,
-      "degraded": 3,
-      "ongoing": 63
+      "degraded": 1,
+      "ongoing": 62
     },
     "science": {
-      "asOf": "2026-12-30T11:21:47.773Z",
+      "asOf": "2026-12-30T18:44:54.104Z",
       "count": 45,
       "items": [
         {
@@ -144,62 +144,62 @@
       ]
     },
     "pax": {
-      "asOf": "2026-12-30T11:21:49.075Z",
+      "asOf": "2026-12-30T18:44:55.358Z",
       "items": [
         {
-          "title": "Russia fired over 50 missiles at Ukraine ahead of New Year truce",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQak5lVG9tcldDSG5FSFQ3bEx2QTNTX2FzSkZPaWZWMThCYkpWMjdfNVVlZXFySE5maS0xYkJwSVcwcGdKTkd6SmhkMW5MNXM1REVud01KM0NfM2VZaHY5dkNqS08zOUxYYjFKSkkyZ05lcWRkZ2ZBVXVxMlFLQWU3OW5zWWpmbHJUTWhPUnpHckNsVDMwWE9YN0pqYlltTHpueS00Z2NYc2lndWxKeTVxZkVIOHVCVHhs?oc=5",
-          "publishedAt": "2026-12-30T10:33:08.000Z"
+          "title": "Ukrainians hope for respite ahead of new year ceasefire",
+          "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T18:33:47.000Z"
         },
         {
-          "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SaklhQ0tVVFZ5c0hvaTY2dkxjODNvRGo2LUFfX3V4MklobnFQNlpXSGFsMnNCM2J0T2VFQTBBZl9BSVJNT1gyQU04VHNFMEFyZEtHbHg1cF9WRjZWRUR6ampVWEpKenhQdHhWR2VWXzE?oc=5",
-          "publishedAt": "2026-12-30T09:39:41.000Z"
+          "title": "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3pPT21nOGp5Ni1rLXp5SWE0WWwyQzhtU1FPcUxnSmg1OVNhUHR6XzI2eG9RcHUxSUNJVTdrckFsaHRmZ2lCekd6aW5NRDhZelBaZHlRS3BpVm1ZSnBEc1BDNmY0N3hXX3lVelc2NXlUZkJCS3FtV0tPZ201cWZoS0RodmRzclcxVlB1Qko0SXZvM0pyNTljRjR3?oc=5",
+          "publishedAt": "2026-12-30T18:11:15.000Z"
         },
         {
-          "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-          "publishedAt": "2026-12-30T09:22:36.000Z"
+          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+          "publishedAt": "2026-12-30T17:55:00.000Z"
         },
         {
-          "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-          "publishedAt": "2026-12-30T09:14:02.000Z"
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iTmh6M2w1eXFhR1ZjRHhfS0JmaUhWNWt5MGhuTmlvd3o2N3MtY0VFT2xJVjA5Y0UwMkVYLXE4cEVYdFE1RDJZRk8zWUxWTU1CODVoNUFlUXRuMGs?oc=5",
+          "publishedAt": "2026-12-30T17:46:28.000Z"
+        },
+        {
+          "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb09OX0h2Ul9SellDSEZTOVU0T2VCSmZYU2Q4NDhnaEl0b1ZlemN4OTVTYlgxb3U5REZCRHB4ZTJOQTB1MWVNT04yNlFHbkt1TzFEQm1ubVUxNWd6NkpuT3BMbTVxb01EdmNfYmlTdlhPSjcxR2JZSXZsbzdSSlJLa2Nn?oc=5",
+          "publishedAt": "2026-12-30T17:42:08.000Z"
+        },
+        {
+          "title": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+          "publishedAt": "2026-12-30T17:20:10.000Z"
+        },
+        {
+          "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
+          "publishedAt": "2026-12-30T17:11:43.000Z"
         },
         {
           "title": "Ukraine War, Day 1,770: Russia Attacks Civilians Just Before New Year’s Ceasefire",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0VHajFFTU1pTHpkTUl1TU9kRnRPY2IyM3BQQjdQYTl4NkJMQkp4d29McUJmLUpBamlRM1J5N1JXRFdSR0pOazJncHgwYm5oNU9NbWthRnRNMVpxX1Y5Qzk2RUwwZWVMeDRPdXQtbl9MSDB0SmJWWEFZWTN5SGVzMjdmMk52ZEx5?oc=5",
-          "publishedAt": "2026-12-30T09:13:09.000Z"
+          "publishedAt": "2026-12-30T17:11:19.000Z"
         },
         {
-          "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-          "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-30T09:01:00.000Z"
+          "title": "Russia Touts New Round of Peace Talks With Kyiv After Trump Call",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVdrUmFnS0lITWNESTRjLVhRcTRycjY3dUszUFplUnB3VlA3UG9xcUpJRmdTamdtZ0g5ajVIN0owTjNGYnZCcUVyeEgwTXFnMHNJZVZCdjBxN2xWTG5YZ1FxWVhWbm5NSklid25SaHhVZlA1cU1KYWFncm1FeWVsU0pZQkV0WGFuYWJHTXFOUjhfWlZjczRreWxTbEZKRFpvSjk3NjgzX3Fsd0VUS1gtbHh5UlNIUQ?oc=5",
+          "publishedAt": "2026-12-30T16:54:36.000Z"
         },
         {
-          "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-          "publishedAt": "2026-12-30T08:49:00.000Z"
-        },
-        {
-          "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-          "publishedAt": "2026-12-30T08:06:36.000Z"
-        },
-        {
-          "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjZLTE1TUWx0OV9OcjhqZzdMdkRVYk81T1pBZ1RiSEl4dnhueW1iVGlRMHRuSE9JLVpzbjNBa1kySFdTVFkzeHNWZ2JQU0FXUzZxWngwWjMwYjhidm0tcDNXN2V5LTl4R3RQOGVYZUFuaUUwMk10ZllWNkdheE5XR2h1a3JJaEYwZlJLaEo5MWJVX1JkUWVyUzR3?oc=5",
-          "publishedAt": "2026-12-30T07:26:21.000Z"
-        },
-        {
-          "title": "Moscow's lavish festive lights try to mask ongoing war with Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVhoeG1VQ3FxNHI1U3Q1Zmc5aWZ3TFZFWWN6NWwwTndvU2t1Z1Z3cExvYmRmUzlybnZUcFpSWmU1NTJtaUZFa1BFaG5mWGVsajNCSWZEdFpOU1B0VUg5T0FkTFhOaXJReVBBWEJFTmxUcXJmcURIbVZDUElsNlN0UDhNeW53YlNfLTBLOFVpRHBKdXBhN3FrV0lVcENCZl9YS004d3R5TThnaHNGMFpmMHR6SUJQNXFlTzh3RGpiLTk0bXVm?oc=5",
-          "publishedAt": "2026-12-30T06:59:58.000Z"
+          "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGU1R1k3RXJha1pfdnROc1RNUkkwME9QdjZvbWJzVUE4SUlEVFhTNWdtcTJUZWEzdENqTkMtWXlYRWQ1YnVHdHhTNXpHenprUVJHV01sQk1zcWl1ZVFrdHRpVG82MDV1b3JPQ0tLNWRSUTFDVjdkdUJpVFFKbWZIUU5KRlJ6RFhMYUQycFlNakl4dkJBX2c?oc=5",
+          "publishedAt": "2026-12-30T16:27:15.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-30T11:21:49.475980+00:00",
+      "asOf": "2026-12-30T18:44:55.599399+00:00",
       "date": "2026-12-30",
       "entries": [
         {

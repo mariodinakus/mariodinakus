@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-30T03:47:17.390591+00:00",
+  "generatedAt": "2026-12-30T11:21:50.395391+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-30T03:47:09.973Z",
+      "asOf": "2026-12-30T11:21:50.378Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 33.5,
+          "champion": 33.2,
           "wins": 62.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 24.5,
-          "wins": 58.6
+          "champion": 24.4,
+          "wins": 58.5
         },
         {
           "name": "Houston Rockets",
-          "champion": 9.1,
-          "wins": 54.6
+          "champion": 7.1,
+          "wins": 53.7
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 5.9,
-          "wins": 54.3
+          "champion": 6.8,
+          "wins": 54.8
         },
         {
           "name": "Miami Heat",
-          "champion": 4.3,
-          "wins": 49.2
+          "champion": 4.1,
+          "wins": 48.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-30T03:47:07.569Z",
+      "asOf": "2026-12-30T11:21:47.975Z",
       "pairs": [
         {
           "name": "USA / CHN",
@@ -41,7 +41,7 @@
         },
         {
           "name": "RUS / NATO",
-          "score": 84
+          "score": 83
         },
         {
           "name": "ISR / IRN",
@@ -49,11 +49,11 @@
         },
         {
           "name": "IND / PAK",
-          "score": 76
+          "score": 59
         },
         {
           "name": "CHN / TWN",
-          "score": 85
+          "score": 91
         },
         {
           "name": "CHN / JPN",
@@ -61,23 +61,23 @@
         },
         {
           "name": "KOR / PRK",
-          "score": 75
+          "score": 54
         },
         {
           "name": "USA / VEN",
-          "score": 91
+          "score": 92
         },
         {
           "name": "GRC / TUR",
-          "score": 85
+          "score": 63
         },
         {
           "name": "RUS / UKR",
-          "score": 75
+          "score": 61
         },
         {
           "name": "USA / IRN",
-          "score": 76
+          "score": 79
         },
         {
           "name": "CHN / PHL",
@@ -86,12 +86,12 @@
       ]
     },
     "power": {
-      "asOf": "2026-12-30T03:47:17.366Z",
+      "asOf": "2026-12-30T11:21:47.985Z",
       "headline": {
-        "score": 33,
-        "system": "Διαστημικός καιρός",
-        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
-        "tone": "watch"
+        "score": 6,
+        "system": "Μεγάλη Βρετανία",
+        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
+        "tone": "calm"
       },
       "systems": [
         {
@@ -102,104 +102,104 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-30T03:47:11.211Z",
+      "asOf": "2026-12-30T11:21:48.030Z",
       "down": 1,
       "degraded": 3,
-      "ongoing": 62
+      "ongoing": 63
     },
     "science": {
-      "asOf": "2026-12-30T03:47:07.508Z",
+      "asOf": "2026-12-30T11:21:47.773Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.46465v1",
-          "title": "A Numerical Framework for Computing Physical Yukawa Couplings in Heterotic Calabi-Yau Compactifications",
-          "url": "https://arxiv.org/abs/2612.46465v1",
-          "published": "2026-12-29T12:04:13.000Z"
+          "id": "arxiv:2612.47189v1",
+          "title": "Wall Crossing and Refined Kontsevich-Soibelman Operator",
+          "url": "https://arxiv.org/abs/2612.47189v1",
+          "published": "2026-12-29T18:59:51.000Z"
         },
         {
-          "id": "arxiv:2612.46463v1",
-          "title": "Prompt Engineering for Multi-Modal Recognition of TDE Candidates in the WFST Survey",
-          "url": "https://arxiv.org/abs/2612.46463v1",
-          "published": "2026-12-29T12:02:59.000Z"
+          "id": "arxiv:2612.47185v1",
+          "title": "Bound states and non-Hermitian skin effects on ordinary lattice defects",
+          "url": "https://arxiv.org/abs/2612.47185v1",
+          "published": "2026-12-29T18:59:33.000Z"
         },
         {
-          "id": "arxiv:2612.46461v1",
-          "title": "Tilted near-circular charged-particle orbits around a weakly magnetized Schwarzschild black hole",
-          "url": "https://arxiv.org/abs/2612.46461v1",
-          "published": "2026-12-29T12:01:31.000Z"
+          "id": "arxiv:2612.47183v1",
+          "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+          "url": "https://arxiv.org/abs/2612.47183v1",
+          "published": "2026-12-29T18:59:14.000Z"
         },
         {
-          "id": "arxiv:2612.46451v1",
-          "title": "Hamiltonian engineering on Rydberg atom arrays with sub-ensemble controls",
-          "url": "https://arxiv.org/abs/2612.46451v1",
-          "published": "2026-12-29T11:53:28.000Z"
+          "id": "arxiv:2612.47182v1",
+          "title": "New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes",
+          "url": "https://arxiv.org/abs/2612.47182v1",
+          "published": "2026-12-29T18:59:09.000Z"
         },
         {
-          "id": "arxiv:2612.46436v1",
-          "title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
-          "url": "https://arxiv.org/abs/2612.46436v1",
-          "published": "2026-12-29T11:39:41.000Z"
+          "id": "arxiv:2612.47181v1",
+          "title": "Higher-Spin Holography from $n$-gon Triangulation",
+          "url": "https://arxiv.org/abs/2612.47181v1",
+          "published": "2026-12-29T18:57:57.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-30T03:47:08.869Z",
+      "asOf": "2026-12-30T11:21:49.075Z",
       "items": [
         {
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-xml-mrss",
-          "publishedAt": "2026-12-30T03:36:00.000Z"
+          "title": "Russia fired over 50 missiles at Ukraine ahead of New Year truce",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQak5lVG9tcldDSG5FSFQ3bEx2QTNTX2FzSkZPaWZWMThCYkpWMjdfNVVlZXFySE5maS0xYkJwSVcwcGdKTkd6SmhkMW5MNXM1REVud01KM0NfM2VZaHY5dkNqS08zOUxYYjFKSkkyZ05lcWRkZ2ZBVXVxMlFLQWU3OW5zWWpmbHJUTWhPUnpHckNsVDMwWE9YN0pqYlltTHpueS00Z2NYc2lndWxKeTVxZkVIOHVCVHhs?oc=5",
+          "publishedAt": "2026-12-30T10:33:08.000Z"
         },
         {
-          "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
-          "publishedAt": "2026-12-30T02:00:00.000Z"
+          "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SaklhQ0tVVFZ5c0hvaTY2dkxjODNvRGo2LUFfX3V4MklobnFQNlpXSGFsMnNCM2J0T2VFQTBBZl9BSVJNT1gyQU04VHNFMEFyZEtHbHg1cF9WRjZWRUR6ampVWEpKenhQdHhWR2VWXzE?oc=5",
+          "publishedAt": "2026-12-30T09:39:41.000Z"
         },
         {
-          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T01:21:28.000Z"
+          "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+          "publishedAt": "2026-12-30T09:22:36.000Z"
         },
         {
-          "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
-          "publishedAt": "2026-12-30T01:16:00.000Z"
+          "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+          "publishedAt": "2026-12-30T09:14:02.000Z"
         },
         {
-          "title": "Lavrov: Russia will not accept lasting ceasefire in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXhVX28xV2RlNnJsZGRNY2JkSUlUNUVMaUdEbG9qSUQ4NTFIU21zdE9uX0JoNmR6Uk5nYmpTdGVGMEpYOW5MdkNDUDBFNkVfTHNMaUl1eHJsMTQwZXVkTERhejloNlgwME1hQnFwcC1vRW9FVWtOVXZkaFNLbkFvS2dsSjZjSWR4RjJ4emhoZVk4Y2dKNFlkRg?oc=5",
-          "publishedAt": "2026-12-30T00:56:00.000Z"
+          "title": "Ukraine War, Day 1,770: Russia Attacks Civilians Just Before New Year’s Ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0VHajFFTU1pTHpkTUl1TU9kRnRPY2IyM3BQQjdQYTl4NkJMQkp4d29McUJmLUpBamlRM1J5N1JXRFdSR0pOazJncHgwYm5oNU9NbWthRnRNMVpxX1Y5Qzk2RUwwZWVMeDRPdXQtbl9MSDB0SmJWWEFZWTN5SGVzMjdmMk52ZEx5?oc=5",
+          "publishedAt": "2026-12-30T09:13:09.000Z"
         },
         {
-          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWWtmRkM4d3lfazJlUjhEUzdvd1gxNEx5a0J6Nl8wLWxrQnhYd0ZrVXgzbUVPaWlwSWt5Um9WQlBtT2lEYnRnTFNjbDVsVUM3aUJRY2lGYjE1VU9SdmRLazhjWHdYazc1SzhoeUFlMGc4QUUwWGpaLVJOSnNueDY1N1Boamt5bzI0WE4zV3lKWnJ0NHBmZU43QzdmTjlQcE9DTVZmYUdyTWpJR20wdFNB0gG0AUFVX3lxTE1ORjl0SHhNeVpZTnN4R0QzSTU0V2RqTmNUcVJMNDhuZVBMRWM1OVN2XzdlN0NneDQtay1OQkpIM1J0VTlKaVRtX2dGamVOenFrcko2WmpIOFloUkR6aEJtSW5fUDRKcXBGMElFNjZrVW1xS0MyYzVOMGpiZVVhd1FlclYtTzlxeVROYjRwRVVBRGZ3U0Jjcmk4RUZpMHpuM19wakRNRGYtaTBjLXlwVk56VUltSg?oc=5",
-          "publishedAt": "2026-12-29T23:33:49.000Z"
+          "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+          "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-xml-mrss",
+          "publishedAt": "2026-12-30T09:01:00.000Z"
         },
         {
-          "title": "Zelenskiy says it is absurd for Russia to proclaim solidarity with Cuba while preparing Ukraine strikes",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1AwVTJNcmVIYm9TNm9ZX3ptX0MxdkdYZFMwVWl6UHA3Ny1wUUtUZk41dWNpS0Q5WlZ6T2dBUkVFNDFSVnZuRUczRnZlM3NkVEhoVG02MTNBbWg0X1BIemhRWjhHeW9FWUt5VUlXdHpGNXNwMUFlbXBpNW1nUTFTc1hfeV9NdXE3SkhwWEhWZU5mZHhkcWxuNFJIVUVZeUhycFNad25VM2RBdE5WNk5HZ29DbHdMenZNbFFMRjVNSnV0X1RGZ3c0THhKTQ?oc=5",
-          "publishedAt": "2026-12-29T21:44:28.000Z"
+          "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+          "publishedAt": "2026-12-30T08:49:00.000Z"
         },
         {
-          "title": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE?oc=5",
-          "publishedAt": "2026-12-29T21:34:10.000Z"
+          "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+          "publishedAt": "2026-12-30T08:06:36.000Z"
         },
         {
-          "title": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbHdQbnlmeWZyU2F5UnprTW9ENkZGcjRkbzUzMzFRd3BFZ1ZZaUtxZ212X195N3RsRGVvQ0dzMV96eEpFRFBia2s3VW1zUEJJajdBVTlkSUVVQlc3NkNENXplam12WHlRaUY0SVNRYy1jZDVfRXV6akNScjNrT0o0Z1ZvX1NxU2hlbkJVTGlEa1VfdjFrVWd5eWsxOXJTWHd5dkHSAacBQVVfeXFMUHBMcHNlcjB1NzZ4NUNMQTQ0RWtsajF1Y1NZc1RtM0xXOXE5LXFnQVpIZlNjWHdVYmdVMU9oeWhqRnRKN2NweVo3NTMyYTFCMHYzeHo5em5sbHdaMzNQbndmcElfckgxdU9IdjYzOWxPdHNMRld5X2RYNXZTMnVjaTkxSTB6QmRYV3E0MmM3a2VQQlRqUWRhbHJncThzUUtkSnNsQm1LY28?oc=5",
-          "publishedAt": "2026-12-29T21:25:48.000Z"
+          "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjZLTE1TUWx0OV9OcjhqZzdMdkRVYk81T1pBZ1RiSEl4dnhueW1iVGlRMHRuSE9JLVpzbjNBa1kySFdTVFkzeHNWZ2JQU0FXUzZxWngwWjMwYjhidm0tcDNXN2V5LTl4R3RQOGVYZUFuaUUwMk10ZllWNkdheE5XR2h1a3JJaEYwZlJLaEo5MWJVX1JkUWVyUzR3?oc=5",
+          "publishedAt": "2026-12-30T07:26:21.000Z"
         },
         {
-          "title": "Drone chief calls Ukraine's reliance on Starlink a 'warning'",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXR3dEdQbTlhSmpTSDVTOE1IT1ZuMmxYaFlFWnotSlNQUHhmTEoxMXpqcFFLZGRxWk1jaF9uaEVCY2FHRzVsbEpUMDA3Yml4N1l4YUJRaDhaYzlDOXRRX3VwMEd5dG5Ta3o2S0VtUzgxOXdJZ0JLZ3owYTVQS3ctVFhUM3FLZGNBVjF5a2UxalJtZXVxQTB2bk9HTHNjU1pWZC1laDlIMmpuNGpE?oc=5",
-          "publishedAt": "2026-12-29T21:17:15.000Z"
+          "title": "Moscow's lavish festive lights try to mask ongoing war with Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVhoeG1VQ3FxNHI1U3Q1Zmc5aWZ3TFZFWWN6NWwwTndvU2t1Z1Z3cExvYmRmUzlybnZUcFpSWmU1NTJtaUZFa1BFaG5mWGVsajNCSWZEdFpOU1B0VUg5T0FkTFhOaXJReVBBWEJFTmxUcXJmcURIbVZDUElsNlN0UDhNeW53YlNfLTBLOFVpRHBKdXBhN3FrV0lVcENCZl9YS004d3R5TThnaHNGMFpmMHR6SUJQNXFlTzh3RGpiLTk0bXVm?oc=5",
+          "publishedAt": "2026-12-30T06:59:58.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-30T03:47:08.927269+00:00",
+      "asOf": "2026-12-30T11:21:49.475980+00:00",
       "date": "2026-12-30",
       "entries": [
         {

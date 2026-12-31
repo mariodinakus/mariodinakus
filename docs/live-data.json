@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-31T00:09:59.873914+00:00",
+  "generatedAt": "2026-12-31T06:34:32.717883+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-31T00:09:52.099Z",
+      "asOf": "2026-12-31T06:34:25.072Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 33.6,
-          "wins": 62.6
+          "champion": 33.5,
+          "wins": 62.7
         },
         {
           "name": "Boston Celtics",
-          "champion": 23.9,
-          "wins": 58.6
+          "champion": 24,
+          "wins": 59
         },
         {
           "name": "Houston Rockets",
-          "champion": 7.9,
-          "wins": 53.4
+          "champion": 7,
+          "wins": 52.9
         },
         {
           "name": "Los Angeles Lakers",
           "champion": 6.6,
-          "wins": 55
+          "wins": 54.9
         },
         {
           "name": "Miami Heat",
-          "champion": 3.9,
+          "champion": 4.2,
           "wins": 48.5
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-31T00:09:49.531Z",
+      "asOf": "2026-12-31T06:34:22.821Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 75
+          "score": 64
         },
         {
           "name": "RUS / NATO",
-          "score": 78
+          "score": 76
         },
         {
           "name": "ISR / IRN",
-          "score": 73
+          "score": 81
         },
         {
           "name": "IND / PAK",
-          "score": 58
+          "score": 55
         },
         {
           "name": "CHN / TWN",
-          "score": 93
+          "score": 95
         },
         {
           "name": "CHN / JPN",
-          "score": 71
+          "score": 80
         },
         {
           "name": "KOR / PRK",
@@ -65,15 +65,15 @@
         },
         {
           "name": "USA / VEN",
-          "score": 81
+          "score": 85
         },
         {
           "name": "GRC / TUR",
-          "score": 63
+          "score": 67
         },
         {
           "name": "RUS / UKR",
-          "score": 42
+          "score": 43
         },
         {
           "name": "USA / IRN",
@@ -81,12 +81,12 @@
         },
         {
           "name": "CHN / PHL",
-          "score": 62
+          "score": 68
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-31T00:09:59.572Z",
+      "asOf": "2026-12-31T06:34:32.693Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -102,50 +102,80 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-31T00:09:49.573Z",
+      "asOf": "2026-12-31T06:34:22.734Z",
       "down": 1,
-      "degraded": 2,
-      "ongoing": 62
+      "degraded": 1,
+      "ongoing": 63
     },
     "science": {
-      "asOf": "2026-12-31T00:09:59.811Z",
-      "count": 34,
+      "asOf": "2026-12-31T06:34:22.512Z",
+      "count": 45,
       "items": [
         {
-          "id": "openalex:https://openalex.org/W7221099663",
-          "title": "Principles of the Quantum World: The Vaiśeṣika Categories as an Ontology for Quanta, Composition, and Persistence",
-          "url": "https://doi.org/10.66718/vsj.v28.i4.05",
-          "published": "2026-12-31T12:00:00.000Z"
+          "id": "arxiv:2612.49158v1",
+          "title": "Azimuthal Hanbury Brown--Twiss effect",
+          "url": "https://arxiv.org/abs/2612.49158v1",
+          "published": "2026-12-30T18:59:53.000Z"
         },
         {
-          "id": "openalex:https://openalex.org/W7253960431",
-          "title": "Dynamical Evolution of Bianchi Type-I Cosmological Models with a Varying Planck Constant in Entangled Relativity",
-          "url": "https://doi.org/10.26710/jafee.v12i4.4211",
-          "published": "2026-12-31T12:00:00.000Z"
+          "id": "arxiv:2612.49147v1",
+          "title": "The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes",
+          "url": "https://arxiv.org/abs/2612.49147v1",
+          "published": "2026-12-30T18:57:58.000Z"
         },
         {
-          "id": "openalex:https://openalex.org/W7255049936",
-          "title": "Physics Research Notebook: Holographic Substrate Mechanics",
-          "url": "https://doi.org/10.5281/zenodo.25773286",
-          "published": "2026-12-30T12:00:00.000Z"
+          "id": "arxiv:2612.49146v1",
+          "title": "Agentic exploration of topological quantum matter",
+          "url": "https://arxiv.org/abs/2612.49146v1",
+          "published": "2026-12-30T18:57:32.000Z"
         },
         {
-          "id": "openalex:https://openalex.org/W7255091520",
-          "title": "The Zero-Point Origin (ZPO), Dualitas Trium (DT) & Field Translating Harmonics (FTH) Unified Framework: A Complete Ontological, Mathematical, Harmonic, Physical, Cosmological, and Computational Candidate Theory of Everything (Version 2.0)",
-          "url": "https://doi.org/10.5281/zenodo.25765652",
-          "published": "2026-12-30T12:00:00.000Z"
+          "id": "arxiv:2612.49144v1",
+          "title": "Spacetime states, temporal entanglement and the Unruh effect",
+          "url": "https://arxiv.org/abs/2612.49144v1",
+          "published": "2026-12-30T18:57:16.000Z"
         },
         {
-          "id": "openalex:https://openalex.org/W7129245508",
-          "title": "Pulsar timing array in the past decade",
-          "url": "https://doi.org/10.1142/s0218271826420083",
-          "published": "2026-12-29T12:00:00.000Z"
+          "id": "arxiv:2612.49138v1",
+          "title": "UNICA: Bootstrapping Feynman Integrals from Differential Equations",
+          "url": "https://arxiv.org/abs/2612.49138v1",
+          "published": "2026-12-30T18:56:38.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-31T00:09:50.825Z",
+      "asOf": "2026-12-31T06:34:23.893Z",
       "items": [
+        {
+          "title": "Chinese engines are powering new wave of Russian drones, experts say",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+          "publishedAt": "2026-12-31T05:00:43.000Z"
+        },
+        {
+          "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHZaSDJmWTNSTXVPcWFXeUUyRHNCa2NyRC16aHFrOWJKN2o5ZkxBMzZ6ZUVqTW9tMzAtc0FGRW5MWUx5REhDcnFBc2dQUVBudGxsbGo4OFd5SEpZX1dXOTExMS1mM0JRVUl2bVFNZS1hVUx5YjJjVFY4REYwandLVXNzRW9SQ1JDSEN0Nnc1M1FfTVpMQ0pNWkVUUU5OQ0NqeVZidEtjX1NFU0Z1OG9UN2lYempzQdIBuwFBVV95cUxPbnoya2NKazFtdThvazhYcnotdnM5UVFVbkdTREc1RUgzQjBzQVc4RVcxR2Z1aHdoVEI5Y3hYSTFHYWJfZzVLLU9VVVV1UHl1RllIaktUNGc4UTRIVTUzSnNLSVFpclBEVTlkSEVpeFVUa0pMVkExTjJteW5XWjNwZUVJaVVqTUd3aFJ5ckRabVd1UVlnNmtBZ19YSFkyYUNxZnY0Y0E1WGxvOGRsMEIyX1NiY1Z3Ylo4NDdz?oc=5",
+          "publishedAt": "2026-12-31T02:44:11.000Z"
+        },
+        {
+          "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlJuUEhUX2RaTkpmbV83d0ZUNzJ3VFB1VmtRUm5WYWhJU1FQQVRaMENaRC1VZ19Lc3ZTaUVrZUVwNm9falZmQkk5bG9BOGtjR3BHcC1MTngxUklEeFhQMEJ1ODVxazJ2cDFBcERWU1c1eVlVOVhEV3pCTEUyQ0lTQVA3YjFaSVdfbWpJcmJhRmNEcmJyZ3lmX0lB?oc=5",
+          "publishedAt": "2026-12-31T01:26:00.000Z"
+        },
+        {
+          "title": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+          "publishedAt": "2026-12-31T00:22:10.000Z"
+        },
+        {
+          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnVmQi1PZ2F4WFNsa3JiclRQQTZJa2FVekZjeGVlS0dSaDFJWUpsRndSV2JqN1I4U0hLZ3E5ZlpIZzhYMFpVcjlHYmZGM3dWSmY5cnBDOW9BaFh5T3RnSDVYdkNQNUNkNkFDN0puclJMNzdrWmhoVExvckYzRlZIVml3YlMwaHRnQ3NMYXFvNjluZzZhM2pBTEVsZlNaS0VPWFZ2NFZzdWU1TVM1?oc=5",
+          "publishedAt": "2026-12-30T23:40:09.000Z"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, December 30, 2026",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUNBeXE2Uk1OcnhFT2gtdHF4MnpJcE1RbTctMXBnSUxpTldaNGpQcUZlN1dTSW5PUzIwNVRMeXNzZkZ6Y25QNXNnOFF3MVpBV0hFZGxWWTVIOS1kX0VwWGlUdGxPMGtJa1ZsLWNTX3NTTTJBUjFyY3lseXJfckhrTzA5aW5ydURzRjlRcUNqaUZGVzh4d0lJUmRxWk8ycU5yNFBVSWRfeUNsQnFC?oc=5",
+          "publishedAt": "2026-12-30T23:38:15.000Z"
+        },
         {
           "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
@@ -157,11 +187,6 @@
           "publishedAt": "2026-12-30T22:07:38.000Z"
         },
         {
-          "title": "Ukraine war: New Year ceasefire begins after POW swap",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUNudFROZk1fWldQNDFDa2Q0QlYzU2toQmc5Y1A0V0lWbWUzMTV1cUN6ZVJQdjgtSjJreThvTHFydDBlaUNFcmpQNGx6Y0Y1LWtsVlBmQkR6WW1lUjNBZzZXcC1qX1N4eUVqMWM4b1pkMlBTaWJUdVl5bFI5S2VHTS1GM1ZaaHlnS2x4NzUyeEpadw?oc=5",
-          "publishedAt": "2026-12-30T21:48:46.000Z"
-        },
-        {
           "title": "Russia and Ukraine begin 48-hour New Year ceasefire",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQVg3TEE2ZHhrdmdjaF9ja2hsMmE5UUNmSWR6YTFIbmF5RmsyYVV2VmFzeVdoNzZ5RmlYejdDTjFIcTBNemVkV1BpMmZTaDJKdWMyWjhLVHZkVXdWWW11dWs5ZEszMzFqRGVwNzFBenpzRlRYbUMtc28wa2NUTGstSFBVWW0yU3lKZGNKMFpXLVA2d0NuZTV5VUtYWG5NYnRVVzFhUnoyZW1VWUhiMW5ZRw?oc=5",
           "publishedAt": "2026-12-30T21:47:42.000Z"
@@ -170,36 +195,11 @@
           "title": "Russia, Ukraine hold ceasefire and prisoner exchange",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3NXN3hQdlFBOUNKRkJJNzZIXzB0aElraHhGc1JNNWxhZFJVaHJ3dFpremR0MGJiMjBzaHNiLWxHaWMyM1R4N29VTjFXUk5KVEZXdVZzZmtqS0lrejN1bVNJdUtnOU1iNm80QTh6NUo5Q1BjY2R1UWhndGV0Q2dUdTZaNEYyWWx1M1E?oc=5",
           "publishedAt": "2026-12-30T21:29:53.000Z"
-        },
-        {
-          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief truce begins",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFpkWEJzNGZjaGtvckJSTzZIOXdKNFI2YzlIclR4VGZYMnFWN2lnOG1fNGkxaG13d0NpSVRRYTQ1LXhQYVYzVHY0a3c1RW1KUllPazhoWDF3T2U5QXVvQWZLRXRIakNyTEVBWXVrQWloMkJ6R1BQYjlPV0xremR4ZF9LcWJlVVduX00tMDBOZC1Za2VQLUtWN3h1UDJScmxnQ2QzNFZfNi11cWJidWZqSU5udHlVMDlqYnNkRWE2TjJLY1d1X1hrT0RWRlQ0RXdf?oc=5",
-          "publishedAt": "2026-12-30T21:21:00.000Z"
-        },
-        {
-          "title": "New Year's ceasefire between Russia, Ukraine goes into effect",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMG5LWGJJbGZmZFlTNElSUW1kOXlKcm5pTGxSRkVPeFN2M0lMa3hKT3F3cjFZWndfVFJPWTdEUWdfUWdFUXk4bkZQR2Nvc1lrSW42bXdOSTAtdzVLT0xhVnVBUVNnQWxMMzdCMTNUdG1mSmoyUXItSVktc2R3S0NhbG1sdlkweUN5bXVlQjRCOGliT1h5cEl2TzBqcXBqOXZZMGVfUGxSQU9vQ0E?oc=5",
-          "publishedAt": "2026-12-30T21:18:10.000Z"
-        },
-        {
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-          "publishedAt": "2026-12-30T21:03:27.000Z"
-        },
-        {
-          "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-          "publishedAt": "2026-12-30T20:55:49.000Z"
-        },
-        {
-          "title": "New Ukraine peace talks possible in January, Kremlin says",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHQ0Tjg3N2FGdjFCTWhYbzNHTnF0WlNhLTgxWVhSMG9nOHNxM0Z4Z05MNi1PaUlzWnIybUJKMVlBTzFiazA2MUJFLTRGd19WSVpOMXRHZ1RlNVJZdlZrb2djSkhQLWhSQzhyTjRQdldTemtCTVdHQ2RaX2ZpbFZFWkd1WjAzdkJTZXpvNTZBOFhVSTFYamNYUWdyb2p5ZknSAaQBQVVfeXFMTjUtbktVSlREcnI1RXdGRGx6NGR2N2FHNFg3VnZYdmY1OWczTzRtSjR4X2oxTG4tcTdHSnFUYTYzMXVyR0I2cEVCQ25kRjJxVXlGV2ZfcVZOZ2hEY0V4Y25wdTlCa3RuR1VPSnJEb3RoQ1JDMWpVb3BkZ25RRF9ZVnBGZUdCTURBaXZPU0VuVUF3UTVWUmZDUzYwaWpUd1ZqM2g0THM?oc=5",
-          "publishedAt": "2026-12-30T20:34:10.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-31T00:09:50.838067+00:00",
+      "asOf": "2026-12-31T06:34:24.180960+00:00",
       "date": "2026-12-31",
       "entries": [
         {

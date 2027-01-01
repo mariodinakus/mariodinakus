@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-31T21:26:26.410007+00:00",
+  "generatedAt": "2027-01-01T02:13:03.893317+00:00",
   "data": {
     "nba": {
-      "asOf": "2026-12-31T21:26:18.459Z",
+      "asOf": "2027-01-01T02:12:56.706Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 34.4,
-          "wins": 63.2
+          "champion": 35.4,
+          "wins": 63.3
         },
         {
           "name": "Boston Celtics",
-          "champion": 24.9,
-          "wins": 59.1
+          "champion": 24.2,
+          "wins": 58.8
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.8,
-          "wins": 54.9
+          "champion": 6.2,
+          "wins": 55
         },
         {
           "name": "Houston Rockets",
-          "champion": 6.2,
+          "champion": 6,
           "wins": 52.8
         },
         {
           "name": "Miami Heat",
-          "champion": 4,
-          "wins": 48.6
+          "champion": 4.1,
+          "wins": 48.4
         }
       ]
     },
     "geo": {
-      "asOf": "2026-12-31T21:26:16.309Z",
+      "asOf": "2027-01-01T02:12:53.907Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 54
+          "score": 48
         },
         {
           "name": "RUS / NATO",
@@ -53,40 +53,40 @@
         },
         {
           "name": "CHN / TWN",
-          "score": 83
+          "score": 76
         },
         {
           "name": "CHN / JPN",
-          "score": 79
+          "score": 77
         },
         {
           "name": "KOR / PRK",
-          "score": 55
+          "score": 52
         },
         {
           "name": "USA / VEN",
-          "score": 79
+          "score": 78
         },
         {
           "name": "GRC / TUR",
-          "score": 42
+          "score": 36
         },
         {
           "name": "RUS / UKR",
-          "score": 49
+          "score": 47
         },
         {
           "name": "USA / IRN",
-          "score": 87
+          "score": 89
         },
         {
           "name": "CHN / PHL",
-          "score": 81
+          "score": 82
         }
       ]
     },
     "power": {
-      "asOf": "2026-12-31T21:26:26.402Z",
+      "asOf": "2027-01-01T02:13:03.886Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -102,64 +102,89 @@
       ]
     },
     "outages": {
-      "asOf": "2026-12-31T21:26:16.457Z",
+      "asOf": "2027-01-01T02:12:53.983Z",
       "down": 1,
-      "degraded": 3,
+      "degraded": 2,
       "ongoing": 60
     },
     "science": {
-      "asOf": "2026-12-31T21:26:16.112Z",
+      "asOf": "2027-01-01T02:12:53.753Z",
       "count": 45,
       "items": [
         {
-          "id": "arxiv:2612.49158v1",
-          "title": "Azimuthal Hanbury Brown--Twiss effect",
-          "url": "https://arxiv.org/abs/2612.49158v1",
-          "published": "2026-12-30T18:59:53.000Z"
+          "id": "arxiv:2612.49697v1",
+          "title": "The Schwarzian limit of the hyperbolic quantum rotor",
+          "url": "https://arxiv.org/abs/2612.49697v1",
+          "published": "2026-12-31T03:39:07.000Z"
         },
         {
-          "id": "arxiv:2612.49147v1",
-          "title": "The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes",
-          "url": "https://arxiv.org/abs/2612.49147v1",
-          "published": "2026-12-30T18:57:58.000Z"
+          "id": "arxiv:2612.49668v1",
+          "title": "Walecka meets Bethe--Weizsäcker: From infinity to nuclei and beyond",
+          "url": "https://arxiv.org/abs/2612.49668v1",
+          "published": "2026-12-31T03:17:44.000Z"
         },
         {
-          "id": "arxiv:2612.49146v1",
-          "title": "Agentic exploration of topological quantum matter",
-          "url": "https://arxiv.org/abs/2612.49146v1",
-          "published": "2026-12-30T18:57:32.000Z"
+          "id": "arxiv:2612.49666v1",
+          "title": "Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations",
+          "url": "https://arxiv.org/abs/2612.49666v1",
+          "published": "2026-12-31T03:16:46.000Z"
         },
         {
-          "id": "arxiv:2612.49144v1",
-          "title": "Spacetime states, temporal entanglement and the Unruh effect",
-          "url": "https://arxiv.org/abs/2612.49144v1",
-          "published": "2026-12-30T18:57:16.000Z"
+          "id": "arxiv:2612.49655v1",
+          "title": "The Landscape of Rational Conformal Field Theories II: Constructing VOAs",
+          "url": "https://arxiv.org/abs/2612.49655v1",
+          "published": "2026-12-31T03:05:03.000Z"
         },
         {
-          "id": "arxiv:2612.49138v1",
-          "title": "UNICA: Bootstrapping Feynman Integrals from Differential Equations",
-          "url": "https://arxiv.org/abs/2612.49138v1",
-          "published": "2026-12-30T18:56:38.000Z"
+          "id": "arxiv:2612.49653v1",
+          "title": "The Landscape of Rational Conformal Field Theories I: Bootstrapping Characters",
+          "url": "https://arxiv.org/abs/2612.49653v1",
+          "published": "2026-12-31T03:04:54.000Z"
         }
       ]
     },
     "pax": {
-      "asOf": "2026-12-31T21:26:17.261Z",
+      "asOf": "2027-01-01T02:12:54.985Z",
       "items": [
+        {
+          "title": "Ukraine and Russia swap prisoners during New Year’s ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM0swaGtLbHJPU0k0a2JWRVhDaUlHSmxidTZvODMwS3RxMUE2Y3VBb1FLODZaZk5valZtSG0zZjhxVzY0cUlQMjBUTUZXY2FjMjBHWVZJOURXQ0Ntc1pQbkJaNmRrekxnZHZjMEZmZjhiVWFGMDdoRjJyTFFEaWNmbW9DNnMyMEV5SzFDQnRDMEVRazlJNmdmd1JaNGk5WTF2V2JIUGdtQ2pqblBDRGZFclNpeUJ1TVhF?oc=5",
+          "publishedAt": "2027-01-01T00:22:55.000Z"
+        },
+        {
+          "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW8tQ2RUbzFwaXRWVUs1cTd0Wk5NOWpzSDNkYi1SMGgySXd4OHlRNUtaWFZKUktGLWNtTk1KcjlYUG5USUVrcnFzNW0wclgzX3hveERlLVFjcERPNGtvTnB5aUtXZ3preFhOaWQ4aTd4YkJzaFdyUFh6c0VVY3RMdE1MRmZvbWhweXQtT1NNQk5rZDdwVzFqbUhUZFlmWExYUE9KTkptbHFlWU5JYjNpdWR6eW9EeTA?oc=5",
+          "publishedAt": "2027-01-01T00:22:07.000Z"
+        },
+        {
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "publishedAt": "2026-12-31T22:45:18.000Z"
+        },
+        {
+          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0JTUU9hbTdLeG5uaTF3TjNMUFV6YWdLeWdkWWtTTDV0R0NlUS1IZ3BnZDJ1aUZyMHJodmxHemt4SFF6RlU2ZFhRWlY5RktPWkx4VEN3RkxDSnNoNUNvdW41Z1N4QUExaG5VamdxT0I5ejZRUG1kLUVLd21iR3ROdTRyejh3M3d5R2JDVlZrcnAwQVhydl9CRGJFZm1LeWFOSEY5T0Yyd29CM01rdGxKV9IBtgFBVV95cUxNRFVuc3hqR2xBbWRHSnhUZm1Ock82UGRldlYyczdqRzJDUU4yMnl6dDluQ0k4SVczY1hhWUxaUDc5UEw5UDhtaTUxVUpjNXhMekNjTDdUU0xhQWJiLXZVNFZzUUJGU1pZcmVXOFZ1S0NnSEhKMVkzYUMzVlY0WkNDQU5iOUM3ajBnN2UzZTFsSXA3cEloZ0dfcEpZMVR6cW10V2ZMRkNkZERKUVFnZUNncU04Y0p5Zw?oc=5",
+          "publishedAt": "2026-12-31T22:27:31.000Z"
+        },
+        {
+          "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOamEzRHJRQ05xcFRGOUNkc1BoQndBU2VjdlliSDBxS2FSdkZJbGFVMk5PNXF0YUxabzZTVnJNeWVhXzhtMUhYMTNLTFZfa1VvNzNQRGV6bElBSERFcl9aMTM2TG9TQ3VaXzZhVWNlS3NFdG1YS2p6QzlnSlN4anMtem5tWWJDV1p4ZFJWMFJGTFExVkNuTFdsbjdsTmR2NkZoZ2NHcW5MdlpVd2w2cWJ4ME1XS0t5eXAtYjh3blh1RVpSVXY1?oc=5",
+          "publishedAt": "2026-12-31T21:51:20.000Z"
+        },
         {
           "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
           "publishedAt": "2026-12-31T20:15:36.000Z"
         },
         {
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "title": "Russia-Ukraine war: New year ceasefire appears to hold",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
           "publishedAt": "2026-12-31T20:15:31.000Z"
         },
         {
-          "title": "Russia Violates New Year Ceasefire 3,940 Times in 21 Hours, Ukraine Reports",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWxTQUQ4SlZGQ3FHS1BYa3FSbWMtdHhnQko0SjNzRUdhblM4OVoxeFlXQ1h1Q1M4VnpoaExsMUlUZ3BuaWZmVUU3M2tkcklDV2ZZWlVKbk1BNzBDZS1HSGdZUGIybGlYb0lLWDREblFrSm00RTZRMlhDNzZxcFpoUnRRNEhFRGpyZjF5bXBiNlJuM3RvQW0zaXVabHB4U25Ha2lqNThzeHR2MG8yMUVKRjRNZUpKaUpfeHRFRg?oc=5",
-          "publishedAt": "2026-12-31T19:22:38.000Z"
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T20:15:31.000Z"
         },
         {
           "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
@@ -167,40 +192,15 @@
           "publishedAt": "2026-12-31T19:18:22.000Z"
         },
         {
-          "title": "Russia strikes Ukraine after prisoner swap despite 2-day ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXR4SUc2Z0x3cUsyUXRsSmFfVGcyVTN5TFJUaVdJM2xudEtVdXZvMXBFblB3Z25Gem1mQW1iSjJWSWJIQTNEcDFtNGl6ZEhEU3MxOTF6MEpVazBweFZ2MEJWaGlmZEtwRno3YkhXVEJ2dHVqRklCUFVrVHhmTXRodzRRZUdGUlVBVUxmR1JGamFrcHV5MXljd3Zkd3p2Zw?oc=5",
-          "publishedAt": "2026-12-31T18:13:00.000Z"
-        },
-        {
-          "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-          "publishedAt": "2026-12-31T17:40:00.000Z"
-        },
-        {
-          "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMlF3bE1POElPWVQ5RUVFVm00YmZkUFlrOTB2TVlxZEZzOHowMmdfWTFVTXJZTl9hVU1MLWJZRFFwZExoanZERzZ1bll4c04xSVBGUmtZWHZJMEtoV3VkRUtNeWQyRzdFNWJ4bEUwdFJFM0dCcEJvNFR4OTVQRzhhZDYyWlByNEp0M3pCYUJCUFJYQ005Z0QxRzBwRWYtLWQ3YndPVFNGQjVUSHM5VE9CSXE1SzdmSGVVQ1p2R2M4aGJHcGs?oc=5",
-          "publishedAt": "2026-12-31T17:11:02.000Z"
-        },
-        {
-          "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNpY3NoMURZbFpWekhkZ0ZyTk9kdEdjcFJmUDJ2RVIxdFg2OF92ekRQSWp1SEJ5eVpCdjJVRkR0dzBFWW52ZlE1WEZ3UTB5WkZxeXhxbW9oemhiaGRlUjRwMDlyZkxEQThaWXp2TkVJcEN1WjRBYmxyNEtoSnpJRjh4dTlfUWNiOE4xYXFTRmJWMU1fZUdiOVFqR21hY19vbi1takREVUZ0dlEzMVRCWWd0Sl96MEI4a1YteG9WSm0?oc=5",
-          "publishedAt": "2026-12-31T16:26:03.000Z"
-        },
-        {
-          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0JTUU9hbTdLeG5uaTF3TjNMUFV6YWdLeWdkWWtTTDV0R0NlUS1IZ3BnZDJ1aUZyMHJodmxHemt4SFF6RlU2ZFhRWlY5RktPWkx4VEN3RkxDSnNoNUNvdW41Z1N4QUExaG5VamdxT0I5ejZRUG1kLUVLd21iR3ROdTRyejh3M3d5R2JDVlZrcnAwQVhydl9CRGJFZm1LeWFOSEY5T0Yyd29CM01rdGxKV9IBtgFBVV95cUxNRFVuc3hqR2xBbWRHSnhUZm1Ock82UGRldlYyczdqRzJDUU4yMnl6dDluQ0k4SVczY1hhWUxaUDc5UEw5UDhtaTUxVUpjNXhMekNjTDdUU0xhQWJiLXZVNFZzUUJGU1pZcmVXOFZ1S0NnSEhKMVkzYUMzVlY0WkNDQU5iOUM3ajBnN2UzZTFsSXA3cEloZ0dfcEpZMVR6cW10V2ZMRkNkZERKUVFnZUNncU04Y0p5Zw?oc=5",
-          "publishedAt": "2026-12-31T16:14:28.000Z"
-        },
-        {
-          "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-          "publishedAt": "2026-12-31T16:03:24.000Z"
+          "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
+          "publishedAt": "2026-12-31T19:01:55.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2026-12-31T21:26:17.463203+00:00",
-      "date": "2026-12-31",
+      "asOf": "2027-01-01T02:12:55.058567+00:00",
+      "date": "2027-01-01",
       "entries": [
         {
           "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
@@ -211,19 +211,11 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Παύλος – Γενικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
           "name": "Γεώργιος Παπανικολάου",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
-          "hours": "08:00–08:00 επομένης"
-        },
-        {
-          "name": "Νοσοκομείο Αφροδισίων & Δερματικών Νόσων Θεσσαλονίκης",
+          "name": "Άγιος Δημήτριος",
           "hours": "08:00–08:00 επομένης"
         }
       ],

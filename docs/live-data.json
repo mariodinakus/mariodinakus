@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2027-01-01T18:16:58.771357+00:00",
+  "generatedAt": "2027-01-01T23:53:07.370702+00:00",
   "data": {
     "nba": {
-      "asOf": "2027-01-01T18:16:51.150Z",
+      "asOf": "2027-01-01T23:52:59.974Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 34.7,
-          "wins": 63.3
+          "champion": 34,
+          "wins": 63.1
         },
         {
           "name": "Boston Celtics",
-          "champion": 24.2,
-          "wins": 58.7
+          "champion": 25,
+          "wins": 58.9
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 6.8,
-          "wins": 55.6
+          "champion": 7,
+          "wins": 55.4
         },
         {
           "name": "Houston Rockets",
-          "champion": 5.8,
+          "champion": 6.2,
           "wins": 52.7
         },
         {
-          "name": "Miami Heat",
+          "name": "Oklahoma City Thunder",
           "champion": 3.7,
-          "wins": 47.7
+          "wins": 48.3
         }
       ]
     },
     "geo": {
-      "asOf": "2027-01-01T18:16:49.053Z",
+      "asOf": "2027-01-01T23:52:57.967Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 46
-        },
-        {
-          "name": "RUS / NATO",
-          "score": 72
-        },
-        {
-          "name": "ISR / IRN",
-          "score": 88
-        },
-        {
-          "name": "IND / PAK",
-          "score": 69
-        },
-        {
-          "name": "CHN / TWN",
-          "score": 62
-        },
-        {
-          "name": "CHN / JPN",
-          "score": null
-        },
-        {
-          "name": "KOR / PRK",
-          "score": 46
-        },
-        {
-          "name": "USA / VEN",
-          "score": 81
-        },
-        {
-          "name": "GRC / TUR",
-          "score": 29
-        },
-        {
-          "name": "RUS / UKR",
           "score": 52
         },
         {
+          "name": "RUS / NATO",
+          "score": 70
+        },
+        {
+          "name": "ISR / IRN",
+          "score": 87
+        },
+        {
+          "name": "IND / PAK",
+          "score": 65
+        },
+        {
+          "name": "CHN / TWN",
+          "score": 63
+        },
+        {
+          "name": "CHN / JPN",
+          "score": 50
+        },
+        {
+          "name": "KOR / PRK",
+          "score": 42
+        },
+        {
+          "name": "USA / VEN",
+          "score": 85
+        },
+        {
+          "name": "GRC / TUR",
+          "score": 33
+        },
+        {
+          "name": "RUS / UKR",
+          "score": 50
+        },
+        {
           "name": "USA / IRN",
-          "score": 83
+          "score": 82
         },
         {
           "name": "CHN / PHL",
-          "score": 64
+          "score": 57
         }
       ]
     },
     "power": {
-      "asOf": "2027-01-01T18:16:58.726Z",
+      "asOf": "2027-01-01T23:53:07.343Z",
       "headline": {
         "score": 33,
         "system": "Διαστημικός καιρός",
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2027-01-01T18:16:51.446Z",
+      "asOf": "2027-01-01T23:52:59.772Z",
       "down": 1,
-      "degraded": 2,
-      "ongoing": 60
+      "degraded": 1,
+      "ongoing": 61
     },
     "science": {
-      "asOf": "2027-01-01T18:16:48.613Z",
+      "asOf": "2027-01-01T23:52:57.154Z",
       "count": 45,
       "items": [
         {
@@ -144,64 +144,68 @@
       ]
     },
     "pax": {
-      "asOf": "2027-01-01T18:16:50.094Z",
+      "asOf": "2027-01-01T23:52:58.593Z",
       "items": [
+        {
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
+          "publishedAt": "2027-01-01T23:44:39.000Z"
+        },
+        {
+          "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+          "publishedAt": "2027-01-01T22:42:59.000Z"
+        },
+        {
+          "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
+          "publishedAt": "2027-01-01T22:03:58.000Z"
+        },
+        {
+          "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
+          "publishedAt": "2027-01-01T21:47:59.000Z"
+        },
+        {
+          "title": "New Year's ceasefire between Russia, Ukraine expires",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXFob0x5b1kyWlJuZ1czeUNKS3Qyd2FRLUFESjJBZGlGZkx4Mm9yQ0NROWpicl9NT1UwUTJiWWU1R0UxN3RNS09QR1BtamVrQk9Db3Myb2J4UjU4RklFYjlqT1huV2xKazd3Q0lrZ0JJc1dlUU9GOWJzRGpmMUhoMzBhMG5YODE2MFVOdnpvVVU?oc=5",
+          "publishedAt": "2027-01-01T21:28:00.000Z"
+        },
+        {
+          "title": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
+          "publishedAt": "2027-01-01T19:28:04.000Z"
+        },
+        {
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
+          "publishedAt": "2027-01-01T18:26:00.000Z"
+        },
+        {
+          "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+          "publishedAt": "2027-01-01T17:41:00.000Z"
+        },
         {
           "title": "Russia, Ukraine accuse each other of ceasefire violations",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObko5Q3V1RVRhTXBmZnBsTmItMzlxS2Y1enhkNHdvQzZXMEptaWRpQlNoZ19Ecm9HXzctWEd5R21fTFZ6MkMzWVVHVWE1RDVIcFVGMXMxUXNfSGtBQ2x6Y3U5QWhZbWZQNVA2VzZfeDBlV3JRTXZCbkI0V21tLW9zMTJWV0M5Wk1EZ2htSQ?oc=5",
           "publishedAt": "2027-01-01T16:41:05.000Z"
         },
         {
-          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-          "publishedAt": "2027-01-01T15:59:00.000Z"
-        },
-        {
-          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
-          "publishedAt": "2027-01-01T15:47:00.000Z"
-        },
-        {
           "title": "As war drags on, what are Russians' hopes and fears for 2027?",
           "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2027-01-01T14:39:55.000Z"
-        },
-        {
-          "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
-          "publishedAt": "2027-01-01T14:22:43.000Z"
-        },
-        {
-          "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-          "publishedAt": "2027-01-01T13:07:20.000Z"
-        },
-        {
-          "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb2R4dUMwT3BTUl9WbWR5TnFzNG1yNWlEcEpVclBWcG5CZkFqcGVSX1d6bFhHNTFWUWVYaDlTd3EzNlhTYmhtU2pKeGg5SXZFMXNpZmtRakdGVXktcHdoQnJXN2o1VTRtMGl1WXZic2Q3cmtnOFdMYlZjRnlpNlQtT3VrdWZ1d2J5N1JvM0tjSEppSGo3M0ZIcHVUNUw3RnRYQ2xyWTgzbmFvd9IBrwFBVV95cUxNV21nREY2dGItVzhjc3ZYQ0M1RUxLNDd1bGFGZVFKemY2WG9ESTNtV09CSC1MSnZKRE5VMnBLbjE1Nzg1a1NjSlZzUWhId25ibnFjR3ZBaVRXX2x5LWhDMDZBb05SUWg4RThsc29NaG9FLU9CYWh5aEFPZVptNVh0V0lLbjhkMHhXQ1lzVHQ1MnRKVC0xcUdWMEozSFRGa25fRnUycVljOGFLR2ZPTmlV?oc=5",
-          "publishedAt": "2027-01-01T13:04:35.000Z"
-        },
-        {
-          "title": "Fragile New Year truce between Ukraine and Russia appears to hold",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM05tMkdrempNdmt4alY1a0ZrQjRlMnktR2dLRFU2dXFOVHcxLWZ1WnhxSEZiaXdIM01YdFRoX1QxSklKYzNqTE9GQzZ1U0pKOEFBY1BhQVNJS3AwNnN3RVF4ZThEU0Q5bGxqMWV3SGlEWUdWOC00S3ZTTXBsNThOazlack5QZlp3ZzBaenRB?oc=5",
-          "publishedAt": "2027-01-01T13:02:18.000Z"
-        },
-        {
-          "title": "Ukraine accuses Russia of killing 6 people during New Year truce as both sides claim violations",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaC16Q2pDTDhhSmpHcWdPbXBFM05KVzRRZVZHZm9sTzZKV0s1eTMxdFZySjEwR1pPblNTdGQ3bGp3NmpxLXBQTHdkdk1qbGdyZ2g5WXFVbEgxWWdDLW95MjBsaEdjVVB2X3VrSlJRRUR4bjZRaUM5VkNDVjZjOVF6RkRYeTVMOVFFNlRWdktR?oc=5",
-          "publishedAt": "2027-01-01T12:18:00.000Z"
-        },
-        {
-          "title": "Ukraine reports six civilians killed during new year truce with Russia",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUtvdzdDaWtVVUJDa2QyTllEU2xjMXJmcVQ3bkpOeUx3aWpLMTZuSE5CMFNzQ1ZkZFQyb2dMZTAyMjZ5NU5Pc2FTRzlxcjI5T3dTTTJhamM1ZTRQTkI2T0p6b0ZCaFpnZVBrcTRkNXJ1WWM5X2VmdnlJU1lqNWtpcWpYRFVISXN1ZWVPbFpubzByUEJhMV9vNVZiMVBMb0h2b1p1TzluSHp5MEszYWVN0gG0AUFVX3lxTE1hYWd0ejZtM0xWR0d6UnR1TzZkZGtWb3Z6bmJtWm1qMFR2aHdlZjVPSjBGemRVbmI0T0VFbzFJZG5mcFZwSjFSbDFnQXVSTW8zV2xaRjFDQ0hva3QyeU5BMkpodGdzZ0pGY2N3UzNIS1dRclpHRm5jTjBJYnE2YzY0MHpXVG4zVWtpdWU3OFlONnFaUURPZzN2LXRHZWRwU21VWHJXYkFXN09idDBJQ0hScVhKUw?oc=5",
-          "publishedAt": "2027-01-01T10:54:34.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2027-01-01T18:16:50.779687+00:00",
-      "date": "2027-01-01",
+      "asOf": "2027-01-01T23:52:59.475916+00:00",
+      "date": "2027-01-02",
       "entries": [
+        {
+          "name": "ΑΧΕΠΑ",
+          "hours": "08:00–08:00 επομένης"
+        },
         {
           "name": "Γεώργιος Γεννηματάς – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
@@ -211,11 +215,11 @@
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Γεώργιος Παπανικολάου",
+          "name": "Παπαγεωργίου – Γενικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         },
         {
-          "name": "Άγιος Δημήτριος",
+          "name": "Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης",
           "hours": "08:00–08:00 επομένης"
         }
       ],

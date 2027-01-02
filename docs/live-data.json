@@ -1,97 +1,97 @@
 {
-  "generatedAt": "2027-01-01T23:53:07.370702+00:00",
+  "generatedAt": "2027-01-02T06:33:47.929234+00:00",
   "data": {
     "nba": {
-      "asOf": "2027-01-01T23:52:59.974Z",
+      "asOf": "2027-01-02T06:33:40.440Z",
       "simulations": 10000,
       "teams": [
         {
           "name": "San Antonio Spurs",
-          "champion": 34,
-          "wins": 63.1
+          "champion": 35.5,
+          "wins": 63.5
         },
         {
           "name": "Boston Celtics",
-          "champion": 25,
-          "wins": 58.9
+          "champion": 23.8,
+          "wins": 59
         },
         {
           "name": "Los Angeles Lakers",
-          "champion": 7,
+          "champion": 7.1,
           "wins": 55.4
         },
         {
           "name": "Houston Rockets",
-          "champion": 6.2,
-          "wins": 52.7
+          "champion": 5.6,
+          "wins": 51.8
         },
         {
           "name": "Oklahoma City Thunder",
-          "champion": 3.7,
-          "wins": 48.3
+          "champion": 3.2,
+          "wins": 48.2
         }
       ]
     },
     "geo": {
-      "asOf": "2027-01-01T23:52:57.967Z",
+      "asOf": "2027-01-02T06:33:37.981Z",
       "pairs": [
         {
           "name": "USA / CHN",
-          "score": 52
+          "score": 55
         },
         {
           "name": "RUS / NATO",
-          "score": 70
+          "score": 71
         },
         {
           "name": "ISR / IRN",
-          "score": 87
+          "score": 99
         },
         {
           "name": "IND / PAK",
-          "score": 65
+          "score": 58
         },
         {
           "name": "CHN / TWN",
-          "score": 63
+          "score": 61
         },
         {
           "name": "CHN / JPN",
-          "score": 50
+          "score": 44
         },
         {
           "name": "KOR / PRK",
-          "score": 42
+          "score": 44
         },
         {
           "name": "USA / VEN",
-          "score": 85
+          "score": 86
         },
         {
           "name": "GRC / TUR",
-          "score": 33
+          "score": 30
         },
         {
           "name": "RUS / UKR",
-          "score": 50
+          "score": 46
         },
         {
           "name": "USA / IRN",
-          "score": 82
+          "score": 94
         },
         {
           "name": "CHN / PHL",
-          "score": 57
+          "score": 60
         }
       ]
     },
     "power": {
-      "asOf": "2027-01-01T23:53:07.343Z",
+      "asOf": "2027-01-02T06:33:47.921Z",
       "headline": {
-        "score": 33,
-        "system": "Διαστημικός καιρός",
-        "label": "ΑΥΞΗΜΕΝΗ ΠΡΟΣΟΧΗ",
-        "tone": "watch"
+        "score": 6,
+        "system": "Μεγάλη Βρετανία",
+        "label": "ΚΑΝΟΝΙΚΗ ΛΕΙΤΟΥΡΓΙΑ",
+        "tone": "calm"
       },
       "systems": [
         {
@@ -102,13 +102,13 @@
       ]
     },
     "outages": {
-      "asOf": "2027-01-01T23:52:59.772Z",
+      "asOf": "2027-01-02T06:33:38.016Z",
       "down": 1,
       "degraded": 1,
       "ongoing": 61
     },
     "science": {
-      "asOf": "2027-01-01T23:52:57.154Z",
+      "asOf": "2027-01-02T06:33:37.948Z",
       "count": 45,
       "items": [
         {
@@ -144,8 +144,23 @@
       ]
     },
     "pax": {
-      "asOf": "2027-01-01T23:52:58.593Z",
+      "asOf": "2027-01-02T06:33:39.160Z",
       "items": [
+        {
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
+          "publishedAt": "2027-01-02T02:30:00.000Z"
+        },
+        {
+          "title": "Russia, Ukraine enter two-day New Year's ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12aXE1UHBHU0xLTHVPWTBEcDlfU2gtOTU2bkg4TERQNXVWUVMtaE1RZ195OVZ2b21wUXY2M2hOOTV0bE9GSXFLWlV6WGF6VDJRZ0VyX2VKWDJzVUFSWFNYSElFNW9xQXVRVnhTTl9tVW5mV1Y4QmlHSTFhUXBjdw?oc=5",
+          "publishedAt": "2027-01-02T00:13:10.000Z"
+        },
+        {
+          "title": "Russia and Ukraine’s New Year truce expires",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkNSc296RUVwMnpuV3pFRHpTUWNTZ3lCMGM0NEpPbS1pZGJHOW8tbHFEZFphZi1KSnd6UlVTTi0tamhBUnNjeTEweTh4THNYU1gyTHV1Y0w0NlpzZXJfZzFOcWlVY1Z5dTFFR3hZNTVVczRwM2dQWDZVLXgtbkxXSmN5dVlCR0U2ekx6dEtNWld3OU00amhN?oc=5",
+          "publishedAt": "2027-01-02T00:00:00.000Z"
+        },
         {
           "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
@@ -162,6 +177,11 @@
           "publishedAt": "2027-01-01T22:03:58.000Z"
         },
         {
+          "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5",
+          "publishedAt": "2027-01-01T21:59:01.000Z"
+        },
+        {
           "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
           "publishedAt": "2027-01-01T21:47:59.000Z"
@@ -175,31 +195,11 @@
           "title": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
           "publishedAt": "2027-01-01T19:28:04.000Z"
-        },
-        {
-          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
-          "publishedAt": "2027-01-01T18:26:00.000Z"
-        },
-        {
-          "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-          "publishedAt": "2027-01-01T17:41:00.000Z"
-        },
-        {
-          "title": "Russia, Ukraine accuse each other of ceasefire violations",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObko5Q3V1RVRhTXBmZnBsTmItMzlxS2Y1enhkNHdvQzZXMEptaWRpQlNoZ19Ecm9HXzctWEd5R21fTFZ6MkMzWVVHVWE1RDVIcFVGMXMxUXNfSGtBQ2x6Y3U5QWhZbWZQNVA2VzZfeDBlV3JRTXZCbkI0V21tLW9zMTJWV0M5Wk1EZ2htSQ?oc=5",
-          "publishedAt": "2027-01-01T16:41:05.000Z"
-        },
-        {
-          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-          "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T14:39:55.000Z"
         }
       ]
     },
     "duty": {
-      "asOf": "2027-01-01T23:52:59.475916+00:00",
+      "asOf": "2027-01-02T06:33:39.245163+00:00",
       "date": "2027-01-02",
       "entries": [
         {
